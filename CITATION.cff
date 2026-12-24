@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+type: software
+title: "Code and data for \"Judged in Dialect: Do Small Open LLM Relevance Judges Treat English Varieties Alike?\""
+authors:
+  - family-names: Muthukumar
+    given-names: Gokulraj
+    affiliation: Northeastern University
+    orcid: "https://orcid.org/0009-0000-7557-7320"
+doi: 10.5281/zenodo.25590160
+version: "1.0"
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/iamgklraj/judged-in-dialect"
+keywords:
+  - LLM relevance judgments
+  - dialect bias
+  - evaluation
+  - prediction-powered inference
+  - preregistration
