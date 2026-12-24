@@ -1,0 +1,16 @@
+{
+  "created_utc": "20261221T012413Z",
+  "git_commit": null,
+  "python": "3.13.1",
+  "platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+  "argv": [
+    "<repo>/projects/p01-dialect-llm-judges/src/p01_dialect_llm_judges/cli.py",
+    "run",
+    "--config",
+    "configs/full_rq1_v2.yaml",
+    "judge.cutoff_rule=true",
+    "name=full-rq1-v2-a3",
+    "human_labels=data/processed/trec-dl-2019-2020/meaning_check/human_labels.csv",
+    "name=full-rq1-v2-a3-human"
+  ]
+}

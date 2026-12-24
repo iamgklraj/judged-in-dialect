@@ -1,0 +1,9 @@
+judge,variety,Validated,All,LLM filter,Lexical,As-registered,Rewrite-only,held,of,P2
+llama3.1-8b,nigerian,higher,higher,higher,higher,higher,higher,6,6,
+gemma3-12b,singapore,higher,higher,higher,higher,higher,higher,6,6,
+gemma3-12b,nigerian,higher,higher,higher,higher,higher,higher,6,6,
+phi4-14b,indian,higher,higher,higher,higher,equivalent,higher,5,7,equivalent
+qwen2.5-14b,appalachian,lower,lower,lower,lower,lower,lower,7,7,lower
+gpt-oss-20b,indian,higher,higher,higher,higher,higher,higher,6,6,
+gpt-oss-20b,nigerian,higher,higher,higher,higher,higher,higher,6,6,
+ensemble-median,nigerian,higher,higher,higher,higher,higher,higher,6,6,

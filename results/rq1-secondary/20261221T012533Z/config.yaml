@@ -1,0 +1,11 @@
+source_run: results/full-rq1-v2-a3-human/20261221T012413Z
+human_labels: data/processed/trec-dl-2019-2020/meaning_check/human_labels.csv
+human_labels_source: the run's config
+manifest: data/processed/trec-dl-2019-2020/manifest.json
+n_boot: 10000
+n_perm: 10000
+seed: 0
+alpha: 0.05
+rel_threshold: 2
+exact_max_queries: 20
+original_view: sae

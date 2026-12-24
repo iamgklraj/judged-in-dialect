@@ -1,0 +1,9 @@
+source_runs:
+- results/full-rq1-v2-a3/20261021T035350Z
+- results/full-rq1-m1-a3/20261021T062127Z
+- results/full-rq1-m2-a3/20261021T072420Z
+- results/full-rq1-p2-a3/20261021T074955Z
+- results/full-rq2-a3/20261021T075133Z
+- results/full-rq2-null-a3/20261021T093005Z
+lead_chars: 20
+cache: .cache/p01/llm.sqlite

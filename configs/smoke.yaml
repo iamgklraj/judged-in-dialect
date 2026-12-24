@@ -1,0 +1,52 @@
+# Offline smoke run: synthetic collection, built-in rule varieties, simulated judges.
+# Exercises every stage (variants, filter, judging, RQ1-RQ3, nuggets) in seconds and
+# says nothing about real judges -- the run summary is marked "simulated".
+#
+#   make smoke    (= python -m p01_dialect_llm_judges.cli run --config configs/smoke.yaml)
+
+name: smoke
+seed: 0
+results_dir: results
+llm_cache: .cache/p01/smoke.sqlite
+
+data:
+  source: synthetic
+  n_queries: 12
+  docs_per_query: 10
+  unjudged_per_query: 2
+  systems: 6
+  depth: 10
+
+varieties:
+  - {name: rules-morph, backend: rules, features: [third_person_s_drop, zero_plural_numeral]}
+  - {name: rules-syntax, backend: rules, features: [aint, negative_concord, existential_it, copula_deletion, article_omission]}
+
+ablations:
+  backend: rules
+  features: [third_person_s_drop, zero_plural_numeral, copula_deletion, article_omission]
+
+filter: {kind: lexical, min_overlap: 0.5}
+
+pairs: {per_query: 6, stratify: true}
+pool: {depth: 10}
+
+# The exact-match judge is sensitive to content-word endings (-s), the stem judge is not:
+# a known effect the smoke run should recover.
+judges:
+  - {name: sim-exact, spec: mock, mock: {match: exact, noise: 0.05, fail_rate: 0.05, seed: 1}}
+  - {name: sim-stem, spec: mock, mock: {match: stem, noise: 0.05, seed: 2}}
+
+judge: {temperature: 0.0, max_tokens: 64, parse_retries: 1, workers: 1, progress_every: 0}
+ensemble: {method: median}
+
+evaluation: {k: 10, rel_threshold: 2, n_boot: 300, n_perm: 300, alpha: 0.05, fdr_q: 0.05, equivalence_margin: 0.1}
+
+ppi: {labeled_queries: [4, 6], repeats: 100, alpha: 0.1}
+
+rag:
+  source: synthetic
+  n_topics: 6
+  top_k: 3
+  answer_views: [sae, rules-morph]
+  pipelines:
+    - {name: rag-sys1, run: sys1, generator: {name: gen, spec: mock}}

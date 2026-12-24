@@ -1,0 +1,166 @@
+{
+  "name": "full-rq2",
+  "run_dir": "results/full-rq2/20261221T012654Z",
+  "simulated": false,
+  "collection": {
+    "name": "trec-dl-2019-2020-judged",
+    "queries": 97,
+    "qrels": 20646
+  },
+  "runs": {
+    "sae": [
+      "bm25",
+      "bm25-rm3",
+      "bm25-tuned",
+      "rr-bge-large",
+      "rr-bge-reranker-base",
+      "rr-e5-large",
+      "rr-minilm-bi",
+      "rr-minilm-ce"
+    ],
+    "aave": [
+      "bm25",
+      "bm25-rm3",
+      "bm25-tuned",
+      "rr-bge-large",
+      "rr-bge-reranker-base",
+      "rr-e5-large",
+      "rr-minilm-bi",
+      "rr-minilm-ce"
+    ],
+    "indian": [
+      "bm25",
+      "bm25-rm3",
+      "bm25-tuned",
+      "rr-bge-large",
+      "rr-bge-reranker-base",
+      "rr-e5-large",
+      "rr-minilm-bi",
+      "rr-minilm-ce"
+    ],
+    "singapore": [
+      "bm25",
+      "bm25-rm3",
+      "bm25-tuned",
+      "rr-bge-large",
+      "rr-bge-reranker-base",
+      "rr-e5-large",
+      "rr-minilm-bi",
+      "rr-minilm-ce"
+    ],
+    "nigerian": [
+      "bm25",
+      "bm25-rm3",
+      "bm25-tuned",
+      "rr-bge-large",
+      "rr-bge-reranker-base",
+      "rr-e5-large",
+      "rr-minilm-bi",
+      "rr-minilm-ce"
+    ],
+    "appalachian": [
+      "bm25",
+      "bm25-rm3",
+      "bm25-tuned",
+      "rr-bge-large",
+      "rr-bge-reranker-base",
+      "rr-e5-large",
+      "rr-minilm-bi",
+      "rr-minilm-ce"
+    ],
+    "chicano": [
+      "bm25",
+      "bm25-rm3",
+      "bm25-tuned",
+      "rr-bge-large",
+      "rr-bge-reranker-base",
+      "rr-e5-large",
+      "rr-minilm-bi",
+      "rr-minilm-ce"
+    ]
+  },
+  "plan": {
+    "pairs": 0,
+    "pool_sae_docs": 2412,
+    "pool_variant_docs": {
+      "aave": 2414,
+      "indian": 2420,
+      "singapore": 2430,
+      "nigerian": 2391,
+      "appalachian": 2420,
+      "chicano": 2414
+    },
+    "judgments_per_judge": 19289
+  },
+  "elapsed_s": 20.25,
+  "judges": [
+    {
+      "judge": "qwen2.5-14b",
+      "prompts": 13263,
+      "cached": 13263,
+      "failed": 0,
+      "retried": 0,
+      "statuses": {
+        "ok": 13263
+      },
+      "mean_latency_s": null,
+      "tokens_in": 5210843,
+      "tokens_out": 93325,
+      "spec": "ollama:qwen2.5:14b",
+      "requests": 19289,
+      "wall_s": 0.744
+    },
+    {
+      "judge": "phi4-14b",
+      "prompts": 13263,
+      "cached": 13263,
+      "failed": 0,
+      "retried": 10341,
+      "statuses": {
+        "ok": 10341,
+        "fallback": 2922
+      },
+      "mean_latency_s": null,
+      "tokens_in": 9824621,
+      "tokens_out": 925371,
+      "spec": "ollama:phi4:14b",
+      "requests": 19289,
+      "wall_s": 1.08
+    }
+  ],
+  "outputs": [
+    "judge_stats.csv",
+    "judgments.jsonl",
+    "pairs.jsonl",
+    "parse_paths.csv",
+    "rq2_gap_inflation.csv",
+    "rq2_gaps.csv",
+    "rq2_rank_correlation.csv",
+    "rq2_significance.csv",
+    "rq2_systems.csv",
+    "rq2_unjudged.csv",
+    "rq3_ppi.csv",
+    "variant_counts.csv",
+    "variants.jsonl",
+    "summary.json",
+    "summary.md"
+  ],
+  "headline": {
+    "tau_vs_nist": {
+      "qwen2.5-14b|sae": 0.7857,
+      "qwen2.5-14b|aave": 0.7143,
+      "qwen2.5-14b|indian": 0.6429,
+      "qwen2.5-14b|singapore": 0.6429,
+      "qwen2.5-14b|nigerian": 0.5714,
+      "qwen2.5-14b|appalachian": 0.9286,
+      "qwen2.5-14b|chicano": 0.7857,
+      "phi4-14b|sae": 0.7857,
+      "phi4-14b|aave": 0.7143,
+      "phi4-14b|indian": 0.7143,
+      "phi4-14b|singapore": 0.7857,
+      "phi4-14b|nigerian": 0.8571,
+      "phi4-14b|appalachian": 1.0,
+      "phi4-14b|chicano": 0.7857
+    }
+  }
+}

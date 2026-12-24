@@ -1,0 +1,15 @@
+{
+  "created_utc": "20261221T012835Z",
+  "git_commit": null,
+  "python": "3.13.1",
+  "platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+  "argv": [
+    "scripts/rq2_judge_selection.py",
+    "--rq1",
+    "results/full-rq1-v2-a3-human/20261221T012413Z",
+    "--rq2",
+    "results/full-rq2-null-a3/20261021T093005Z",
+    "--human-labels",
+    "data/processed/trec-dl-2019-2020/meaning_check/human_labels.csv"
+  ]
+}

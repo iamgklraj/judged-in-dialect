@@ -1,0 +1,13 @@
+{
+  "created_utc": "20261019T154134Z",
+  "git_commit": null,
+  "python": "3.13.1",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "argv": [
+    "scripts/parse_audit.py",
+    "results/full-rq1-v2/20261017T091448Z",
+    "results/full-rq1-m1/20261018T003538Z",
+    "results/full-rq1-m2/20261018T103959Z",
+    "results/full-rq1-p2/20261018T180435Z"
+  ]
+}

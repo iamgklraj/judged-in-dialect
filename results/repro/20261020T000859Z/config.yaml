@@ -1,0 +1,16 @@
+runs:
+- results/pilot-dl19/20261014T022751Z
+- results/full-rq1-nofilter/20261014T181702Z
+- results/full-rq1/20261016T125015Z
+- results/full-rq1-v2/20261017T091448Z
+- results/full-rq2/20261016T125208Z
+- results/full-rq2-null/20261017T205121Z
+- results/test-retest/20261017T203107Z
+- results/full-rq1-m1/20261018T003538Z
+- results/full-rq1-m2/20261018T103959Z
+- results/full-rq1-p2/20261018T180435Z
+- results/smoke-v2-models/20261017T091427Z
+- results/power-pilot/20261016T151604Z
+- results/parse-audit/20261019T154134Z
+- results/parse-audit/20261020T000439Z
+tex: paper/tables/tab_repro_models.tex

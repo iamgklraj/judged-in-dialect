@@ -1,0 +1,4 @@
+$ python3 scripts/make_audit.py data/processed/trec-dl-2019-2020 --score
+49 labelled items; audit says same need for 47
+lexical filter: agreement 0.878, kappa -0.058
+LLM filter (49 items): agreement 0.959, kappa 0.000

@@ -1,0 +1,14 @@
+view,kind,judges,items,krippendorff_alpha_nominal
+sae,reference,2,970,0.5614759831974804
+aave,variety,2,970,0.527914572353025
+indian,variety,2,970,0.5660472128221989
+singapore,variety,2,970,0.5470246014025506
+nigerian,variety,2,970,0.560667898388756
+appalachian,variety,2,970,0.5489171812875391
+chicano,variety,2,970,0.5672724875028168
+ctrl:aave,control,2,730,0.5914006682941364
+ctrl:indian,control,2,900,0.5576370794262366
+ctrl:singapore,control,2,890,0.5532577606862327
+ctrl:nigerian,control,2,640,0.562327957124525
+ctrl:appalachian,control,2,570,0.583033732354578
+ctrl:chicano,control,2,160,0.5826542015317944

@@ -1,0 +1,8 @@
+run,judge,cutoff_rejected_prompts
+results/full-rq1-v2/20261017T091448Z,llama3.1-8b,4756
+results/full-rq1-v2/20261017T091448Z,phi4-14b,1733
+results/full-rq1-m1/20261018T003538Z,phi4-14b,1662
+results/full-rq1-m2/20261018T103959Z,phi4-14b,682
+results/full-rq1-p2/20261018T180435Z,qwen2.5-14b,46
+results/full-rq2/20261016T125208Z,phi4-14b,2922
+results/full-rq2-null/20261017T205121Z,phi4-14b,3298

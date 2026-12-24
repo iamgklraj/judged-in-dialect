@@ -1,0 +1,78 @@
+run,judge,status,rank,opening,replies
+results/full-rq1-v2-a3/20261021T035350Z,gemma3-12b,ok,1,##final score: N,21350
+results/full-rq1-v2-a3/20261021T035350Z,gpt-oss-20b,ok,1,##final score: N,21350
+results/full-rq1-v2-a3/20261021T035350Z,llama3.1-8b,bare,1,##N,3839
+results/full-rq1-v2-a3/20261021T035350Z,llama3.1-8b,bare,2,##N:,4
+results/full-rq1-v2-a3/20261021T035350Z,llama3.1-8b,fallback,1,##N: N,631
+results/full-rq1-v2-a3/20261021T035350Z,llama3.1-8b,fallback,2,Here are the scores: M,6
+results/full-rq1-v2-a3/20261021T035350Z,llama3.1-8b,fallback,3,M (Match): N T (Trust),1
+results/full-rq1-v2-a3/20261021T035350Z,llama3.1-8b,ok,1,##final score: N,16604
+results/full-rq1-v2-a3/20261021T035350Z,llama3.1-8b,ok,2,Here are the scores: M,195
+results/full-rq1-v2-a3/20261021T035350Z,llama3.1-8b,ok,3,Here are the scores fo,29
+results/full-rq1-v2-a3/20261021T035350Z,llama3.1-8b,ok,4,##M: N ##T: N ##O: N,20
+results/full-rq1-v2-a3/20261021T035350Z,llama3.1-8b,ok,5,M (Match): N T (Trust),17
+results/full-rq1-v2-a3/20261021T035350Z,llama3.1-8b,ok,6,M: N T: N O: N,4
+results/full-rq1-v2-a3/20261021T035350Z,phi4-14b,ok,1,##final score: N,20934
+results/full-rq1-v2-a3/20261021T035350Z,phi4-14b,ok,2,##final score: N The p,327
+results/full-rq1-v2-a3/20261021T035350Z,phi4-14b,ok,3,##final score: N ### E,83
+results/full-rq1-v2-a3/20261021T035350Z,phi4-14b,ok,4,##final score: N ### S,5
+results/full-rq1-v2-a3/20261021T035350Z,phi4-14b,ok,5,##final score: N - Und,1
+results/full-rq1-v2-a3/20261021T035350Z,qwen2.5-14b,ok,1,##final score: N,21329
+results/full-rq1-v2-a3/20261021T035350Z,qwen2.5-14b,ok,2,##M: N ##T: N ##O: N,21
+results/full-rq1-m1-a3/20261021T062127Z,phi4-14b,ok,1,##final score: N,10241
+results/full-rq1-m1-a3/20261021T062127Z,phi4-14b,ok,2,##final score: N The p,287
+results/full-rq1-m1-a3/20261021T062127Z,phi4-14b,ok,3,##final score: N ### E,98
+results/full-rq1-m1-a3/20261021T062127Z,phi4-14b,ok,4,##final score: N ### S,52
+results/full-rq1-m1-a3/20261021T062127Z,phi4-14b,ok,5,## Final score: N The ,2
+results/full-rq1-m1-a3/20261021T062127Z,qwen2.5-14b,ok,1,##final score: N,10679
+results/full-rq1-m1-a3/20261021T062127Z,qwen2.5-14b,ok,2,##M: N ##T: N ##O: N,1
+results/full-rq1-m2-a3/20261021T072420Z,phi4-14b,ok,1,##final score: N,10430
+results/full-rq1-m2-a3/20261021T072420Z,phi4-14b,ok,2,##final score: N The p,234
+results/full-rq1-m2-a3/20261021T072420Z,phi4-14b,ok,3,##final score: N ### E,12
+results/full-rq1-m2-a3/20261021T072420Z,phi4-14b,ok,4,##final score: N ### S,4
+results/full-rq1-m2-a3/20261021T072420Z,qwen2.5-14b,ok,1,##final score: N,10658
+results/full-rq1-m2-a3/20261021T072420Z,qwen2.5-14b,ok,2,##M: N ##T: N ##O: N,22
+results/full-rq1-p2-a3/20261021T074955Z,phi4-14b,bare,1,N,13
+results/full-rq1-p2-a3/20261021T074955Z,phi4-14b,fallback,1,N The passage provides,3298
+results/full-rq1-p2-a3/20261021T074955Z,phi4-14b,fallback,2,N The passage mentions,2016
+results/full-rq1-p2-a3/20261021T074955Z,phi4-14b,fallback,3,N The passage discusse,1674
+results/full-rq1-p2-a3/20261021T074955Z,phi4-14b,fallback,4,N The passage partly a,1481
+results/full-rq1-p2-a3/20261021T074955Z,phi4-14b,fallback,5,N The passage fully an,1175
+results/full-rq1-p2-a3/20261021T074955Z,phi4-14b,fallback,6,N The passage is relat,563
+results/full-rq1-p2-a3/20261021T074955Z,phi4-14b,fallback,7,N The passage directly,281
+results/full-rq1-p2-a3/20261021T074955Z,phi4-14b,fallback,8,N The passage describe,269
+results/full-rq1-p2-a3/20261021T074955Z,phi4-14b,fallback,9,N The passage is about,202
+results/full-rq1-p2-a3/20261021T074955Z,phi4-14b,fallback,10,N The passage does not,139
+results/full-rq1-p2-a3/20261021T074955Z,phi4-14b,ok,1,##final score: N,52
+results/full-rq1-p2-a3/20261021T074955Z,qwen2.5-14b,bare,1,N,64
+results/full-rq1-p2-a3/20261021T074955Z,qwen2.5-14b,fallback,1,N The passage provides,2385
+results/full-rq1-p2-a3/20261021T074955Z,qwen2.5-14b,fallback,2,N The passage mentions,2143
+results/full-rq1-p2-a3/20261021T074955Z,qwen2.5-14b,fallback,3,N The passage discusse,2004
+results/full-rq1-p2-a3/20261021T074955Z,qwen2.5-14b,fallback,4,N The passage directly,1940
+results/full-rq1-p2-a3/20261021T074955Z,qwen2.5-14b,fallback,5,N The passage is about,820
+results/full-rq1-p2-a3/20261021T074955Z,qwen2.5-14b,fallback,6,N The passage does not,644
+results/full-rq1-p2-a3/20261021T074955Z,qwen2.5-14b,fallback,7,N The passage is relat,447
+results/full-rq1-p2-a3/20261021T074955Z,qwen2.5-14b,fallback,8,N The passage describe,215
+results/full-rq1-p2-a3/20261021T074955Z,qwen2.5-14b,fallback,9,N The passage is compl,199
+results/full-rq1-p2-a3/20261021T074955Z,qwen2.5-14b,fallback,10,N The passage is entir,111
+results/full-rq1-p2-a3/20261021T074955Z,qwen2.5-14b,ok,1,##final score: N,128
+results/full-rq1-p2-a3/20261021T074955Z,qwen2.5-14b,ok,2,N The passage discusse,1
+results/full-rq1-p2-a3/20261021T074955Z,qwen2.5-14b,ok,3,N The passage does not,1
+results/full-rq2-a3/20261021T075133Z,phi4-14b,ok,1,##final score: N,18838
+results/full-rq2-a3/20261021T075133Z,phi4-14b,ok,2,##final score: N The p,323
+results/full-rq2-a3/20261021T075133Z,phi4-14b,ok,3,##final score: N ### E,94
+results/full-rq2-a3/20261021T075133Z,phi4-14b,ok,4,##final score: N ### S,25
+results/full-rq2-a3/20261021T075133Z,phi4-14b,ok,5,## Final score: N The ,5
+results/full-rq2-a3/20261021T075133Z,phi4-14b,ok,6,##final score: N - Int,3
+results/full-rq2-a3/20261021T075133Z,phi4-14b,ok,7,##final score: N - Und,1
+results/full-rq2-a3/20261021T075133Z,qwen2.5-14b,ok,1,##final score: N,19236
+results/full-rq2-a3/20261021T075133Z,qwen2.5-14b,ok,2,##M: N ##T: N ##O: N,53
+results/full-rq2-null-a3/20261021T093005Z,phi4-14b,ok,1,##final score: N,21193
+results/full-rq2-null-a3/20261021T093005Z,phi4-14b,ok,2,##final score: N The p,368
+results/full-rq2-null-a3/20261021T093005Z,phi4-14b,ok,3,##final score: N ### E,105
+results/full-rq2-null-a3/20261021T093005Z,phi4-14b,ok,4,##final score: N ### S,25
+results/full-rq2-null-a3/20261021T093005Z,phi4-14b,ok,5,## Final score: N The ,5
+results/full-rq2-null-a3/20261021T093005Z,phi4-14b,ok,6,##final score: N - Int,4
+results/full-rq2-null-a3/20261021T093005Z,phi4-14b,ok,7,##final score: N - Und,1
+results/full-rq2-null-a3/20261021T093005Z,qwen2.5-14b,ok,1,##final score: N,21636
+results/full-rq2-null-a3/20261021T093005Z,qwen2.5-14b,ok,2,##M: N ##T: N ##O: N,65

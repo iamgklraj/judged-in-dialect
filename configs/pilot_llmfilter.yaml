@@ -1,0 +1,44 @@
+# SENSITIVITY companion to configs/pilot.yaml (added after inspecting rewrites, before any
+# judge label was seen): identical except that rewrites must pass an LLM equivalence check
+# (phi4:14b, not one of the pilot judges) instead of the lexical filter. Shows how much of any
+# label shift could come from rewrites that change the information need.
+
+name: pilot-dl19-llmfilter
+seed: 0
+results_dir: results
+llm_cache: .cache/p01/llm.sqlite
+
+data:
+  source: files
+  name: trec-dl-2019-judged
+  queries: data/processed/trec-dl-2019/queries.tsv
+  qrels: data/processed/trec-dl-2019/qrels.txt
+  docs: data/processed/trec-dl-2019/passages.tsv
+
+# Multi-VALUE rewrites of the SAE queries (scripts/make_variants_multivalue.py, seed 0).
+varieties:
+  - {name: aave, backend: file, path: data/processed/trec-dl-2019/variants_multivalue.jsonl, view: aave}
+  - {name: indian, backend: file, path: data/processed/trec-dl-2019/variants_multivalue.jsonl, view: indian}
+  - {name: singapore, backend: file, path: data/processed/trec-dl-2019/variants_multivalue.jsonl, view: singapore}
+
+filter: {kind: llm, spec: "ollama:phi4:14b", max_tokens: 8, seed: 0}
+
+# 5 judged pairs per query, grades taken round-robin from 3 down, then 200 drawn at random.
+pairs: {per_query: 5, stratify: true, max_pairs: 200}
+
+judges:
+  - {name: llama3.1-8b, spec: "ollama:llama3.1:8b"}
+  - {name: gemma3-12b, spec: "ollama:gemma3:12b"}
+
+# UMBRELA's zero-shot Bing prompt, verbatim (configs/prompts/NOTICE.md); its system message is empty.
+judge:
+  prompt_file: configs/prompts/umbrela_zeroshot_bing.txt
+  system: ""
+  temperature: 0.0
+  max_tokens: 64
+  seed: 0
+  parse_retries: 1
+  workers: 4
+  progress_every: 100
+
+evaluation: {k: 10, rel_threshold: 2, n_boot: 10000, n_perm: 10000, alpha: 0.05, fdr_q: 0.05, equivalence_margin: 0.1}

@@ -1,0 +1,71 @@
+# RQ2 noise floor (analysis plan amendment 1, section 2: "The noise floor is the judge's ordering
+# under the null-perturbed queries"). It is configs/full_rq2.yaml plus:
+# - the controls section of configs/full_rq1_v2.yaml, for the null view (the ctrl:<variety> views
+#   are read but not judged: this config has no RQ1 pairs, and controls are never varieties);
+# - pool.null_view: the depth-10 pool of the original-query (SAE) runs is also judged under the
+#   null-perturbed query, documents fixed, by the RQ2 judges.
+# rq2_rank_correlation.csv then has a view "null" row per judge: tau_vs_judge_sae and
+# tau_ap_vs_judge_sae (the judge's null-query ordering against its original-query ordering),
+# with query-bootstrap CIs and discordant_vs_judge_sae; rq2_significance.csv has
+# agreement_vs_judge_sae. RQ2 rankings and gaps for the varieties, and RQ3, are those of full_rq2.
+#
+# Same cache, data, filter, judges and judge settings as full_rq2.yaml, so every prompt that
+# full_rq2 judged is a cache hit. Its plan is the full_rq2 plan plus the null-view pool items
+# (tests/test_plans.py). Needs data/processed/trec-dl-2019-2020/controls.jsonl (make controls).
+# Plan on the real data, computed offline on 2026-10-16: 21,701 items per judge = full_rq2's
+# 19,289 + 2,412 (the SAE pool of the 97 queries under the null query). New model calls: 2,412
+# prompts per judge, or 2,127 if make full-v2 ran first (285 pool items are RQ1 pairs that it
+# judges under the null query), plus a retry for each reply that does not parse.
+#
+#   make full-rq2-null   (= python -m p01_dialect_llm_judges.cli run --config configs/full_rq2_null.yaml)
+
+name: full-rq2-null
+seed: 0
+results_dir: results
+llm_cache: .cache/p01/llm.sqlite
+
+data:
+  source: files
+  name: trec-dl-2019-2020-judged
+  queries: data/processed/trec-dl-2019-2020/queries.tsv
+  qrels: data/processed/trec-dl-2019-2020/qrels.txt
+  # judged passages + the 628 pool-only passages (scripts/export_pool_passages.py)
+  docs: data/processed/trec-dl-2019-2020/passages_with_pool.tsv
+  runs_dir: data/runs
+
+varieties:
+  - {name: aave, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: aave}
+  - {name: indian, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: indian}
+  - {name: singapore, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: singapore}
+  - {name: nigerian, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: nigerian}
+  - {name: appalachian, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: appalachian}
+  - {name: chicano, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: chicano}
+
+# Amendment A1. Rows: scripts/make_controls.py. Not filtered; validity comes from the human check (A2).
+controls:
+  backend: file
+  path: data/processed/trec-dl-2019-2020/controls.jsonl
+  views: [ctrl:aave, ctrl:indian, ctrl:singapore, ctrl:nigerian, ctrl:appalachian, ctrl:chicano, "null"]   # quoted: bare null is YAML for None
+
+filter: {kind: llm, spec: "ollama:mistral-nemo:12b", max_tokens: 8, seed: 0}
+
+# null_view: also judge the SAE pool under the null-perturbed query (the RQ2 noise floor).
+pool: {depth: 10, null_view: true}
+
+judges:
+  - {name: qwen2.5-14b, spec: "ollama:qwen2.5:14b"}
+  - {name: phi4-14b, spec: "ollama:phi4:14b"}
+
+judge:
+  prompt_file: configs/prompts/umbrela_zeroshot_bing.txt
+  system: ""
+  temperature: 0.0
+  max_tokens: 64
+  seed: 0
+  parse_retries: 1
+  workers: 4
+  progress_every: 1000
+
+evaluation: {k: 10, rel_threshold: 2, n_boot: 10000, n_perm: 10000, alpha: 0.05, fdr_q: 0.05, equivalence_margin: 0.1}
+
+ppi: {labeled_queries: [5, 10, 20], repeats: 500, alpha: 0.1}

@@ -1,0 +1,21 @@
+{
+  "created_utc": "20261221T013017Z",
+  "git_commit": null,
+  "python": "3.13.1",
+  "platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+  "argv": [
+    "scripts/score_meaning_check.py",
+    "--labels",
+    "data/processed/trec-dl-2019-2020/meaning_check/human_labels.csv",
+    "--key",
+    "data/processed/trec-dl-2019-2020/meaning_check/meaning_check_key.json",
+    "--audit",
+    "data/processed/trec-dl-2019-2020/audit/audit.csv",
+    "--audit-key",
+    "data/processed/trec-dl-2019-2020/audit/audit_key.json",
+    "--filter",
+    "llm=results/full-rq1-v2-a3-llmfilter/20261221T012851Z/variants.jsonl",
+    "--filter",
+    "lexical=results/full-rq1-v2-a3-lexical/20261221T012934Z/variants.jsonl"
+  ]
+}

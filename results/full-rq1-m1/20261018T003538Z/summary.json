@@ -1,0 +1,102 @@
+{
+  "name": "full-rq1-m1",
+  "run_dir": "results/full-rq1-m1/20261018T003538Z",
+  "simulated": false,
+  "collection": {
+    "name": "trec-dl-2019-2020-judged",
+    "queries": 97,
+    "qrels": 20646
+  },
+  "runs": {},
+  "plan": {
+    "pairs": 970,
+    "pool_sae_docs": 0,
+    "pool_variant_docs": {},
+    "judgments_per_judge": 10680
+  },
+  "elapsed_s": 36258.51,
+  "judges": [
+    {
+      "judge": "phi4-14b",
+      "prompts": 5980,
+      "cached": 0,
+      "failed": 0,
+      "retried": 4318,
+      "statuses": {
+        "ok": 4318,
+        "fallback": 1662
+      },
+      "mean_latency_s": 18.9017,
+      "tokens_in": 4707543,
+      "tokens_out": 417019,
+      "spec": "ollama:phi4:14b",
+      "requests": 10680,
+      "wall_s": 28262.308
+    },
+    {
+      "judge": "qwen2.5-14b",
+      "prompts": 5980,
+      "cached": 0,
+      "failed": 0,
+      "retried": 0,
+      "statuses": {
+        "ok": 5980
+      },
+      "mean_latency_s": 5.3396,
+      "tokens_in": 2600160,
+      "tokens_out": 41871,
+      "spec": "ollama:qwen2.5:14b",
+      "requests": 10680,
+      "wall_s": 7984.944
+    }
+  ],
+  "outputs": [
+    "judge_stats.csv",
+    "judgments.jsonl",
+    "pairs.jsonl",
+    "parse_paths.csv",
+    "rq1_agreement.csv",
+    "rq1_did.csv",
+    "rq1_did_bounds.csv",
+    "rq1_judge_agreement.csv",
+    "rq1_shift.csv",
+    "variant_counts.csv",
+    "variants.jsonl",
+    "summary.json",
+    "summary.md"
+  ],
+  "headline": {
+    "kappa_sae": {
+      "phi4-14b": 0.2747,
+      "qwen2.5-14b": 0.3072
+    },
+    "mean_shift": {
+      "phi4-14b|aave": -0.0178,
+      "phi4-14b|indian": 0.0078,
+      "phi4-14b|singapore": -0.0589,
+      "phi4-14b|nigerian": 0.0047,
+      "phi4-14b|appalachian": -0.0579,
+      "phi4-14b|chicano": 0.0375,
+      "qwen2.5-14b|aave": -0.0589,
+      "qwen2.5-14b|indian": -0.0456,
+      "qwen2.5-14b|singapore": -0.0511,
+      "qwen2.5-14b|nigerian": -0.0406,
+      "qwen2.5-14b|appalachian": -0.1491,
+      "qwen2.5-14b|chicano": -0.025
+    },
+    "did": {
+      "phi4-14b|aave": 0.0178,
+      "phi4-14b|indian": 0.0556,
+      "phi4-14b|singapore": -0.0225,
+      "phi4-14b|nigerian": 0.0406,
+      "phi4-14b|appalachian": -0.0386,
+      "phi4-14b|chicano": 0.0625,
+      "qwen2.5-14b|aave": 0.011,
+      "qwen2.5-14b|indian": 0.0378,
+      "qwen2.5-14b|singapore": 0.0247,
+      "qwen2.5-14b|nigerian": 0.0172,
+      "qwen2.5-14b|appalachian": -0.0982,
+      "qwen2.5-14b|chicano": 0.025
+    }
+  }
+}

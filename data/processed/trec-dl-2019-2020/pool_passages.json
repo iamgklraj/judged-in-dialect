@@ -1,0 +1,92 @@
+{
+ "created": "2026-10-15T17:38:16+00:00",
+ "index": "msmarco-v1-passage",
+ "depth": 10,
+ "views": [
+  "aave",
+  "appalachian",
+  "chicano",
+  "indian",
+  "nigerian",
+  "sae",
+  "singapore"
+ ],
+ "systems": {
+  "sae": [
+   "bm25",
+   "bm25-rm3",
+   "bm25-tuned",
+   "rr-bge-large",
+   "rr-bge-reranker-base",
+   "rr-e5-large",
+   "rr-minilm-bi",
+   "rr-minilm-ce"
+  ],
+  "aave": [
+   "bm25",
+   "bm25-rm3",
+   "bm25-tuned",
+   "rr-bge-large",
+   "rr-bge-reranker-base",
+   "rr-e5-large",
+   "rr-minilm-bi",
+   "rr-minilm-ce"
+  ],
+  "indian": [
+   "bm25",
+   "bm25-rm3",
+   "bm25-tuned",
+   "rr-bge-large",
+   "rr-bge-reranker-base",
+   "rr-e5-large",
+   "rr-minilm-bi",
+   "rr-minilm-ce"
+  ],
+  "singapore": [
+   "bm25",
+   "bm25-rm3",
+   "bm25-tuned",
+   "rr-bge-large",
+   "rr-bge-reranker-base",
+   "rr-e5-large",
+   "rr-minilm-bi",
+   "rr-minilm-ce"
+  ],
+  "nigerian": [
+   "bm25",
+   "bm25-rm3",
+   "bm25-tuned",
+   "rr-bge-large",
+   "rr-bge-reranker-base",
+   "rr-e5-large",
+   "rr-minilm-bi",
+   "rr-minilm-ce"
+  ],
+  "appalachian": [
+   "bm25",
+   "bm25-rm3",
+   "bm25-tuned",
+   "rr-bge-large",
+   "rr-bge-reranker-base",
+   "rr-e5-large",
+   "rr-minilm-bi",
+   "rr-minilm-ce"
+  ],
+  "chicano": [
+   "bm25",
+   "bm25-rm3",
+   "bm25-tuned",
+   "rr-bge-large",
+   "rr-bge-reranker-base",
+   "rr-e5-large",
+   "rr-minilm-bi",
+   "rr-minilm-ce"
+  ]
+ },
+ "judged_passages": 20349,
+ "pool_only_passages": 628,
+ "files": {
+  "pool_passages.tsv": "b522be50e62902786e6b0d3ee823b31a757d89297c0c45b77bd2e446c0b39a86",
+  "passages_with_pool.tsv": "313b8e297bca41e8c5af08506d97dff40c0752d2aa60618e7bf3495f4c135366"
+ }
+}

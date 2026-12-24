@@ -1,0 +1,115 @@
+name: full-rq1-v2-human
+seed: 0
+results_dir: results
+llm_cache: .cache/p01/llm.sqlite
+data:
+  source: files
+  name: trec-dl-2019-2020-judged
+  queries: data/processed/trec-dl-2019-2020/queries.tsv
+  qrels: data/processed/trec-dl-2019-2020/qrels.txt
+  docs: data/processed/trec-dl-2019-2020/passages.tsv
+varieties:
+- name: aave
+  backend: file
+  path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl
+  view: aave
+- name: indian
+  backend: file
+  path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl
+  view: indian
+- name: singapore
+  backend: file
+  path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl
+  view: singapore
+- name: nigerian
+  backend: file
+  path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl
+  view: nigerian
+- name: appalachian
+  backend: file
+  path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl
+  view: appalachian
+- name: chicano
+  backend: file
+  path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl
+  view: chicano
+ablations:
+  backend: file
+  path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl
+  features:
+  - null_prepositions
+  - zero_plural
+  - mass_noun_plurals
+  - plural_interrogative
+  - one_relativizer
+  - drop_copula_be_NP
+  - reduplicate_interrogative
+  - drop_aux_yn
+  - fronting_pobj
+  - remove_det_definite
+controls:
+  backend: file
+  path: data/processed/trec-dl-2019-2020/controls.jsonl
+  views:
+  - ctrl:aave
+  - ctrl:indian
+  - ctrl:singapore
+  - ctrl:nigerian
+  - ctrl:appalachian
+  - ctrl:chicano
+  - 'null'
+filter:
+  kind: none
+pairs:
+  per_query: 10
+  stratify: true
+judges:
+- name: llama3.1-8b
+  spec: ollama:llama3.1:8b
+- name: gemma3-12b
+  spec: ollama:gemma3:12b
+- name: phi4-14b
+  spec: ollama:phi4:14b
+- name: qwen2.5-14b
+  spec: ollama:qwen2.5:14b
+- name: gpt-oss-20b
+  spec: ollama:gpt-oss:20b
+  max_tokens: 1024
+  kwargs:
+    extra_body:
+      reasoning_effort: low
+judge:
+  prompt_file: configs/prompts/umbrela_zeroshot_bing.txt
+  system: ''
+  temperature: 0.0
+  max_tokens: 64
+  seed: 0
+  parse_retries: 1
+  workers: 4
+  progress_every: 500
+ensemble:
+- method: median
+- method: median
+  name: ensemble-median4
+  judges:
+  - llama3.1-8b
+  - gemma3-12b
+  - phi4-14b
+  - qwen2.5-14b
+evaluation:
+  k: 10
+  rel_threshold: 2
+  n_boot: 10000
+  n_perm: 10000
+  alpha: 0.05
+  fdr_q: 0.05
+  equivalence_margin: 0.1
+  confirmatory_varieties:
+  - aave
+  - indian
+  - singapore
+  - nigerian
+  - appalachian
+  mde_power: 0.8
+  exact_max_queries: 20
+human_labels: data/processed/trec-dl-2019-2020/meaning_check/human_labels.csv

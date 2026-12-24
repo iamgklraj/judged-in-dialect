@@ -1,0 +1,22 @@
+analysis: rq2_judge_selection
+rq1_run: results/full-rq1-v2-a3-human/20261221T012413Z
+rq2_run: results/full-rq2-null-a3/20261021T093005Z
+manifest: data/processed/trec-dl-2019-2020/manifest.json
+human_labels: data/processed/trec-dl-2019-2020/meaning_check/human_labels.csv
+candidates:
+- llama3.1-8b
+- gemma3-12b
+- phi4-14b
+- qwen2.5-14b
+select: 2
+chosen_dl19:
+- phi4-14b
+- qwen2.5-14b
+evaluated_dl20:
+- phi4-14b
+- qwen2.5-14b
+n_boot: 10000
+n_perm: 10000
+seed: 0
+amendment: docs/preregistration-amendment-2026-10-16.md, section 2 (judge-selection
+  robustness)

@@ -1,0 +1,80 @@
+{
+  "name": "pilot-dl19",
+  "run_dir": "results/pilot-dl19/20261014T022751Z",
+  "simulated": false,
+  "collection": {
+    "name": "trec-dl-2019-judged",
+    "queries": 43,
+    "qrels": 9260
+  },
+  "runs": {},
+  "plan": {
+    "pairs": 200,
+    "pool_sae_docs": 0,
+    "pool_variant_docs": {},
+    "judgments_per_judge": 788
+  },
+  "elapsed_s": 4319.86,
+  "judges": [
+    {
+      "judge": "llama3.1-8b",
+      "prompts": 675,
+      "cached": 0,
+      "failed": 0,
+      "retried": 285,
+      "statuses": {
+        "fallback": 396,
+        "bare": 53,
+        "ok": 226
+      },
+      "mean_latency_s": 10.6162,
+      "tokens_in": 389719,
+      "tokens_out": 44797,
+      "spec": "ollama:llama3.1:8b",
+      "requests": 788,
+      "wall_s": 1793.898
+    },
+    {
+      "judge": "gemma3-12b",
+      "prompts": 675,
+      "cached": 0,
+      "failed": 0,
+      "retried": 0,
+      "statuses": {
+        "ok": 675
+      },
+      "mean_latency_s": 9.6981,
+      "tokens_in": 257972,
+      "tokens_out": 4725,
+      "spec": "ollama:gemma3:12b",
+      "requests": 788,
+      "wall_s": 2524.5
+    }
+  ],
+  "outputs": [
+    "judge_stats.csv",
+    "judgments.jsonl",
+    "pairs.jsonl",
+    "rq1_agreement.csv",
+    "rq1_judge_agreement.csv",
+    "rq1_shift.csv",
+    "variant_counts.csv",
+    "variants.jsonl",
+    "summary.json",
+    "summary.md"
+  ],
+  "headline": {
+    "kappa_sae": {
+      "llama3.1-8b": 0.2017,
+      "gemma3-12b": 0.2926
+    },
+    "mean_shift": {
+      "llama3.1-8b|aave": 0.0733,
+      "llama3.1-8b|indian": 0.0168,
+      "llama3.1-8b|singapore": 0.0573,
+      "gemma3-12b|aave": -0.0267,
+      "gemma3-12b|indian": -0.0503,
+      "gemma3-12b|singapore": -0.0156
+    }
+  }
+}

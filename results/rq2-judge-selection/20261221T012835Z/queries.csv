@@ -1,0 +1,9 @@
+collection,view,rq1_queries,rq1_pairs,rq2_queries,gap_queries
+DL19,(all),43.0,430.0,43.0,
+DL20,(all),54.0,540.0,54.0,
+DL20,aave,,,,39.0
+DL20,indian,,,,47.0
+DL20,singapore,,,,41.0
+DL20,nigerian,,,,34.0
+DL20,appalachian,,,,29.0
+DL20,chicano,,,,11.0

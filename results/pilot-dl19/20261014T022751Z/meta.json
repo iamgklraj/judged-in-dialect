@@ -1,0 +1,12 @@
+{
+  "created_utc": "20261014T022751Z",
+  "git_commit": null,
+  "python": "3.13.1",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "argv": [
+    "<repo>/projects/p01-dialect-llm-judges/src/p01_dialect_llm_judges/cli.py",
+    "run",
+    "--config",
+    "configs/pilot.yaml"
+  ]
+}

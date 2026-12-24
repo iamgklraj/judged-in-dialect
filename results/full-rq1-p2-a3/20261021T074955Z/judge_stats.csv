@@ -1,0 +1,3 @@
+judge,prompts,cached,failed,retried,mean_latency_s,tokens_in,tokens_out,spec,requests,wall_s
+phi4-14b,6830,6830,0,32,,1099009,325677,ollama:phi4:14b,11650,0.59
+qwen2.5-14b,6830,6784,0,79,7.2257,1256296,349407,ollama:qwen2.5:14b,11650,86.024

@@ -1,0 +1,105 @@
+# Full study, RQ1 v2: the confirmatory design of analysis plan amendment 1
+# (docs/preregistration-amendment-2026-10-16.md). It is configs/default.yaml plus:
+# - controls (A1): for every rewritten (query, variety), a matched standard-English control
+#   (view ctrl:<variety>), and the null perturbation (view null) for every query, all from
+#   scripts/make_controls.py (make controls). They are judged on the RQ1 pairs only, are not
+#   varieties (RQ2/RQ3 never see them), and the meaning filter is not applied to them;
+# - a fifth judge, gpt-oss-20b (OpenAI's open-weight model), under the same prompt;
+# - the median of the five judges as the primary ensemble, and the four-judge median of the
+#   first runs (lower middle value on ties) as a sensitivity analysis.
+# The confirmatory contrast is rq1_did.csv: per judge and variety, the mean of
+# [label shift under the variety rewrite - label shift under its control], same passage.
+# Its BH family is the five varieties with >= 57 rewritten queries x the five judges and the
+# five-judge median (30 contrasts); Chicano English is descriptive.
+#
+#   make controls        (paraphrases from ollama:olmo2:7b + rule-based rewordings; cached)
+#   make full-v2         (= python -m p01_dialect_llm_judges.cli run --config configs/full_rq1_v2.yaml)
+#
+# Exclusion (amendment A2): the confirmatory rule is the author's meaning check, and the filters
+# are sensitivity analyses. So this run judges every rewrite (filter none), and the four
+# analyses are reruns that take every label from the cache (no new model calls):
+#   confirmatory   make full-v2 ARGS="human_labels=data/processed/trec-dl-2019-2020/meaning_check/human_labels.csv"
+#   all rewrites   make full-v2
+#   LLM filter     make full-v2 ARGS="name=full-rq1-v2-llmfilter filter.kind=llm filter.spec=ollama:mistral-nemo:12b filter.max_tokens=8 filter.seed=0"
+#   lexical        make full-v2 ARGS="name=full-rq1-v2-lexical filter.kind=lexical filter.min_overlap=0.6"
+
+name: full-rq1-v2
+seed: 0
+results_dir: results
+llm_cache: .cache/p01/llm.sqlite
+
+data:
+  source: files
+  name: trec-dl-2019-2020-judged
+  queries: data/processed/trec-dl-2019-2020/queries.tsv
+  qrels: data/processed/trec-dl-2019-2020/qrels.txt
+  docs: data/processed/trec-dl-2019-2020/passages.tsv
+
+varieties:
+  - {name: aave, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: aave}
+  - {name: indian, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: indian}
+  - {name: singapore, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: singapore}
+  - {name: nigerian, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: nigerian}
+  - {name: appalachian, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: appalachian}
+  - {name: chicano, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: chicano}
+
+ablations:
+  backend: file
+  path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl
+  features: [null_prepositions, zero_plural, mass_noun_plurals, plural_interrogative, one_relativizer,
+             drop_copula_be_NP, reduplicate_interrogative, drop_aux_yn, fronting_pobj, remove_det_definite]
+
+# Amendment A1. Rows: scripts/make_controls.py. Not filtered; validity comes from the human check (A2).
+controls:
+  backend: file
+  path: data/processed/trec-dl-2019-2020/controls.jsonl
+  views: [ctrl:aave, ctrl:indian, ctrl:singapore, ctrl:nigerian, ctrl:appalachian, ctrl:chicano, "null"]   # quoted: bare null is YAML for None
+
+# Not configs/default.yaml's LLM filter: under amendment A2 the human labels are the confirmatory
+# exclusion rule and the LLM and lexical filters are sensitivity analyses (overrides above). A
+# filter drops rewrites before judging, so the main run uses none and judges them all.
+filter: {kind: none}
+
+pairs: {per_query: 10, stratify: true}
+
+# gpt-oss-20b: UNVERIFIED settings. No smoke call could run on 2026-10-16, because the RQ2 job kept
+# Ollama's model busy. Run scripts/smoke_v2_models.py between GPU jobs, before make full-v2.
+# - It is a reasoning model. Ollama's OpenAI-compatible endpoint documents reasoning_effort (and
+#   reasoning.effort) for thinking models, with low/medium/high for GPT-OSS; the model's template
+#   then says "Reasoning: low" (default: medium). It is sent through researchkit's extra_body, so
+#   it is part of the cache key.
+# - Reasoning tokens presumably count against max_tokens (Ollama does not document this), so 64
+#   would likely end the reply before the label: max_tokens 1024 instead.
+# - The judge parses only the reply's content: researchkit reads message.content and ignores a
+#   separate reasoning field, and parse_label strips <think> blocks.
+# - The template puts the current date in the system message, so an uncached rerun on another
+#   day sends a slightly different prompt (for the reproducibility table).
+# Prompt, temperature and seed are those of the other judges.
+judges:
+  - {name: llama3.1-8b, spec: "ollama:llama3.1:8b"}
+  - {name: gemma3-12b, spec: "ollama:gemma3:12b"}
+  - {name: phi4-14b, spec: "ollama:phi4:14b"}
+  - {name: qwen2.5-14b, spec: "ollama:qwen2.5:14b"}
+  - {name: gpt-oss-20b, spec: "ollama:gpt-oss:20b", max_tokens: 1024, kwargs: {extra_body: {reasoning_effort: low}}}
+
+judge:
+  prompt_file: configs/prompts/umbrela_zeroshot_bing.txt
+  system: ""
+  temperature: 0.0
+  max_tokens: 64
+  seed: 0
+  parse_retries: 1
+  workers: 4
+  progress_every: 500
+
+# The first ensemble is primary (confirmatory family); the second is the sensitivity analysis.
+# Median: the middle label of five; with an even number of labels, the lower middle value.
+ensemble:
+  - {method: median}
+  - {method: median, name: ensemble-median4, judges: [llama3.1-8b, gemma3-12b, phi4-14b, qwen2.5-14b]}
+
+evaluation: {k: 10, rel_threshold: 2, n_boot: 10000, n_perm: 10000, alpha: 0.05, fdr_q: 0.05, equivalence_margin: 0.1,
+             confirmatory_varieties: [aave, indian, singapore, nigerian, appalachian], mde_power: 0.8,
+             exact_max_queries: 20}
+
+# human_labels: data/processed/trec-dl-2019-2020/meaning_check/human_labels.csv

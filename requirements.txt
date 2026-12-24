@@ -1,0 +1,13 @@
+# Beyond the base Python 3.13 (numpy, scipy, pandas, pyyaml, httpx, pytest; see
+# docs/project-conventions.md). Install into the project venv:
+#   python3 -m venv --system-site-packages .venv && .venv/bin/pip install -r requirements.txt
+ir_datasets==0.6.3          # TREC DL 2019/2020 queries, NIST qrels, MS MARCO passages (make data)
+
+# Multi-VALUE needs its own environment (it pins spaCy 3.7.4, stanza 1.8.2, nltk 3.5):
+#   conda create -n p01-multivalue -c conda-forge --override-channels python=3.10.13 pip
+#   pip install value-nlp==0.3 torch==2.5.1 transformers==4.44.2 peft==0.12.0 accelerate==0.34.2
+#   pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1-py3-none-any.whl
+# (torch 2.5.1: stanza 1.8.2 cannot load its models under torch >= 2.6.)
+
+# Optional, only for filter.kind: nli
+# transformers

@@ -1,0 +1,17 @@
+judge,view,kind,status,items,retried
+phi4-14b,aave,variety,ok,2722,2722
+phi4-14b,appalachian,variety,ok,2694,2694
+phi4-14b,chicano,variety,ok,2461,2461
+phi4-14b,indian,variety,ok,2738,2738
+phi4-14b,nigerian,variety,ok,2531,2531
+phi4-14b,null,control,ok,2412,2412
+phi4-14b,sae,reference,ok,3350,3350
+phi4-14b,singapore,variety,ok,2793,2793
+qwen2.5-14b,aave,variety,ok,2722,0
+qwen2.5-14b,appalachian,variety,ok,2694,0
+qwen2.5-14b,chicano,variety,ok,2461,0
+qwen2.5-14b,indian,variety,ok,2738,0
+qwen2.5-14b,nigerian,variety,ok,2531,0
+qwen2.5-14b,null,control,ok,2412,0
+qwen2.5-14b,sae,reference,ok,3350,0
+qwen2.5-14b,singapore,variety,ok,2793,0

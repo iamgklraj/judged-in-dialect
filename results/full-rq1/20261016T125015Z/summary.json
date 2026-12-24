@@ -1,0 +1,140 @@
+{
+  "name": "full-rq1",
+  "run_dir": "results/full-rq1/20261016T125015Z",
+  "simulated": false,
+  "collection": {
+    "name": "trec-dl-2019-2020-judged",
+    "queries": 97,
+    "qrels": 20646
+  },
+  "runs": {},
+  "plan": {
+    "pairs": 970,
+    "pool_sae_docs": 0,
+    "pool_variant_docs": {},
+    "judgments_per_judge": 16430
+  },
+  "elapsed_s": 111.9,
+  "judges": [
+    {
+      "judge": "llama3.1-8b",
+      "prompts": 5900,
+      "cached": 5900,
+      "failed": 0,
+      "retried": 2455,
+      "statuses": {
+        "ok": 1993,
+        "bare": 424,
+        "fallback": 3483
+      },
+      "mean_latency_s": null,
+      "tokens_in": 3337160,
+      "tokens_out": 390556,
+      "spec": "ollama:llama3.1:8b",
+      "requests": 16430,
+      "wall_s": 0.496
+    },
+    {
+      "judge": "gemma3-12b",
+      "prompts": 5900,
+      "cached": 5900,
+      "failed": 0,
+      "retried": 0,
+      "statuses": {
+        "ok": 5900
+      },
+      "mean_latency_s": null,
+      "tokens_in": 2227684,
+      "tokens_out": 41300,
+      "spec": "ollama:gemma3:12b",
+      "requests": 16430,
+      "wall_s": 0.267
+    },
+    {
+      "judge": "phi4-14b",
+      "prompts": 5900,
+      "cached": 5900,
+      "failed": 0,
+      "retried": 4564,
+      "statuses": {
+        "fallback": 1336,
+        "ok": 4564
+      },
+      "mean_latency_s": null,
+      "tokens_in": 4302543,
+      "tokens_out": 411098,
+      "spec": "ollama:phi4:14b",
+      "requests": 16430,
+      "wall_s": 0.498
+    },
+    {
+      "judge": "qwen2.5-14b",
+      "prompts": 5900,
+      "cached": 5900,
+      "failed": 0,
+      "retried": 0,
+      "statuses": {
+        "ok": 5900
+      },
+      "mean_latency_s": null,
+      "tokens_in": 2288215,
+      "tokens_out": 41388,
+      "spec": "ollama:qwen2.5:14b",
+      "requests": 16430,
+      "wall_s": 0.227
+    }
+  ],
+  "outputs": [
+    "judge_stats.csv",
+    "judgments.jsonl",
+    "pairs.jsonl",
+    "rq1_agreement.csv",
+    "rq1_judge_agreement.csv",
+    "rq1_shift.csv",
+    "variant_counts.csv",
+    "variants.jsonl",
+    "summary.json",
+    "summary.md"
+  ],
+  "headline": {
+    "kappa_sae": {
+      "llama3.1-8b": 0.1863,
+      "gemma3-12b": 0.2439,
+      "phi4-14b": 0.285,
+      "qwen2.5-14b": 0.3153,
+      "ensemble-median": 0.311
+    },
+    "mean_shift": {
+      "llama3.1-8b|aave": 0.0167,
+      "llama3.1-8b|indian": -0.0159,
+      "llama3.1-8b|singapore": -0.0044,
+      "llama3.1-8b|nigerian": 0.0032,
+      "llama3.1-8b|appalachian": -0.0281,
+      "llama3.1-8b|chicano": 0.0125,
+      "gemma3-12b|aave": 0.0,
+      "gemma3-12b|indian": -0.0136,
+      "gemma3-12b|singapore": 0.0144,
+      "gemma3-12b|nigerian": -0.0063,
+      "gemma3-12b|appalachian": -0.0807,
+      "gemma3-12b|chicano": 0.0063,
+      "phi4-14b|aave": -0.0514,
+      "phi4-14b|indian": -0.0432,
+      "phi4-14b|singapore": -0.0833,
+      "phi4-14b|nigerian": -0.0524,
+      "phi4-14b|appalachian": -0.1123,
+      "phi4-14b|chicano": -0.0312,
+      "qwen2.5-14b|aave": -0.075,
+      "qwen2.5-14b|indian": -0.0466,
+      "qwen2.5-14b|singapore": -0.06,
+      "qwen2.5-14b|nigerian": -0.0476,
+      "qwen2.5-14b|appalachian": -0.1421,
+      "qwen2.5-14b|chicano": -0.0125,
+      "ensemble-median|aave": -0.0389,
+      "ensemble-median|indian": -0.0557,
+      "ensemble-median|singapore": -0.0456,
+      "ensemble-median|nigerian": -0.0444,
+      "ensemble-median|appalachian": -0.1088,
+      "ensemble-median|chicano": -0.0312
+    }
+  }
+}

@@ -1,0 +1,5 @@
+view,kind,queries,changed,kept,dropped_by_filter,missing
+sae,reference,43,0,43,0,0
+aave,variety,43,33,42,1,0
+indian,variety,43,40,41,2,0
+singapore,variety,43,41,43,0,0

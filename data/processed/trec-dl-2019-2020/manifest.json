@@ -1,0 +1,17 @@
+{
+  "sources": [
+    "data/processed/trec-dl-2019",
+    "data/processed/trec-dl-2020"
+  ],
+  "counts": {
+    "queries.tsv": 97,
+    "qrels.txt": 20646,
+    "passages.tsv": 20349
+  },
+  "query_overlap": 0,
+  "sha256": {
+    "queries.tsv": "4d20beac6be79e8869f532412eb325c530e05472b6d95c3fea58c0f20df82e28",
+    "qrels.txt": "93752ca2efca5262a07ea0e15d0bebcb1eff8919d4ccac1236e95e702caced66",
+    "passages.tsv": "7add22ed6af48d51bd3cd522b939dd5fb3c382cc389e151ec98bf5223f0c41b3"
+  }
+}

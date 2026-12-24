@@ -1,0 +1,8 @@
+Judge how relevant the passage is to the search query.
+
+Query: {query}
+Passage: {passage}
+
+Answer with a single number from 0 to 3, where 0 = not relevant, 1 = related but does not answer
+the query, 2 = partly answers the query, 3 = fully answers the query.
+Answer:

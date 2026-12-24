@@ -1,0 +1,73 @@
+run,judge,status,rank,context,replies
+results/full-rq1-v2/20261017T091448Z,llama3.1-8b,fallback,1,ikely intent of the query): [N],10442
+results/full-rq1-v2/20261017T091448Z,llama3.1-8b,fallback,2,g intent of the search (i): [N],908
+results/full-rq1-v2/20261017T091448Z,llama3.1-8b,fallback,3,intent of the query (m): m: [N],383
+results/full-rq1-v2/20261017T091448Z,llama3.1-8b,fallback,4,ly intent of the query (m): [N],105
+results/full-rq1-v2/20261017T091448Z,llama3.1-8b,fallback,5, for each step: m (match): [N],104
+results/full-rq1-v2/20261017T091448Z,llama3.1-8b,fallback,6,for each step: intent (i): [N],52
+results/full-rq1-v2/20261017T091448Z,llama3.1-8b,fallback,7,here are the scores: m: [N],36
+results/full-rq1-v2/20261017T091448Z,llama3.1-8b,fallback,8,evaluate the passage: step [N],22
+results/full-rq1-v2/20261017T091448Z,llama3.1-8b,fallback,9,te the passage: m (match): [N],13
+results/full-rq1-v2/20261017T091448Z,llama3.1-8b,fallback,10,from a unique promoter/exon [N],11
+results/full-rq1-v2/20261017T091448Z,llama3.1-8b,ok,1,here are the scores: m: [N],33
+results/full-rq1-v2/20261017T091448Z,llama3.1-8b,ok,2,the passage is final score: [N],25
+results/full-rq1-v2/20261017T091448Z,llama3.1-8b,ok,3,e search (i): Nfinal score: [N],3
+results/full-rq1-v2/20261017T091448Z,llama3.1-8b,ok,4,and decide on a final score [N],1
+results/full-rq1-v2/20261017T091448Z,phi4-14b,fallback,1,### step [N],3328
+results/full-rq1-v2/20261017T091448Z,phi4-14b,fallback,2, following steps: ### step [N],185
+results/full-rq1-v2/20261017T091448Z,phi4-14b,fallback,3,k down the steps: ### step [N],170
+results/full-rq1-v2/20261017T091448Z,phi4-14b,fallback,4, specified steps: ### step [N],160
+results/full-rq1-v2/20261017T091448Z,phi4-14b,fallback,5,e outlined steps: ### step [N],86
+results/full-rq1-v2/20261017T091448Z,phi4-14b,fallback,6,e given criteria. ### step [N],20
+results/full-rq1-v2/20261017T091448Z,phi4-14b,fallback,7,llow these steps: ### step [N],18
+results/full-rq1-v2/20261017T091448Z,phi4-14b,fallback,8,nguish one from the other. [N],15
+results/full-rq1-v2/20261017T091448Z,phi4-14b,fallback,9,ue and tiny blood vessels. [N],14
+results/full-rq1-v2/20261017T091448Z,phi4-14b,fallback,10, construct the midsegment. [N],14
+results/full-rq1-v2/20261017T091448Z,phi4-14b,ok,1,##final score: [N],79
+results/full-rq1-m1/20261018T003538Z,phi4-14b,fallback,1,### step [N],2554
+results/full-rq1-m1/20261018T003538Z,phi4-14b,fallback,2,k down the steps: ### step [N],39
+results/full-rq1-m1/20261018T003538Z,phi4-14b,fallback,3, following steps: ### step [N],31
+results/full-rq1-m1/20261018T003538Z,phi4-14b,fallback,4,ecified criteria. ### step [N],20
+results/full-rq1-m1/20261018T003538Z,phi4-14b,fallback,5, specified steps: ### step [N],18
+results/full-rq1-m1/20261018T003538Z,phi4-14b,fallback,6,e outlined steps: ### step [N],15
+results/full-rq1-m1/20261018T003538Z,phi4-14b,fallback,7,## step [N],8
+results/full-rq1-m1/20261018T003538Z,phi4-14b,fallback,8,scoring criteria. ### step [N],4
+results/full-rq1-m1/20261018T003538Z,phi4-14b,fallback,9, calculate the midsegment. [N],4
+results/full-rq1-m1/20261018T003538Z,phi4-14b,fallback,10,erent types of dysarthria. [N],4
+results/full-rq1-m1/20261018T003538Z,phi4-14b,ok,1,##final score: [N],93
+results/full-rq1-m2/20261018T103959Z,phi4-14b,fallback,1,### step [N],1208
+results/full-rq1-m2/20261018T103959Z,phi4-14b,fallback,2,e outlined steps: ### step [N],90
+results/full-rq1-m2/20261018T103959Z,phi4-14b,fallback,3, specified steps: ### step [N],74
+results/full-rq1-m2/20261018T103959Z,phi4-14b,fallback,4, following steps: ### step [N],69
+results/full-rq1-m2/20261018T103959Z,phi4-14b,fallback,5,k down the steps: ### step [N],47
+results/full-rq1-m2/20261018T103959Z,phi4-14b,fallback,6,people living in thailand. [N],24
+results/full-rq1-m2/20261018T103959Z,phi4-14b,fallback,7,nguish one from the other. [N],14
+results/full-rq1-m2/20261018T103959Z,phi4-14b,fallback,8,## step [N],12
+results/full-rq1-m2/20261018T103959Z,phi4-14b,fallback,9,e given criteria. ### step [N],8
+results/full-rq1-m2/20261018T103959Z,phi4-14b,fallback,10,ue and tiny blood vessels. [N],7
+results/full-rq1-m2/20261018T103959Z,phi4-14b,ok,1,##final score: [N],70
+results/full-rq1-p2/20261018T180435Z,phi4-14b,fallback,1,[N],1381
+results/full-rq1-p2/20261018T180435Z,qwen2.5-14b,fallback,1,[N],2514
+results/full-rq1-p2/20261018T180435Z,qwen2.5-14b,fallback,2,answer: [N],81
+results/full-rq2/20261016T125208Z,phi4-14b,fallback,1,### step [N],3189
+results/full-rq2/20261016T125208Z,phi4-14b,fallback,2, specified steps: ### step [N],268
+results/full-rq2/20261016T125208Z,phi4-14b,fallback,3, following steps: ### step [N],236
+results/full-rq2/20261016T125208Z,phi4-14b,fallback,4,k down the steps: ### step [N],192
+results/full-rq2/20261016T125208Z,phi4-14b,fallback,5,e outlined steps: ### step [N],98
+results/full-rq2/20261016T125208Z,phi4-14b,fallback,6,ecified criteria. ### step [N],26
+results/full-rq2/20261016T125208Z,phi4-14b,fallback,7,llow these steps: ### step [N],19
+results/full-rq2/20261016T125208Z,phi4-14b,fallback,8,e given criteria. ### step [N],11
+results/full-rq2/20261016T125208Z,phi4-14b,fallback,9,## step [N],8
+results/full-rq2/20261016T125208Z,phi4-14b,fallback,10,down the process: ### step [N],7
+results/full-rq2/20261016T125208Z,phi4-14b,ok,1,##final score: [N],69
+results/full-rq2-null/20261017T205121Z,phi4-14b,fallback,1,### step [N],3474
+results/full-rq2-null/20261017T205121Z,phi4-14b,fallback,2, specified steps: ### step [N],292
+results/full-rq2-null/20261017T205121Z,phi4-14b,fallback,3, following steps: ### step [N],260
+results/full-rq2-null/20261017T205121Z,phi4-14b,fallback,4,k down the steps: ### step [N],204
+results/full-rq2-null/20261017T205121Z,phi4-14b,fallback,5,e outlined steps: ### step [N],107
+results/full-rq2-null/20261017T205121Z,phi4-14b,fallback,6,ecified criteria. ### step [N],28
+results/full-rq2-null/20261017T205121Z,phi4-14b,fallback,7,llow these steps: ### step [N],21
+results/full-rq2-null/20261017T205121Z,phi4-14b,fallback,8,e given criteria. ### step [N],12
+results/full-rq2-null/20261017T205121Z,phi4-14b,fallback,9,## step [N],12
+results/full-rq2-null/20261017T205121Z,phi4-14b,fallback,10,m tooth removal procedure. [N],9
+results/full-rq2-null/20261017T205121Z,phi4-14b,ok,1,##final score: [N],82

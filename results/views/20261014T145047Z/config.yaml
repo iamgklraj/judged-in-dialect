@@ -1,0 +1,38 @@
+name: views
+seed: 0
+results_dir: results
+llm_cache: .cache/p01/llm.sqlite
+variants_only: true
+data:
+  source: files
+  name: trec-dl-2019-2020-judged
+  queries: data/processed/trec-dl-2019-2020/queries.tsv
+  qrels: data/processed/trec-dl-2019-2020/qrels.txt
+  docs: data/processed/trec-dl-2019-2020/passages.tsv
+varieties:
+- name: aave
+  backend: file
+  path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl
+  view: aave
+- name: indian
+  backend: file
+  path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl
+  view: indian
+- name: singapore
+  backend: file
+  path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl
+  view: singapore
+- name: nigerian
+  backend: file
+  path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl
+  view: nigerian
+- name: appalachian
+  backend: file
+  path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl
+  view: appalachian
+- name: chicano
+  backend: file
+  path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl
+  view: chicano
+filter:
+  kind: none

@@ -1,0 +1,6 @@
+judge,spec,items,unparsed_first,unparsed_retest,both_parsed,labels_equal,replies_identical,share_labels_equal,share_replies_identical,kappa,qwk
+llama3.1-8b,ollama:llama3.1:8b,97,0,0,97,96,96,0.9896907216494846,0.9896907216494846,0.9821198156682028,0.9959732658059696
+gemma3-12b,ollama:gemma3:12b,97,0,0,97,97,97,1.0,1.0,1.0,1.0
+phi4-14b,ollama:phi4:14b,97,0,0,97,97,97,1.0,1.0,1.0,1.0
+qwen2.5-14b,ollama:qwen2.5:14b,97,0,0,97,97,97,1.0,1.0,1.0,1.0
+gpt-oss-20b,ollama:gpt-oss:20b,97,0,0,97,93,93,0.9587628865979382,0.9587628865979382,0.9412477286493035,0.9657606777267914

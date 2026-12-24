@@ -1,0 +1,11 @@
+{
+  "created_utc": "20261016T151604Z",
+  "git_commit": null,
+  "python": "3.13.1",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "argv": [
+    "scripts/power_from_pilot.py",
+    "results/pilot-dl19/20261014T022751Z",
+    "results/views/20261014T145047Z"
+  ]
+}

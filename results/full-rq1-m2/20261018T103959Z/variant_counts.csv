@@ -1,0 +1,14 @@
+view,kind,queries,changed,kept,dropped_by_filter,missing
+sae,reference,97,0,97,0,0
+aave,variety,97,55,97,0,0
+indian,variety,97,64,97,0,0
+singapore,variety,97,64,97,0,0
+nigerian,variety,97,43,97,0,0
+appalachian,variety,97,39,97,0,0
+chicano,variety,97,10,97,0,0
+ctrl:aave,control,97,65,73,0,24
+ctrl:indian,control,97,80,90,0,7
+ctrl:singapore,control,97,81,89,0,8
+ctrl:nigerian,control,97,57,64,0,33
+ctrl:appalachian,control,97,50,57,0,40
+ctrl:chicano,control,97,14,16,0,81

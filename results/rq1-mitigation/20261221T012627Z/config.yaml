@@ -1,0 +1,24 @@
+runs:
+  standard: results/full-rq1-v2-human/20261221T012453Z
+  M1: results/full-rq1-m1/20261018T003538Z
+  M2: results/full-rq1-m2/20261018T103959Z
+  P2: results/full-rq1-p2/20261018T180435Z
+judges:
+- phi4-14b
+- qwen2.5-14b
+human_labels: data/processed/trec-dl-2019-2020/meaning_check/human_labels.csv
+human_labels_source: --human-labels
+normalization: data/processed/trec-dl-2019-2020/normalized/normalization.jsonl
+n_boot: 10000
+n_perm: 10000
+seed: 0
+alpha: 0.05
+fdr_q: 0.05
+equivalence_margin: 0.1
+confirmatory_varieties:
+- aave
+- indian
+- singapore
+- nigerian
+- appalachian
+kappa_cost: 0.05

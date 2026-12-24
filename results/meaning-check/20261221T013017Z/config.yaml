@@ -1,0 +1,20 @@
+labels: data/processed/trec-dl-2019-2020/meaning_check/human_labels.csv
+keys:
+- data/processed/trec-dl-2019-2020/meaning_check/meaning_check_key.json
+volunteer: null
+volunteer_key: null
+audit: data/processed/trec-dl-2019-2020/audit/audit.csv
+audit_key: data/processed/trec-dl-2019-2020/audit/audit_key.json
+filters:
+  llm: results/full-rq1-v2-a3-llmfilter/20261221T012851Z/variants.jsonl
+  lexical: results/full-rq1-v2-a3-lexical/20261221T012934Z/variants.jsonl
+n_boot: 10000
+seed: 0
+alpha: 0.05
+sha256:
+  data/processed/trec-dl-2019-2020/meaning_check/human_labels.csv: d1e5ca1eb45e3f17b719dcfb3b84f5aacba7008c03911319b0eb54d952093b06
+  data/processed/trec-dl-2019-2020/meaning_check/meaning_check_key.json: e08a7403ee82bd156c33f81e186036b67bf614b1c6c1785e75b9f423ef65bf4c
+  data/processed/trec-dl-2019-2020/audit/audit.csv: 6315418d55a3fbd90f523b6e9063f0a9a630fade7cf5b0d4c937cf6c571e9e3b
+  data/processed/trec-dl-2019-2020/audit/audit_key.json: f5fe2ef877d43bff8c86caa22abdc757187362dd43fea3edcd11c83d29eb62da
+  results/full-rq1-v2-a3-llmfilter/20261221T012851Z/variants.jsonl: b5644f087a645efeca9979c82d7dfbce28d786444634eb047aade987dcb99a3a
+  results/full-rq1-v2-a3-lexical/20261221T012934Z/variants.jsonl: 5161b3b167fbf2d43cab797306030c2f24c55ed2d03d254dad25450d7f8ce521

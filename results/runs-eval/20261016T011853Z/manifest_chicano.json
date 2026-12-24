@@ -1,0 +1,294 @@
+{
+  "systems": {
+    "bm25": {
+      "created_utc": "2026-10-14T14:54:59Z",
+      "device": null,
+      "file_sha256": "0f0618e18b1433349496c7143efdcb67f1736641d79855fd6c0ccefb47ce0d78",
+      "n_lines": 9700,
+      "n_queries": 97,
+      "queries": "data/processed/trec-dl-2019-2020/views/chicano.tsv",
+      "seconds": 3.8,
+      "settings": {
+        "depth": 100,
+        "hits": 1000,
+        "index": "msmarco-v1-passage",
+        "queries_sha256": "12e30ee17e6c1c0ea682d77aa81b4711650cf396ca198215777dffbb3ea8ba65",
+        "spec": {
+          "bm25": {
+            "b": 0.4,
+            "k1": 0.9
+          },
+          "kind": "lexical",
+          "rm3": null
+        }
+      },
+      "similarity": "BM25(k1=0.9,b=0.4)",
+      "versions": {
+        "anserini_jar": [
+          "anserini-2.3.0-fatjar.jar"
+        ],
+        "java": "21.0.10 (Azul Systems, Inc.)",
+        "jvm_max_heap_mb": 4096,
+        "platform": "macOS-26.6.2-arm64-arm-64bit",
+        "pyserini": "2.4.0",
+        "python": "3.12.14"
+      }
+    },
+    "bm25-rm3": {
+      "created_utc": "2026-10-14T14:55:02Z",
+      "device": null,
+      "file_sha256": "d2f515a80727afe606200c927406249f3620c8c6766b4bc92adc24763dbc5034",
+      "n_lines": 9700,
+      "n_queries": 97,
+      "queries": "data/processed/trec-dl-2019-2020/views/chicano.tsv",
+      "seconds": 1.6,
+      "settings": {
+        "depth": 100,
+        "hits": 1000,
+        "index": "msmarco-v1-passage",
+        "queries_sha256": "12e30ee17e6c1c0ea682d77aa81b4711650cf396ca198215777dffbb3ea8ba65",
+        "spec": {
+          "bm25": {
+            "b": 0.4,
+            "k1": 0.9
+          },
+          "kind": "lexical",
+          "rm3": {
+            "fb_docs": 10,
+            "fb_terms": 10,
+            "original_query_weight": 0.5
+          }
+        }
+      },
+      "similarity": "BM25(k1=0.9,b=0.4)",
+      "versions": {
+        "anserini_jar": [
+          "anserini-2.3.0-fatjar.jar"
+        ],
+        "java": "21.0.10 (Azul Systems, Inc.)",
+        "jvm_max_heap_mb": 4096,
+        "platform": "macOS-26.6.2-arm64-arm-64bit",
+        "pyserini": "2.4.0",
+        "python": "3.12.14"
+      }
+    },
+    "bm25-tuned": {
+      "created_utc": "2026-10-14T14:55:00Z",
+      "device": null,
+      "file_sha256": "07e6653a13f3fe40844bfbf0196e30e0b47890bf5fc235f4d06ad3b39388b351",
+      "n_lines": 9700,
+      "n_queries": 97,
+      "queries": "data/processed/trec-dl-2019-2020/views/chicano.tsv",
+      "seconds": 1.1,
+      "settings": {
+        "depth": 100,
+        "hits": 1000,
+        "index": "msmarco-v1-passage",
+        "queries_sha256": "12e30ee17e6c1c0ea682d77aa81b4711650cf396ca198215777dffbb3ea8ba65",
+        "spec": {
+          "bm25": {
+            "b": 0.68,
+            "k1": 0.82
+          },
+          "kind": "lexical",
+          "rm3": null
+        }
+      },
+      "similarity": "BM25(k1=0.82,b=0.68)",
+      "versions": {
+        "anserini_jar": [
+          "anserini-2.3.0-fatjar.jar"
+        ],
+        "java": "21.0.10 (Azul Systems, Inc.)",
+        "jvm_max_heap_mb": 4096,
+        "platform": "macOS-26.6.2-arm64-arm-64bit",
+        "pyserini": "2.4.0",
+        "python": "3.12.14"
+      }
+    },
+    "rr-bge-large": {
+      "created_utc": "2026-10-14T18:11:43Z",
+      "device": "mps",
+      "file_sha256": "1700a974598d032957f926b9662c3da2fd814cd6b1eee5af9a26bbd5256fc0bf",
+      "n_lines": 9700,
+      "n_queries": 97,
+      "queries": "data/processed/trec-dl-2019-2020/views/chicano.tsv",
+      "seconds": 233.0,
+      "settings": {
+        "batch_size": 32,
+        "depth": 100,
+        "first_stage": "bm25",
+        "first_stage_hits": 1000,
+        "index": "msmarco-v1-passage",
+        "queries_sha256": "12e30ee17e6c1c0ea682d77aa81b4711650cf396ca198215777dffbb3ea8ba65",
+        "spec": {
+          "kind": "bi",
+          "max_length": 512,
+          "model": "BAAI/bge-large-en-v1.5",
+          "passage_prefix": "",
+          "pooling": "cls",
+          "query_prefix": "Represent this sentence for searching relevant passages: ",
+          "revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09"
+        }
+      },
+      "versions": {
+        "anserini_jar": [
+          "anserini-2.3.0-fatjar.jar"
+        ],
+        "java": "21.0.10 (Azul Systems, Inc.)",
+        "jvm_max_heap_mb": 4096,
+        "platform": "macOS-26.6.2-arm64-arm-64bit",
+        "pyserini": "2.4.0",
+        "python": "3.12.14",
+        "torch": "2.14.1",
+        "transformers": "5.19.0"
+      }
+    },
+    "rr-bge-reranker-base": {
+      "created_utc": "2026-10-14T18:07:36Z",
+      "device": "mps",
+      "file_sha256": "3bab483927501369c378586ff38d100cad71cf800a70ac3cafdf6ce0f3cfd6b7",
+      "n_lines": 9700,
+      "n_queries": 97,
+      "queries": "data/processed/trec-dl-2019-2020/views/chicano.tsv",
+      "seconds": 86.0,
+      "settings": {
+        "batch_size": 32,
+        "depth": 100,
+        "first_stage": "bm25",
+        "first_stage_hits": 1000,
+        "index": "msmarco-v1-passage",
+        "queries_sha256": "12e30ee17e6c1c0ea682d77aa81b4711650cf396ca198215777dffbb3ea8ba65",
+        "spec": {
+          "kind": "cross",
+          "max_length": 512,
+          "model": "BAAI/bge-reranker-base",
+          "revision": "2cfc18c9415c912f9d8155881c133215df768a70"
+        }
+      },
+      "versions": {
+        "anserini_jar": [
+          "anserini-2.3.0-fatjar.jar"
+        ],
+        "java": "21.0.10 (Azul Systems, Inc.)",
+        "jvm_max_heap_mb": 4096,
+        "platform": "macOS-26.6.2-arm64-arm-64bit",
+        "pyserini": "2.4.0",
+        "python": "3.12.14",
+        "torch": "2.14.1",
+        "transformers": "5.19.0"
+      }
+    },
+    "rr-e5-large": {
+      "created_utc": "2026-10-14T18:15:42Z",
+      "device": "mps",
+      "file_sha256": "ad7630286945b60cf409d76500d2f1d0565bbf172e9425e88f22b4e529079c4d",
+      "n_lines": 9700,
+      "n_queries": 97,
+      "queries": "data/processed/trec-dl-2019-2020/views/chicano.tsv",
+      "seconds": 239.2,
+      "settings": {
+        "batch_size": 32,
+        "depth": 100,
+        "first_stage": "bm25",
+        "first_stage_hits": 1000,
+        "index": "msmarco-v1-passage",
+        "queries_sha256": "12e30ee17e6c1c0ea682d77aa81b4711650cf396ca198215777dffbb3ea8ba65",
+        "spec": {
+          "kind": "bi",
+          "max_length": 512,
+          "model": "intfloat/e5-large-v2",
+          "passage_prefix": "passage: ",
+          "pooling": "mean",
+          "query_prefix": "query: ",
+          "revision": "f169b11e22de13617baa190a028a32f3493550b6"
+        }
+      },
+      "versions": {
+        "anserini_jar": [
+          "anserini-2.3.0-fatjar.jar"
+        ],
+        "java": "21.0.10 (Azul Systems, Inc.)",
+        "jvm_max_heap_mb": 4096,
+        "platform": "macOS-26.6.2-arm64-arm-64bit",
+        "pyserini": "2.4.0",
+        "python": "3.12.14",
+        "torch": "2.14.1",
+        "transformers": "5.19.0"
+      }
+    },
+    "rr-minilm-bi": {
+      "created_utc": "2026-10-14T18:15:56Z",
+      "device": "mps",
+      "file_sha256": "5717ae932158191010a5d1992d407a4fc25ea754bea706b3ef0276c69efb0c8c",
+      "n_lines": 9700,
+      "n_queries": 97,
+      "queries": "data/processed/trec-dl-2019-2020/views/chicano.tsv",
+      "seconds": 13.6,
+      "settings": {
+        "batch_size": 32,
+        "depth": 100,
+        "first_stage": "bm25",
+        "first_stage_hits": 1000,
+        "index": "msmarco-v1-passage",
+        "queries_sha256": "12e30ee17e6c1c0ea682d77aa81b4711650cf396ca198215777dffbb3ea8ba65",
+        "spec": {
+          "kind": "bi",
+          "max_length": 256,
+          "model": "sentence-transformers/all-MiniLM-L6-v2",
+          "passage_prefix": "",
+          "pooling": "mean",
+          "query_prefix": "",
+          "revision": "c9745ed1d9f207416be6d2e6f8de32d1f16199bf"
+        }
+      },
+      "versions": {
+        "anserini_jar": [
+          "anserini-2.3.0-fatjar.jar"
+        ],
+        "java": "21.0.10 (Azul Systems, Inc.)",
+        "jvm_max_heap_mb": 4096,
+        "platform": "macOS-26.6.2-arm64-arm-64bit",
+        "pyserini": "2.4.0",
+        "python": "3.12.14",
+        "torch": "2.14.1",
+        "transformers": "5.19.0"
+      }
+    },
+    "rr-minilm-ce": {
+      "created_utc": "2026-10-14T18:07:50Z",
+      "device": "mps",
+      "file_sha256": "abcff2364456ab6827c0b854f9da530854cdeb90386c67d7491ad36cb21682a6",
+      "n_lines": 9700,
+      "n_queries": 97,
+      "queries": "data/processed/trec-dl-2019-2020/views/chicano.tsv",
+      "seconds": 13.8,
+      "settings": {
+        "batch_size": 32,
+        "depth": 100,
+        "first_stage": "bm25",
+        "first_stage_hits": 1000,
+        "index": "msmarco-v1-passage",
+        "queries_sha256": "12e30ee17e6c1c0ea682d77aa81b4711650cf396ca198215777dffbb3ea8ba65",
+        "spec": {
+          "kind": "cross",
+          "max_length": 512,
+          "model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+          "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a"
+        }
+      },
+      "versions": {
+        "anserini_jar": [
+          "anserini-2.3.0-fatjar.jar"
+        ],
+        "java": "21.0.10 (Azul Systems, Inc.)",
+        "jvm_max_heap_mb": 4096,
+        "platform": "macOS-26.6.2-arm64-arm-64bit",
+        "pyserini": "2.4.0",
+        "python": "3.12.14",
+        "torch": "2.14.1",
+        "transformers": "5.19.0"
+      }
+    }
+  }
+}

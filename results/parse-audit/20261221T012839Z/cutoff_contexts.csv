@@ -1,0 +1,14 @@
+run,judge,status,rank,context,replies
+results/full-rq1-v2-a3/20261021T035350Z,llama3.1-8b,ok,1,here are the scores: m: [N],33
+results/full-rq1-v2-a3/20261021T035350Z,llama3.1-8b,ok,2,the passage is final score: [N],25
+results/full-rq1-v2-a3/20261021T035350Z,llama3.1-8b,ok,3,e search (i): Nfinal score: [N],3
+results/full-rq1-v2-a3/20261021T035350Z,llama3.1-8b,ok,4,and decide on a final score [N],1
+results/full-rq1-v2-a3/20261021T035350Z,phi4-14b,ok,1,##final score: [N],284
+results/full-rq1-m1-a3/20261021T062127Z,phi4-14b,ok,1,##final score: [N],297
+results/full-rq1-m2-a3/20261021T072420Z,phi4-14b,ok,1,##final score: [N],127
+results/full-rq1-p2-a3/20261021T074955Z,phi4-14b,fallback,1,[N],1381
+results/full-rq1-p2-a3/20261021T074955Z,qwen2.5-14b,fallback,1,[N],2514
+results/full-rq2-a3/20261021T075133Z,phi4-14b,ok,1,##final score: [N],309
+results/full-rq2-a3/20261021T075133Z,phi4-14b,ok,2,## final score: [N],5
+results/full-rq2-null-a3/20261021T093005Z,phi4-14b,ok,1,##final score: [N],340
+results/full-rq2-null-a3/20261021T093005Z,phi4-14b,ok,2,## final score: [N],5

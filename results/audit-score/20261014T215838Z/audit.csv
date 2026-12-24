@@ -1,0 +1,51 @@
+item,original_query,rewritten_query,same_need,notes
+1,axon terminals or synaptic knob definition,axon terminal or synaptic knob definition,yes,plural to singular
+2,does mississippi have an income tax,do mississippi have an incomes tax,yes,"verb agreement, plural noun"
+3,do goldfish grow,"goldfish grow , isn't it",yes,invariant tag question
+4,what is the daily life of thai people,what-what is that daily life of thai persons,yes,"reduplicated wh-word, 'that' for 'the', 'persons'"
+5,how to find the midsegment of a trapezoid,how to find midsegment the trapezoid,yes,preposition and article changes
+6,difference between rn and bsn,differences between rn and bsn,yes,plural
+7,what can contour plowing reduce,what-what can contour plowing reduce,yes,reduplicated wh-word
+8,is caffeine an narcotic,caffeine an narcotic,yes,copula dropped; question still recoverable
+9,when did rock n roll begin?,when n rock roll one begin?,unsure,key entity 'rock n roll' scrambled ('n rock roll one'); cannot tell whether the need survives
+10,who killed nicholas ii of russia,who-all kill nicholas ii of russia,yes,"'who-all', tense"
+11,what is theraderm used for,what-what is theraderm used for,yes,reduplicated wh-word
+12,right pelvic pain causes,right pelvic pain cause,yes,singular
+13,when did family feud come out?,when is family feud coming out?,no,tense shift: when it premiered (past) becomes when it is coming out (upcoming)
+14,does legionella pneumophila cause pneumonia,do legionella pneumophila cause pneumonia,yes,verb agreement
+15,how much would it cost to install my own wind turbine,how much would it cost for to install my own wind turbine,yes,'for to' infinitive
+16,who sings monk theme song,who sing monk theme song,yes,verb agreement
+17,why did the us volunterilay enter ww1,why the us volunterilay enter ww1,yes,auxiliary dropped
+18,when was the salvation army founded,when was the salvations army found,yes,"'found' for 'founded', plural entity; only sensible reading is founded"
+19,how does granulation tissue start,how is are granulationing tissue starting,yes,double auxiliary and -ing on the noun; garbled but same need
+20,right pelvic pain causes,right pelvic pain cause,yes,singular
+21,who formed the commonwealth of independent states,one form commonwealth independent state,no,wh-word 'who' replaced by 'one' and entity altered; no longer asks who formed the CIS
+22,what is mamey,what is mamey one,yes,'one' appended
+23,how long does it take to remove wisdom tooth,how long do it take remove wisdom tooth,yes,"agreement, 'to' dropped"
+24,describe how muscles and bones work together to produce movement,describe how does muscles and bones work together produce movements,yes,"auxiliary inserted, plural"
+25,can fever cause miscarriage early pregnancy,can fever are causing miscarriage early pregnancy,yes,'are causing'
+26,how is the weather in jamaica,how are weathers in jamaica,yes,"plural, agreement"
+27,difference between a company's strategy and business model is,differences between one companys strategys and busineses model are,yes,article and plural changes
+28,what medium do radio waves travel through,what medium radio wafe travel,yes,"'wafe' for waves, 'through' dropped; same need"
+29,define etruscans,are defining etruscans,yes,progressive 'are defining'
+30,average annual income data analyst,average annual incomes datum analyst,yes,"'datum analyst' for data analyst, plural; recoverable"
+31,what is physical description of spruce,what-all is physical description of spruce,yes,'what-all'
+32,lps laws definition,lps law definition,yes,singular
+33,hydrogen is a liquid below what temperature,hydrogens are a liquid below what temperature,yes,"plural, agreement"
+34,are naturalization records public information,are naturalization record public informations,yes,singular / plural
+35,how much would it cost to install my own wind turbine,how much might would it cost to install my own wind turbine,yes,double modal
+36,who killed nicholas ii of russia,who kill nicholas ii of russia,yes,tense
+37,what is the most popular food in switzerland,what are the popularest foods in switzerland,yes,"superlative kept, plural foods"
+38,define: geon,are defining: geon,yes,progressive 'are defining'
+39,what is the un fao,what-all is the un fao,yes,'what-all'
+40,describe how muscles and bones work together to produce movement,are describing how muscles and bones are working together to produce movements,yes,"progressive, plural"
+41,what types of food can you cook sous vide,what types of food might can y'all cook sous vide,yes,"double modal, y'all"
+42,how does granulation tissue start,how granulation tissues start,yes,"auxiliary dropped, plural"
+43,define bmt medical,are defining bmt medical,yes,progressive 'are defining'
+44,is cdg airport in main paris,in main paris is cdg airport,yes,fronting
+45,causes of military suicide,cause of military suicides,yes,singular / plural
+46,describe how muscles and bones work together to produce movement,describe how does muscles and bones work together to produce movement,yes,auxiliary inserted
+47,what is famvir prescribed for,what is famvir prescribed,yes,null preposition ('for' dropped); natural reading unchanged
+48,what does it mean if your tsh is low,what do it mean if your tsh is low,yes,verb agreement
+49,define pareto chart in statistics,in statistics define pareto chart,yes,fronting
+50,definition declaratory judgment,definition declaratory judgments,yes,plural

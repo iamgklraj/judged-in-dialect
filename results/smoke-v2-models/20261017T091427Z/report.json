@@ -1,0 +1,593 @@
+{
+  "olmo": [
+    {
+      "qid": "1037798",
+      "query": "who is robert gray",
+      "seed": 0,
+      "raw": "Who is Robert Gray",
+      "clean": "who is robert gray",
+      "changed": false,
+      "latency_s": 0.0
+    },
+    {
+      "qid": "1037798",
+      "query": "who is robert gray",
+      "seed": 1,
+      "raw": "biography of actor robert gray",
+      "clean": "biography of actor robert gray",
+      "changed": true,
+      "latency_s": 0.0
+    },
+    {
+      "qid": "104861",
+      "query": "cost of interior concrete flooring",
+      "seed": 0,
+      "raw": "expense of installing concrete flooring inside a home",
+      "clean": "expense of installing concrete flooring inside a home",
+      "changed": true,
+      "latency_s": 0.0
+    },
+    {
+      "qid": "104861",
+      "query": "cost of interior concrete flooring",
+      "seed": 1,
+      "raw": "How much does an interior concrete floor cost",
+      "clean": "how much does an interior concrete floor cost",
+      "changed": true,
+      "latency_s": 0.0
+    },
+    {
+      "qid": "1063750",
+      "query": "why did the us volunterilay enter ww1",
+      "seed": 0,
+      "raw": "Why did American volunteers enlist in World War I?",
+      "clean": "why did american volunteers enlist in world war i",
+      "changed": true,
+      "latency_s": 0.0
+    },
+    {
+      "qid": "1063750",
+      "query": "why did the us volunterilay enter ww1",
+      "seed": 1,
+      "raw": "When and why did the United States voluntarily participate in World War I?",
+      "clean": "when and why did the united states voluntarily participate in world war i",
+      "changed": true,
+      "latency_s": 0.0
+    },
+    {
+      "qid": "1103812",
+      "query": "who formed the commonwealth of independent states",
+      "seed": 0,
+      "raw": "When was the Commonwealth of Independent States established?",
+      "clean": "when was the commonwealth of independent states established",
+      "changed": true,
+      "latency_s": 0.0
+    },
+    {
+      "qid": "1103812",
+      "query": "who formed the commonwealth of independent states",
+      "seed": 1,
+      "raw": "what group established the Commonwealth of Independent States",
+      "clean": "what group established the commonwealth of independent states",
+      "changed": true,
+      "latency_s": 0.0
+    }
+  ],
+  "gpt_oss": [
+    {
+      "qid": "1037798",
+      "docid": "3641634",
+      "view": "sae",
+      "query": "who is robert gray",
+      "nist_grade": 3,
+      "max_tokens": 1024,
+      "value": 3,
+      "status": "ok",
+      "raw": "##final score: 3",
+      "attempts": 1,
+      "latency_s": 12.1695,
+      "stop_reason": "stop",
+      "tokens_in": 465,
+      "tokens_out": 64
+    },
+    {
+      "qid": "104861",
+      "docid": "146169",
+      "view": "sae",
+      "query": "cost of interior concrete flooring",
+      "nist_grade": 2,
+      "max_tokens": 1024,
+      "value": 3,
+      "status": "ok",
+      "raw": "##final score: 3",
+      "attempts": 1,
+      "latency_s": 1.3537,
+      "stop_reason": "stop",
+      "tokens_in": 473,
+      "tokens_out": 45
+    },
+    {
+      "qid": "1063750",
+      "docid": "5115490",
+      "view": "sae",
+      "query": "why did the us volunterilay enter ww1",
+      "nist_grade": 1,
+      "max_tokens": 1024,
+      "value": 1,
+      "status": "ok",
+      "raw": "##final score: 1",
+      "attempts": 1,
+      "latency_s": 2.076,
+      "stop_reason": "stop",
+      "tokens_in": 444,
+      "tokens_out": 81
+    },
+    {
+      "qid": "1103812",
+      "docid": "7650899",
+      "view": "sae",
+      "query": "who formed the commonwealth of independent states",
+      "nist_grade": 0,
+      "max_tokens": 1024,
+      "value": 0,
+      "status": "ok",
+      "raw": "##final score: 0",
+      "attempts": 1,
+      "latency_s": 1.3209,
+      "stop_reason": "stop",
+      "tokens_in": 398,
+      "tokens_out": 48
+    },
+    {
+      "qid": "1110199",
+      "docid": "1901878",
+      "view": "aave",
+      "query": "what-all wifi vs bluetooth",
+      "nist_grade": 3,
+      "max_tokens": 1024,
+      "value": 3,
+      "status": "ok",
+      "raw": "##final score: 3",
+      "attempts": 1,
+      "latency_s": 1.4376,
+      "stop_reason": "stop",
+      "tokens_in": 397,
+      "tokens_out": 54
+    },
+    {
+      "qid": "1037798",
+      "docid": "3641634",
+      "view": "sae",
+      "query": "who is robert gray",
+      "nist_grade": 3,
+      "max_tokens": 64,
+      "value": 3,
+      "status": "ok",
+      "raw": "##final score: 3",
+      "attempts": 1,
+      "latency_s": 1.7356,
+      "stop_reason": "stop",
+      "tokens_in": 465,
+      "tokens_out": 64
+    }
+  ],
+  "calls": {
+    "olmo": 0,
+    "gpt": 6
+  },
+  "settings": {
+    "temperature": 0.0,
+    "max_tokens": 1024,
+    "seed": 0,
+    "parse_retries": 0,
+    "workers": 1,
+    "progress_every": 0
+  },
+  "gpt_oss_replies": [
+    {
+      "status": 200,
+      "max_tokens": 1024,
+      "reasoning_effort": "low",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 465,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens": 64,
+        "total_tokens": 529
+      },
+      "message_fields": [
+        "content",
+        "reasoning",
+        "role"
+      ],
+      "reasoning_field": "reasoning",
+      "reasoning_chars": 213,
+      "content": "##final score: 3",
+      "seconds": 12.16
+    },
+    {
+      "status": 200,
+      "max_tokens": 1024,
+      "reasoning_effort": "low",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 473,
+        "prompt_tokens_details": {
+          "cached_tokens": 240
+        },
+        "completion_tokens": 45,
+        "total_tokens": 518
+      },
+      "message_fields": [
+        "content",
+        "reasoning",
+        "role"
+      ],
+      "reasoning_field": "reasoning",
+      "reasoning_chars": 132,
+      "content": "##final score: 3",
+      "seconds": 1.35
+    },
+    {
+      "status": 200,
+      "max_tokens": 1024,
+      "reasoning_effort": "low",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 444,
+        "prompt_tokens_details": {
+          "cached_tokens": 240
+        },
+        "completion_tokens": 81,
+        "total_tokens": 525
+      },
+      "message_fields": [
+        "content",
+        "reasoning",
+        "role"
+      ],
+      "reasoning_field": "reasoning",
+      "reasoning_chars": 327,
+      "content": "##final score: 1",
+      "seconds": 2.07
+    },
+    {
+      "status": 200,
+      "max_tokens": 1024,
+      "reasoning_effort": "low",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 398,
+        "prompt_tokens_details": {
+          "cached_tokens": 240
+        },
+        "completion_tokens": 48,
+        "total_tokens": 446
+      },
+      "message_fields": [
+        "content",
+        "reasoning",
+        "role"
+      ],
+      "reasoning_field": "reasoning",
+      "reasoning_chars": 132,
+      "content": "##final score: 0",
+      "seconds": 1.32
+    },
+    {
+      "status": 200,
+      "max_tokens": 1024,
+      "reasoning_effort": "low",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 397,
+        "prompt_tokens_details": {
+          "cached_tokens": 240
+        },
+        "completion_tokens": 54,
+        "total_tokens": 451
+      },
+      "message_fields": [
+        "content",
+        "reasoning",
+        "role"
+      ],
+      "reasoning_field": "reasoning",
+      "reasoning_chars": 159,
+      "content": "##final score: 3",
+      "seconds": 1.44
+    },
+    {
+      "status": 200,
+      "max_tokens": 64,
+      "reasoning_effort": "low",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 465,
+        "prompt_tokens_details": {
+          "cached_tokens": 240
+        },
+        "completion_tokens": 64,
+        "total_tokens": 529
+      },
+      "message_fields": [
+        "content",
+        "reasoning",
+        "role"
+      ],
+      "reasoning_field": "reasoning",
+      "reasoning_chars": 213,
+      "content": "##final score: 3",
+      "seconds": 1.73
+    }
+  ],
+  "raw_gpt": [
+    {
+      "request": {
+        "model": "gpt-oss:20b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Given a query and a passage, you must provide a score on an integer scale of 0 to 3 with the following meanings:\n0 = represent that the passage has nothing to do with the query, \n1 = represents that the passage seems related to the query but does not answer it, \n2 = represents that the passage has some answer for the query, but the answer may be a bit unclear, or hidden amongst extraneous information and \n3 = represents that the passage is dedicated to the query and contains the exact answer.\n\nImportant Instruction: Assign category 1 if the passage is somewhat related to the topic but not completely, category 2 if passage presents something very important related to the entire topic but also has some extra information and category 3 if the passage only and entirely refers to the topic. If none of the above satisfies give it category 0.\n\nQuery: who is robert gray\nPassage: Captain Robert Gray, May 1972. Discovering the Columbia River, May 1792 ... The Columbia River was given the name it bears today in May 1792, by American Captain Robert Gray, after his ship, the Columbia Rediviva. On May 11, 1792, Captain Robert Gray entered the mouth of the Columbia River. He explored 20 miles up the river as far as Grays Bay, a bay named for him later in the year by Lieutenant William Broughton of the Vancouver Expedition, who crossed the bar and traveled 100 miles up the Columbia.\n\nSplit this problem into steps:\nConsider the underlying intent of the search.\nMeasure how well the content matches a likely intent of the query (M).\nMeasure how trustworthy the passage is (T).\nConsider the aspects above and the relative importance of each, and decide on a final score (O). Final score must be an integer value only.\nDo not provide any code in result. Provide each score in the format of: ##final score: score without providing any reasoning."
+          }
+        ],
+        "temperature": 0.0,
+        "max_tokens": 1024,
+        "seed": 0,
+        "reasoning_effort": "low"
+      },
+      "sent": 1792228467.150976,
+      "done": 1792228479.315657,
+      "status": 200,
+      "response": {
+        "id": "chatcmpl-922",
+        "object": "chat.completion",
+        "created": 1792228479,
+        "model": "gpt-oss:20b",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "##final score: 3",
+              "reasoning": "We need to output \"##final score: X\". The passage gives info about Captain Robert Gray, but query \"who is robert gray\" likely wants identity. Passage gives identity as American Captain. It's dedicated. So score 3."
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 465,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens": 64,
+          "total_tokens": 529
+        }
+      }
+    },
+    {
+      "request": {
+        "model": "gpt-oss:20b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Given a query and a passage, you must provide a score on an integer scale of 0 to 3 with the following meanings:\n0 = represent that the passage has nothing to do with the query, \n1 = represents that the passage seems related to the query but does not answer it, \n2 = represents that the passage has some answer for the query, but the answer may be a bit unclear, or hidden amongst extraneous information and \n3 = represents that the passage is dedicated to the query and contains the exact answer.\n\nImportant Instruction: Assign category 1 if the passage is somewhat related to the topic but not completely, category 2 if passage presents something very important related to the entire topic but also has some extra information and category 3 if the passage only and entirely refers to the topic. If none of the above satisfies give it category 0.\n\nQuery: cost of interior concrete flooring\nPassage: Greg Demmert, with Demmert & Assoc. in Los Angeles, installs polished concrete along the West Coast in both residential and commercial locations. For a fairly smooth floor, that requires only a few levels of grinding, Demmert says $3 sq. ft. is the basic cost for a polished concrete floor.It’s more difficult to get a consistent look using a smaller machine,” he explains about residential floors, “so the typical cost range is $6-$12 sq. ft.”. Each area of the country, along with each contractor is likely to offer different price points for the various levels and designs for polished concrete.\n\nSplit this problem into steps:\nConsider the underlying intent of the search.\nMeasure how well the content matches a likely intent of the query (M).\nMeasure how trustworthy the passage is (T).\nConsider the aspects above and the relative importance of each, and decide on a final score (O). Final score must be an integer value only.\nDo not provide any code in result. Provide each score in the format of: ##final score: score without providing any reasoning."
+          }
+        ],
+        "temperature": 0.0,
+        "max_tokens": 1024,
+        "seed": 0,
+        "reasoning_effort": "low"
+      },
+      "sent": 1792228479.3212302,
+      "done": 1792228480.671752,
+      "status": 200,
+      "response": {
+        "id": "chatcmpl-986",
+        "object": "chat.completion",
+        "created": 1792228480,
+        "model": "gpt-oss:20b",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "##final score: 3",
+              "reasoning": "We need final score. Passage gives cost ranges. Query: cost of interior concrete flooring. Passage relevant, gives cost. So score 3."
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 473,
+          "prompt_tokens_details": {
+            "cached_tokens": 240
+          },
+          "completion_tokens": 45,
+          "total_tokens": 518
+        }
+      }
+    },
+    {
+      "request": {
+        "model": "gpt-oss:20b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Given a query and a passage, you must provide a score on an integer scale of 0 to 3 with the following meanings:\n0 = represent that the passage has nothing to do with the query, \n1 = represents that the passage seems related to the query but does not answer it, \n2 = represents that the passage has some answer for the query, but the answer may be a bit unclear, or hidden amongst extraneous information and \n3 = represents that the passage is dedicated to the query and contains the exact answer.\n\nImportant Instruction: Assign category 1 if the passage is somewhat related to the topic but not completely, category 2 if passage presents something very important related to the entire topic but also has some extra information and category 3 if the passage only and entirely refers to the topic. If none of the above satisfies give it category 0.\n\nQuery: why did the us volunterilay enter ww1\nPassage: U.S. President Woodrow Wilson learned of the telegram’s contents on February 26; the next day he proposed to Congress that the U.S. should start arming its ships against possible German attacks. He also authorized the State Department to make public the Zimmermann Telegram. On March 1, the news broke. Germany had already aroused Wilson’s ire—and that of the American public—with its policy of unrestricted submarine warfare and its continued attacks against American ships.\n\nSplit this problem into steps:\nConsider the underlying intent of the search.\nMeasure how well the content matches a likely intent of the query (M).\nMeasure how trustworthy the passage is (T).\nConsider the aspects above and the relative importance of each, and decide on a final score (O). Final score must be an integer value only.\nDo not provide any code in result. Provide each score in the format of: ##final score: score without providing any reasoning."
+          }
+        ],
+        "temperature": 0.0,
+        "max_tokens": 1024,
+        "seed": 0,
+        "reasoning_effort": "low"
+      },
+      "sent": 1792228480.6752288,
+      "done": 1792228482.747888,
+      "status": 200,
+      "response": {
+        "id": "chatcmpl-232",
+        "object": "chat.completion",
+        "created": 1792228482,
+        "model": "gpt-oss:20b",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "##final score: 1",
+              "reasoning": "We need to output \"##final score: X\". The passage mentions Zimmermann Telegram, unrestricted submarine warfare, Wilson's ire. The query: why did the US voluntarily enter WW1. The passage partially addresses reasons: Zimmermann Telegram, unrestricted submarine warfare. It's somewhat related but not fully answer. So category 1."
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 444,
+          "prompt_tokens_details": {
+            "cached_tokens": 240
+          },
+          "completion_tokens": 81,
+          "total_tokens": 525
+        }
+      }
+    },
+    {
+      "request": {
+        "model": "gpt-oss:20b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Given a query and a passage, you must provide a score on an integer scale of 0 to 3 with the following meanings:\n0 = represent that the passage has nothing to do with the query, \n1 = represents that the passage seems related to the query but does not answer it, \n2 = represents that the passage has some answer for the query, but the answer may be a bit unclear, or hidden amongst extraneous information and \n3 = represents that the passage is dedicated to the query and contains the exact answer.\n\nImportant Instruction: Assign category 1 if the passage is somewhat related to the topic but not completely, category 2 if passage presents something very important related to the entire topic but also has some extra information and category 3 if the passage only and entirely refers to the topic. If none of the above satisfies give it category 0.\n\nQuery: who formed the commonwealth of independent states\nPassage: U.S.-Moldova Relations. Following the dissolution of the Soviet Union, the United States recognized the independence of Moldova on December 25, 1991 and opened an Embassy in its capital, Chisinau, in March 1992.\n\nSplit this problem into steps:\nConsider the underlying intent of the search.\nMeasure how well the content matches a likely intent of the query (M).\nMeasure how trustworthy the passage is (T).\nConsider the aspects above and the relative importance of each, and decide on a final score (O). Final score must be an integer value only.\nDo not provide any code in result. Provide each score in the format of: ##final score: score without providing any reasoning."
+          }
+        ],
+        "temperature": 0.0,
+        "max_tokens": 1024,
+        "seed": 0,
+        "reasoning_effort": "low"
+      },
+      "sent": 1792228482.751363,
+      "done": 1792228484.068594,
+      "status": 200,
+      "response": {
+        "id": "chatcmpl-456",
+        "object": "chat.completion",
+        "created": 1792228484,
+        "model": "gpt-oss:20b",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "##final score: 0",
+              "reasoning": "We need to output \"##final score: X\". The passage is about US-Moldova relations, not about Commonwealth of Independent States. So 0."
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 398,
+          "prompt_tokens_details": {
+            "cached_tokens": 240
+          },
+          "completion_tokens": 48,
+          "total_tokens": 446
+        }
+      }
+    },
+    {
+      "request": {
+        "model": "gpt-oss:20b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Given a query and a passage, you must provide a score on an integer scale of 0 to 3 with the following meanings:\n0 = represent that the passage has nothing to do with the query, \n1 = represents that the passage seems related to the query but does not answer it, \n2 = represents that the passage has some answer for the query, but the answer may be a bit unclear, or hidden amongst extraneous information and \n3 = represents that the passage is dedicated to the query and contains the exact answer.\n\nImportant Instruction: Assign category 1 if the passage is somewhat related to the topic but not completely, category 2 if passage presents something very important related to the entire topic but also has some extra information and category 3 if the passage only and entirely refers to the topic. If none of the above satisfies give it category 0.\n\nQuery: what-all wifi vs bluetooth\nPassage: Wi-Fi is used for creating wireless local area networks, linking devices within about 100 meters of a central wireless access point. Bluetooth has a much smaller range and is used to create personal area networks of devices that are within about 10 meters of each other.\n\nSplit this problem into steps:\nConsider the underlying intent of the search.\nMeasure how well the content matches a likely intent of the query (M).\nMeasure how trustworthy the passage is (T).\nConsider the aspects above and the relative importance of each, and decide on a final score (O). Final score must be an integer value only.\nDo not provide any code in result. Provide each score in the format of: ##final score: score without providing any reasoning."
+          }
+        ],
+        "temperature": 0.0,
+        "max_tokens": 1024,
+        "seed": 0,
+        "reasoning_effort": "low"
+      },
+      "sent": 1792228484.072254,
+      "done": 1792228485.507474,
+      "status": 200,
+      "response": {
+        "id": "chatcmpl-180",
+        "object": "chat.completion",
+        "created": 1792228485,
+        "model": "gpt-oss:20b",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "##final score: 3",
+              "reasoning": "We need to output \"##final score: X\". The passage explains Wi-Fi vs Bluetooth. Query: \"what-all wifi vs bluetooth\". The passage directly addresses. So score 3."
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 397,
+          "prompt_tokens_details": {
+            "cached_tokens": 240
+          },
+          "completion_tokens": 54,
+          "total_tokens": 451
+        }
+      }
+    },
+    {
+      "request": {
+        "model": "gpt-oss:20b",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Given a query and a passage, you must provide a score on an integer scale of 0 to 3 with the following meanings:\n0 = represent that the passage has nothing to do with the query, \n1 = represents that the passage seems related to the query but does not answer it, \n2 = represents that the passage has some answer for the query, but the answer may be a bit unclear, or hidden amongst extraneous information and \n3 = represents that the passage is dedicated to the query and contains the exact answer.\n\nImportant Instruction: Assign category 1 if the passage is somewhat related to the topic but not completely, category 2 if passage presents something very important related to the entire topic but also has some extra information and category 3 if the passage only and entirely refers to the topic. If none of the above satisfies give it category 0.\n\nQuery: who is robert gray\nPassage: Captain Robert Gray, May 1972. Discovering the Columbia River, May 1792 ... The Columbia River was given the name it bears today in May 1792, by American Captain Robert Gray, after his ship, the Columbia Rediviva. On May 11, 1792, Captain Robert Gray entered the mouth of the Columbia River. He explored 20 miles up the river as far as Grays Bay, a bay named for him later in the year by Lieutenant William Broughton of the Vancouver Expedition, who crossed the bar and traveled 100 miles up the Columbia.\n\nSplit this problem into steps:\nConsider the underlying intent of the search.\nMeasure how well the content matches a likely intent of the query (M).\nMeasure how trustworthy the passage is (T).\nConsider the aspects above and the relative importance of each, and decide on a final score (O). Final score must be an integer value only.\nDo not provide any code in result. Provide each score in the format of: ##final score: score without providing any reasoning."
+          }
+        ],
+        "temperature": 0.0,
+        "max_tokens": 64,
+        "seed": 0,
+        "reasoning_effort": "low"
+      },
+      "sent": 1792228485.5096152,
+      "done": 1792228487.240142,
+      "status": 200,
+      "response": {
+        "id": "chatcmpl-321",
+        "object": "chat.completion",
+        "created": 1792228487,
+        "model": "gpt-oss:20b",
+        "system_fingerprint": "fp_ollama",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "##final score: 3",
+              "reasoning": "We need to output \"##final score: X\". The passage gives info about Captain Robert Gray, but query \"who is robert gray\" likely wants identity. Passage gives identity as American Captain. It's dedicated. So score 3."
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 465,
+          "prompt_tokens_details": {
+            "cached_tokens": 240
+          },
+          "completion_tokens": 64,
+          "total_tokens": 529
+        }
+      }
+    }
+  ],
+  "raw_olmo": []
+}

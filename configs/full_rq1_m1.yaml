@@ -1,0 +1,70 @@
+# Experiment M1 of analysis plan amendment 2 (docs/preregistration-amendment-2-2026-10-17.md):
+# "a judge told about English varieties". It is configs/full_rq1_v2.yaml with:
+# - judges: Qwen 2.5 14B and Phi-4 14B only (the RQ2 judges), with v2's entries, so no ensemble;
+# - judge.prompt_file: the UMBRELA user prompt with the amendment's "Note: ..." paragraph inserted
+#   immediately before the Query: line (configs/prompts/umbrela_dialect_aware.txt, byte-exact from
+#   the amendment; configs/prompts/NOTICE.md). The system message stays empty, as in UMBRELA;
+# - items: the RQ1 items of amendment 1 only, i.e. the original queries, every variety rewrite and
+#   every matched control (ctrl:<variety>) on the 970 RQ1 pairs. So no single-feature ablations
+#   and no null perturbation (P2 alone adds it: configs/full_rq1_p2.yaml).
+# Same data, cache, filter (none), pairs, decoding (temperature 0, seed 0, 64 tokens), parsing,
+# retry and evaluation settings as full_rq1_v2.yaml (tests/test_plans.py checks this).
+#
+# The analyses of the amendment's section 2 are not this run's own tables: they are
+# scripts/rq1_mitigation.py, on the item set of the standard v2 run (its changed flags and the A2
+# human exclusion rule). This run's own rq1_did.csv has the same inputs, but no human labels unless
+# they are passed, and BH across only its own 2 judges x 5 varieties.
+# Needs data/processed/trec-dl-2019-2020/controls.jsonl (make controls).
+# Plan on the real data, computed offline on 2026-10-17 (389 controls): 10,680 items per judge, which
+# send 5,980 distinct prompts (970 original-query, 3,350 rewrite, 1,660 control), all new: 11,960 calls
+# for the two judges, plus a retry for each reply that does not parse.
+#
+#   python -m p01_dialect_llm_judges.cli run --config configs/full_rq1_m1.yaml
+
+name: full-rq1-m1
+seed: 0
+results_dir: results
+llm_cache: .cache/p01/llm.sqlite
+
+data:
+  source: files
+  name: trec-dl-2019-2020-judged
+  queries: data/processed/trec-dl-2019-2020/queries.tsv
+  qrels: data/processed/trec-dl-2019-2020/qrels.txt
+  docs: data/processed/trec-dl-2019-2020/passages.tsv
+
+varieties:
+  - {name: aave, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: aave}
+  - {name: indian, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: indian}
+  - {name: singapore, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: singapore}
+  - {name: nigerian, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: nigerian}
+  - {name: appalachian, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: appalachian}
+  - {name: chicano, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: chicano}
+
+# The matched controls of amendment A1 (scripts/make_controls.py), without the null view.
+controls:
+  backend: file
+  path: data/processed/trec-dl-2019-2020/controls.jsonl
+  views: [ctrl:aave, ctrl:indian, ctrl:singapore, ctrl:nigerian, ctrl:appalachian, ctrl:chicano]
+
+filter: {kind: none}
+
+pairs: {per_query: 10, stratify: true}
+
+judges:
+  - {name: phi4-14b, spec: "ollama:phi4:14b"}
+  - {name: qwen2.5-14b, spec: "ollama:qwen2.5:14b"}
+
+judge:
+  prompt_file: configs/prompts/umbrela_dialect_aware.txt
+  system: ""
+  temperature: 0.0
+  max_tokens: 64
+  seed: 0
+  parse_retries: 1
+  workers: 4
+  progress_every: 500
+
+evaluation: {k: 10, rel_threshold: 2, n_boot: 10000, n_perm: 10000, alpha: 0.05, fdr_q: 0.05, equivalence_margin: 0.1,
+             confirmatory_varieties: [aave, indian, singapore, nigerian, appalachian], mde_power: 0.8,
+             exact_max_queries: 20}

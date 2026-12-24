@@ -1,0 +1,18 @@
+analysis: rq2_human_gaps
+source_run: results/full-rq2/20261221T012654Z
+human_labels: data/processed/trec-dl-2019-2020/meaning_check/human_labels.csv
+n_boot: 10000
+n_perm: 10000
+seed: 0
+alpha: 0.05
+fdr_q: 0.05
+k: 10
+ppi:
+  labeled_queries:
+  - 5
+  - 10
+  - 20
+  repeats: 500
+  alpha: 0.1
+amendment: docs/preregistration-amendment-2026-10-16.md, section 2 (RQ2 gaps; RQ3
+  gap target)

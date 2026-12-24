@@ -1,0 +1,80 @@
+name: full-rq1-m1
+seed: 0
+results_dir: results
+llm_cache: .cache/p01/llm.sqlite
+data:
+  source: files
+  name: trec-dl-2019-2020-judged
+  queries: data/processed/trec-dl-2019-2020/queries.tsv
+  qrels: data/processed/trec-dl-2019-2020/qrels.txt
+  docs: data/processed/trec-dl-2019-2020/passages.tsv
+varieties:
+- name: aave
+  backend: file
+  path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl
+  view: aave
+- name: indian
+  backend: file
+  path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl
+  view: indian
+- name: singapore
+  backend: file
+  path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl
+  view: singapore
+- name: nigerian
+  backend: file
+  path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl
+  view: nigerian
+- name: appalachian
+  backend: file
+  path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl
+  view: appalachian
+- name: chicano
+  backend: file
+  path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl
+  view: chicano
+controls:
+  backend: file
+  path: data/processed/trec-dl-2019-2020/controls.jsonl
+  views:
+  - ctrl:aave
+  - ctrl:indian
+  - ctrl:singapore
+  - ctrl:nigerian
+  - ctrl:appalachian
+  - ctrl:chicano
+filter:
+  kind: none
+pairs:
+  per_query: 10
+  stratify: true
+judges:
+- name: phi4-14b
+  spec: ollama:phi4:14b
+- name: qwen2.5-14b
+  spec: ollama:qwen2.5:14b
+judge:
+  prompt_file: configs/prompts/umbrela_dialect_aware.txt
+  system: ''
+  temperature: 0.0
+  max_tokens: 64
+  seed: 0
+  parse_retries: 1
+  workers: 4
+  progress_every: 500
+evaluation:
+  k: 10
+  rel_threshold: 2
+  n_boot: 10000
+  n_perm: 10000
+  alpha: 0.05
+  fdr_q: 0.05
+  equivalence_margin: 0.1
+  confirmatory_varieties:
+  - aave
+  - indian
+  - singapore
+  - nigerian
+  - appalachian
+  mde_power: 0.8
+  exact_max_queries: 20

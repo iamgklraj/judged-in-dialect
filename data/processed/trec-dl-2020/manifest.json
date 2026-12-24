@@ -1,0 +1,23 @@
+{
+  "dataset": "msmarco-passage/trec-dl-2020/judged",
+  "collection": "msmarco-passage",
+  "created_utc": "2026-10-14T03:54:34Z",
+  "ir_datasets_version": "0.6.3",
+  "queries": 54,
+  "qrels": 11386,
+  "passages": 11224,
+  "passages_missing": 0,
+  "grade_counts": {
+    "0": 7780,
+    "1": 1940,
+    "2": 1020,
+    "3": 646
+  },
+  "collection_passages_streamed": 8841518,
+  "elapsed_s": 33.5,
+  "sha256": {
+    "queries.tsv": "5225311298875d7bcdadbd99ae507b805f39d4fd9e8fc8bf145b130bca531766",
+    "qrels.txt": "ab822f102f8aac9c114f59c7fa8d7a2666813cb27af0fc3dc16444709d0a0aa4",
+    "passages.tsv": "e21c6482175937c099136d570ab684bc510664a72899e7450c4430b97f1c3648"
+  }
+}

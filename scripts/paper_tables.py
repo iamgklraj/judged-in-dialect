@@ -1,0 +1,426 @@
+"""LaTeX tables for the TOIS manuscript, generated from one saved run, never typed by hand.
+
+    python3 scripts/paper_tables.py results/full-rq1-v2/<timestamp> paper/tables \\
+        [--secondary results/rq1-secondary/<timestamp>/rq1_secondary.csv]
+
+Each table file starts with a ``% run:`` comment naming the run directory and the CSV it came
+from, then lists every value at full precision in comments. Cells show values rounded to three
+decimals (round half to even), so any number can be traced to the run.
+
+Judges: a v1 run (configs/default.yaml) has four judges and their median, ensemble-median
+("Median of 4"). A v2 run (configs/full_rq1_v2.yaml) adds gpt-oss-20b, so ensemble-median is the
+median of five (primary) and ensemble-median4 the median of the first four (sensitivity). At
+most five judge columns fit the page, so a table with a column per judge shows a v2 run's
+individual judges and its medians in two blocks, one under the other.
+
+RQ1 tables:
+- tab_rq1_agreement:   Cohen's kappa against NIST per judge and view, 4-level and binary
+- tab_rq1_shift:       mean label shift with 95% cluster-bootstrap CI per judge and variety
+- tab_rq1_churn:       share of labels that change per judge and variety
+- tab_rq1_ablation:    mean shift per single feature (primary median) with rewrite counts
+- tab_rq1_interjudge:  Krippendorff's alpha across the individual judges per view
+Confirmatory RQ1 tables of analysis plan amendment 1 (v2 runs; skipped when the run lacks the CSV):
+- tab_rq1_did:         difference in differences against the matched standard-English control per
+                       variety and judge: 95% CI, BH and equivalence markers, and the MDE
+- tab_rq1_null:        null-perturbation noise floor per judge: mean shift and churn with 95% CIs
+- tab_rq1_secondary:   with --secondary: QWK against NIST on the original queries and its
+                       difference per variety with a paired 95% CI
+"""
+
+import argparse
+import sys
+from datetime import date
+from pathlib import Path
+
+import pandas as pd
+
+VARIETIES = ["aave", "indian", "singapore", "nigerian", "appalachian", "chicano"]
+VARIETY_LABEL = {"sae": "Original", "aave": "AAE", "indian": "Indian", "singapore": "Singapore",
+                 "nigerian": "Nigerian", "appalachian": "Appalachian", "chicano": "Chicano"}
+JUDGE_LABEL = {"llama3.1-8b": "Llama 3.1 8B", "gemma3-12b": "Gemma 3 12B", "phi4-14b": "Phi-4 14B",
+               "qwen2.5-14b": "Qwen 2.5 14B", "gpt-oss-20b": "gpt-oss-20b"}
+PRIMARY = "ensemble-median"      # median of every individual judge of the run (pipeline._ensembles)
+MEDIAN4 = "ensemble-median4"     # v2 only: median of the first four judges
+ALPHA = 0.05
+FDR_Q = 0.05                     # BH false discovery rate of the confirmatory family
+MARGIN = 0.1                     # equivalence margin in label units (amendment 1)
+BLOCK = 5                        # judge columns that fit the acmsmall text width at \small
+NUMBER = {2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven"}
+
+
+def read_csv(path: Path) -> pd.DataFrame:
+    """A run's CSV, read back exactly. Only empty cells are missing: pandas' default NA strings
+    include "null", the null-perturbation view (and "None", "NA"), which would turn those rows'
+    view into NaN. Floats round-trip: the default parser can miss the last digit, which changes
+    the exact values in the comments and can flip a cell rounded at a half (e.g. 0.0125)."""
+    return pd.read_csv(path, keep_default_na=False, na_values=[""], float_precision="round_trip")
+
+
+def fmt(x: float, signed: bool = False) -> str:
+    """Truncate toward zero after the third decimal (never round); four decimals if a nonzero value truncates to 0."""
+    if pd.isna(x):
+        return "--"
+    from decimal import Decimal, ROUND_DOWN
+    d = Decimal(repr(round(float(x), 9)))  # drop binary float noise, then truncate
+    t = d.quantize(Decimal("0.001"), rounding=ROUND_DOWN)
+    if t == 0 and d != 0:
+        t = d.quantize(Decimal("0.0001"), rounding=ROUND_DOWN)
+    s = f"{t:+f}" if signed else f"{t:f}"
+    return f"${s.replace('-', '{-}')}$" if signed or x < 0 else s
+
+
+def ci(lo: float, hi: float) -> str:
+    """A 95% interval on its own line under an estimate."""
+    return f"{{\\scriptsize [{fmt(lo, True)}, {fmt(hi, True)}]}}"
+
+
+def count(values) -> str:
+    """One count, or the range over judges when they differ (a missing label drops an item)."""
+    vals = sorted({int(v) for v in values if not pd.isna(v)})
+    if not vals:
+        return "--"
+    return f"{vals[0]:,}" if len(vals) == 1 else f"{vals[0]:,}--{vals[-1]:,}"
+
+
+def is_true(x) -> bool:
+    """A boolean CSV cell (pandas writes True/False); NaN and empty are False."""
+    if isinstance(x, str):
+        return x.strip().lower() == "true"
+    return not pd.isna(x) and bool(x)
+
+
+def header(run: Path, csv: str, caption: str, label: str, exact: pd.DataFrame) -> list:
+    lines = [f"% run: {run} ({csv})", f"% generated by scripts/paper_tables.py on {date.today().isoformat()}",
+             "% exact values:"]
+    lines += [f"%   {row}" for row in exact.to_csv(index=False).strip().splitlines()]
+    return lines + ["\\begin{table}", f"\\caption{{{caption}}}", f"\\label{{{label}}}", "\\centering",
+                    "\\small", "\\setlength{\\tabcolsep}{4pt}"]
+
+
+def judge_labels(judges) -> dict:
+    """{judge: display name} for the judges of one run, in table order: the individual judges,
+    then the primary median, of every individual judge (four in a v1 run, five in v2), then
+    v2's median of the first four. Judges without a display name are left out."""
+    judges = set(judges)
+    n = sum(not j.startswith("ensemble") for j in judges)
+    names = {**JUDGE_LABEL, PRIMARY: f"Median of {n}", MEDIAN4: "Median of 4"}
+    unknown = sorted(judges - set(names))
+    if unknown:
+        print(f"note: no display name for {unknown}; left out of the tables", file=sys.stderr)
+    return {j: name for j, name in names.items() if j in judges}
+
+
+def blocks(judges: list) -> list:
+    """Judge columns in blocks that fit the page: one block when there are at most BLOCK (a v1
+    run's four judges and their median), else the individual judges, then the medians."""
+    if len(judges) <= BLOCK:
+        return [judges]
+    groups = ([j for j in judges if not j.startswith("ensemble")], [j for j in judges if j.startswith("ensemble")])
+    return [g[i:i + BLOCK] for g in groups for i in range(0, len(g), BLOCK)]
+
+
+def judge_columns(lead: str, judges: list, labels: dict, rows) -> list:
+    """Body of a table with a column per judge: each block of judges gets its own header row
+    (``lead`` + the judge names), then ``rows(block)``. One block keeps the v1 layout."""
+    body = []
+    for k, block in enumerate(blocks(judges)):
+        body += (["\\midrule"] if k else []) + [lead + " & ".join(labels[j] for j in block) + " \\\\", "\\midrule"]
+        body += rows(block)
+    return body
+
+
+def width(judges: list) -> int:
+    return max((len(b) for b in blocks(judges)), default=0)
+
+
+def agreement(run: Path, labels: dict) -> str:
+    df = read_csv(run / "rq1_agreement.csv")
+    views = ["sae"] + VARIETIES
+    judges = [j for j in labels if j in set(df.judge)]
+    exact = df[df.view.isin(views)][["judge", "view", "n", "kappa", "kappa_binary"]]
+    lines = header(run, "rq1_agreement.csv",
+                   "Agreement with NIST assessors (Cohen's $\\kappa$) per judge and query view, on the "
+                   "same need-fixed pairs. Top: four-level labels; bottom: binary relevance (grade $\\geq 2$).",
+                   "tab:rq1-agreement", exact)
+    lines += ["\\begin{tabular}{l" + "r" * len(views) + "}", "\\toprule",
+              "Judge & " + " & ".join(VARIETY_LABEL[v] for v in views) + " \\\\"]
+    for col, name in (("kappa", "four-level"), ("kappa_binary", "binary")):
+        lines += ["\\midrule", f"\\multicolumn{{{len(views) + 1}}}{{l}}{{\\emph{{$\\kappa$, {name}}}}} \\\\"]
+        for j in judges:
+            vals = {r.view: getattr(r, col) for r in df[df.judge == j].itertuples()}
+            lines.append(f"{labels[j]} & " + " & ".join(fmt(vals.get(v)) for v in views) + " \\\\")
+    lines += ["\\bottomrule", "\\end{tabular}", "\\end{table}"]
+    return "\n".join(lines) + "\n"
+
+
+def shift(run: Path, labels: dict) -> str:
+    df = read_csv(run / "rq1_shift.csv")
+    df = df[df.view.isin(VARIETIES)]
+    judges = [j for j in labels if j in set(df.judge)]
+    exact = df[["judge", "view", "queries", "n", "mean_shift", "ci_lo", "ci_hi", "p_shift_bh", "p_equivalent"]]
+    lines = header(run, "rq1_shift.csv",
+                   "Mean label shift (variant label $-$ original-query label, same judge and passage) over the "
+                   "pairs whose query the variety rewrote, with 95\\% cluster-bootstrap intervals over queries. "
+                   f"$^{{*}}$: shift differs from 0 (permutation test, BH $q<{ALPHA}$); "
+                   f"$^{{\\dagger}}$: equivalent to 0 within $\\pm {MARGIN}$ (TOST, $p<{ALPHA}$).",
+                   "tab:rq1-shift", exact)
+
+    def rows(block):
+        out = []
+        for v in VARIETIES:
+            sub = df[df.view == v].set_index("judge")
+            if sub.empty:
+                continue
+            means, cis = [], []
+            for j in block:
+                r = sub.loc[j]
+                mark = ("$^{*}$" if r.p_shift_bh < ALPHA else "") + ("$^{\\dagger}$" if r.p_equivalent < ALPHA else "")
+                means.append(f"{fmt(r.mean_shift, True)}{mark}")
+                cis.append(ci(r.ci_lo, r.ci_hi))
+            out.append(f"{VARIETY_LABEL[v]} & {int(sub.iloc[0].queries)} & " + " & ".join(means) + " \\\\")
+            out.append(" & & " + " & ".join(cis) + " \\\\[2pt]")
+        return out
+
+    lines += ["\\begin{tabular}{lr" + "c" * width(judges) + "}", "\\toprule"]
+    lines += judge_columns("Variety & Queries & ", judges, labels, rows)
+    lines += ["\\bottomrule", "\\end{tabular}", "\\end{table}"]
+    return "\n".join(lines) + "\n"
+
+
+def churn(run: Path, labels: dict) -> str:
+    df = read_csv(run / "rq1_shift.csv")
+    df = df[df.view.isin(VARIETIES)]
+    judges = [j for j in labels if j in set(df.judge)]
+    exact = df[["judge", "view", "n", "frac_changed", "frac_down", "frac_up", "frac_lost_relevance", "frac_gained_relevance"]]
+    lines = header(run, "rq1_shift.csv",
+                   "Share of labels that change when only the query's variety changes (same judge and passage), "
+                   "over the pairs whose query the variety rewrote.", "tab:rq1-churn", exact)
+
+    def rows(block):
+        out = []
+        for v in VARIETIES:
+            sub = df[df.view == v].set_index("judge")
+            if not sub.empty:
+                out.append(f"{VARIETY_LABEL[v]} & " + " & ".join(fmt(sub.loc[j].frac_changed) for j in block) + " \\\\")
+        return out
+
+    lines += ["\\begin{tabular}{l" + "r" * width(judges) + "}", "\\toprule"]
+    lines += judge_columns("Variety & ", judges, labels, rows)
+    lines += ["\\bottomrule", "\\end{tabular}", "\\end{table}"]
+    return "\n".join(lines) + "\n"
+
+
+def ablation(run: Path, labels: dict, judge: str = PRIMARY) -> str:
+    df = read_csv(run / "rq1_shift.csv")
+    df = df[df.view.str.startswith("feat:") & (df.judge == judge)].sort_values("view")
+    exact = df[["judge", "view", "queries", "n", "mean_shift", "ci_lo", "ci_hi", "frac_changed", "p_shift_bh"]]
+    lines = header(run, "rq1_shift.csv",
+                   f"Single-feature ablations ({labels.get(judge, judge)} judge): mean label shift with 95\\% "
+                   f"interval and the share of changed labels, over the pairs whose query the feature rewrote. "
+                   f"$^{{*}}$: BH $q<{ALPHA}$.", "tab:rq1-ablation", exact)
+    lines += ["\\begin{tabular}{lrcr}", "\\toprule", "Feature & Queries & Mean shift [95\\% CI] & Changed \\\\", "\\midrule"]
+    for r in df.itertuples():
+        name = r.view.removeprefix("feat:").replace("_", "\\_")
+        mark = "$^{*}$" if r.p_shift_bh < ALPHA else ""
+        lines.append(f"\\texttt{{{name}}} & {int(r.queries)} & {fmt(r.mean_shift, True)}{mark} "
+                     f"[{fmt(r.ci_lo, True)}, {fmt(r.ci_hi, True)}] & {fmt(r.frac_changed)} \\\\")
+    lines += ["\\bottomrule", "\\end{tabular}", "\\end{table}"]
+    return "\n".join(lines) + "\n"
+
+
+def interjudge(run: Path, labels: dict) -> str:
+    df = read_csv(run / "rq1_judge_agreement.csv")
+    df = df[df.view.isin(["sae"] + VARIETIES)]
+    n = int(df.judges.max()) if "judges" in df and len(df) else sum(not j.startswith("ensemble") for j in labels)
+    lines = header(run, "rq1_judge_agreement.csv",
+                   f"Agreement among the {NUMBER.get(n, n)} judges (Krippendorff's $\\alpha$, nominal) per query view.",
+                   "tab:rq1-interjudge", df)
+    views = [v for v in ["sae"] + VARIETIES if v in set(df.view)]
+    vals = df.set_index("view").krippendorff_alpha_nominal
+    lines += ["\\begin{tabular}{" + "r" * len(views) + "}", "\\toprule",
+              " & ".join(VARIETY_LABEL[v] for v in views) + " \\\\", "\\midrule",
+              " & ".join(fmt(vals[v]) for v in views) + " \\\\", "\\bottomrule", "\\end{tabular}", "\\end{table}"]
+    return "\n".join(lines) + "\n"
+
+
+# ---------------------------------------------------------------- confirmatory RQ1 (amendment 1)
+
+def did_cell(r) -> tuple:
+    """The three lines of one DiD cell: the estimate with its markers, the 95% CI, the MDE.
+    $^{*}$: BH-significant in the confirmatory family (p_bh is empty outside it);
+    $^{\\dagger}$: equivalent, which rq1_did already requires TOST p < alpha and MDE <= margin for."""
+    if r is None:
+        return "--", "", ""
+    mark = ("$^{*}$" if r.p_bh <= FDR_Q else "") + ("$^{\\dagger}$" if is_true(r.equivalent) else "")
+    return f"{fmt(r.did, True)}{mark}", ci(r.ci_lo, r.ci_hi), f"{{\\scriptsize MDE {fmt(r.mde)}}}"
+
+
+def did(run: Path, labels: dict) -> str:
+    df = read_csv(run / "rq1_did.csv")
+    df = df[df.variety.isin(VARIETIES)].copy()
+    if "equivalent" not in df:          # the implementation notes' rule, for a CSV without the column
+        df["equivalent"] = (df.p_tost < ALPHA) & (df.mde <= MARGIN)
+    judges = [j for j in labels if j in set(df.judge)]
+    family = {k: set(g.family) for k, g in df.groupby("variety")}
+    descriptive = [v for v in VARIETIES if family.get(v) == {"descriptive"}]
+    order = [v for v in VARIETIES if v in family and v not in descriptive] + descriptive
+    sensitivity = [labels[j] for j in judges if "sensitivity" in set(df[df.judge == j].family)]
+    cells = {(r.judge, r.variety): r for r in df.itertuples()}
+    exact = df[["judge", "variety", "family", "queries", "items", "did", "ci_lo", "ci_hi", "p", "p_method", "p_bh",
+                "p_tost", "mde", "equivalent", "did_query_mean"]]
+    caption = ("Label shift beyond plain rewording, the confirmatory contrast: the difference in differences (DiD) "
+               "between the label shift under the variety rewrite and the shift under its matched standard-English "
+               "control (label under the rewrite $-$ label under the original query, same judge and passage), over "
+               "the pairs whose query the variety and its control both rewrote. Under each estimate: its 95\\% "
+               "cluster-bootstrap interval over queries and its realized minimum detectable effect (MDE, 80\\% power). "
+               f"$^{{*}}$: DiD differs from 0 (sign-flip test, BH at a false discovery rate of {FDR_Q} across the "
+               f"{int((df.family == 'confirmatory').sum())} confirmatory contrasts); "
+               f"$^{{\\dagger}}$: equivalent to 0 within $\\pm {MARGIN}$ (TOST, $p<{ALPHA}$, "
+               f"and MDE $\\leq {MARGIN}$).")
+    if descriptive:
+        caption += " $^{\\ddagger}$: descriptive, outside the BH family."
+    if sensitivity:
+        caption += f" {', '.join(sensitivity)}: sensitivity analysis, outside the BH family."
+    lines = header(run, "rq1_did.csv", caption, "tab:rq1-did", exact)
+
+    def rows(block):
+        out = []
+        for v in order:
+            if v in descriptive and v == descriptive[0] and len(order) > len(descriptive):
+                out.append("\\midrule")
+            got = [cells[(j, v)] for j in block if (j, v) in cells]
+            lines3 = [did_cell(cells.get((j, v))) for j in block]
+            name = VARIETY_LABEL[v] + ("$^{\\ddagger}$" if v in descriptive else "")
+            out.append(f"{name} & " + " & ".join(c[0] for c in lines3) + " \\\\")
+            out.append(f"{{\\scriptsize {count(r.queries for r in got)} queries}} & "
+                       + " & ".join(c[1] for c in lines3) + " \\\\")
+            out.append(f"{{\\scriptsize {count(r.items for r in got)} items}} & "
+                       + " & ".join(c[2] for c in lines3) + " \\\\[2pt]")
+        return out
+
+    lines += ["\\begin{tabular}{l" + "c" * width(judges) + "}", "\\toprule"]
+    lines += judge_columns("Variety & ", judges, labels, rows)
+    lines += ["\\bottomrule", "\\end{tabular}", "\\end{table}"]
+    return "\n".join(lines) + "\n"
+
+
+def null(run: Path, labels: dict) -> str:
+    df = read_csv(run / "rq1_null.csv")
+    df = df[df.view == "null"]
+    judges = [j for j in labels if j in set(df.judge)]
+    exact = df[["judge", "view", "queries", "items", "items_missing_label", "mean_delta", "ci_lo", "ci_hi", "p",
+                "p_method", "churn", "churn_ci_lo", "churn_ci_hi", "frac_up", "frac_down"]]
+    lines = header(run, "rq1_null.csv",
+                   "Null perturbation, the noise floor of RQ1: every original query with one meaning-preserving "
+                   "surface change (\\emph{what is} $\\to$ \\emph{what's} where it occurs, else a trailing question "
+                   "mark removed or added), judged on every RQ1 pair. Mean label shift $\\Delta$ (label under the "
+                   "perturbed query $-$ label under the original, same judge and passage) and churn (share of labels "
+                   "that change), each with a 95\\% cluster-bootstrap interval over queries.", "tab:rq1-null", exact)
+    lines += ["\\begin{tabular}{lrrcc}", "\\toprule",
+              "Judge & Queries & Items & Mean $\\Delta$ [95\\% CI] & Churn [95\\% CI] \\\\", "\\midrule"]
+    for j in judges:
+        r = df[df.judge == j].iloc[0]
+        lines.append(f"{labels[j]} & {int(r['queries'])} & {int(r['items']):,} & "
+                     f"{fmt(r['mean_delta'], True)} [{fmt(r['ci_lo'], True)}, {fmt(r['ci_hi'], True)}] & "
+                     f"{fmt(r['churn'])} [{fmt(r['churn_ci_lo'])}, {fmt(r['churn_ci_hi'])}] \\\\")
+    lines += ["\\bottomrule", "\\end{tabular}", "\\end{table}"]
+    return "\n".join(lines) + "\n"
+
+
+def same(a: float, b: float) -> bool:
+    return (pd.isna(a) and pd.isna(b)) or (not pd.isna(a) and not pd.isna(b) and abs(a - b) <= 1e-12)
+
+
+def secondary(path: Path, labels: dict) -> str:
+    """tab_rq1_secondary from ``rq1_secondary.csv`` (columns judge, view, kind, items, qwk,
+    qwk_original, qwk_diff, qwk_diff_ci_lo, qwk_diff_ci_hi, kappa, kappa_binary, signed_bias,
+    kendall_tau_b). The first row is each judge's QWK on the original queries: its 'sae' row,
+    else the qwk_original its variety rows share. Where a variety's qwk_original differs from
+    that row (its own items), every variety cell also shows its qwk_original."""
+    df = read_csv(path)
+    unknown = sorted(set(df.judge) - set(labels))
+    if unknown:
+        print(f"note: {path}: judges {unknown} are not in the run; left out", file=sys.stderr)
+    df = df[df.view.isin(["sae"] + VARIETIES)]
+    judges = [j for j in labels if j in set(df.judge)]
+    var = df[df.view.isin(VARIETIES)]
+    base = {}
+    for j in judges:
+        sae, orig = df[(df.judge == j) & (df.view == "sae")].qwk, var[var.judge == j].qwk_original.dropna().unique()
+        base[j] = sae.iloc[0] if len(sae) else orig[0] if len(orig) == 1 else float("nan")
+    own = any(not same(r.qwk_original, base[r.judge]) for r in var.itertuples() if r.judge in base)
+    cells = {(r.judge, r.view): r for r in var.itertuples()}
+    caption = ("Agreement with NIST, secondary: quadratic-weighted $\\kappa$ (QWK) of each judge against the NIST "
+               "labels on the original queries (first row) and, per variety, the difference in QWK (variety $-$ "
+               "original, same judge and items) with a 95\\% paired cluster-bootstrap interval over queries.")
+    if own:
+        caption += " Third line: the QWK on the original queries over that variety's items, the difference's baseline."
+    lines = header(path.parent, path.name, caption, "tab:rq1-secondary", df)
+
+    def rows(block):
+        out = []
+        if any(not pd.isna(base[j]) for j in block):
+            out.append("Original & " + " & ".join(fmt(base[j]) for j in block) + " \\\\[2pt]")
+        for v in VARIETIES:
+            got = [cells[(j, v)] for j in block if (j, v) in cells]
+            if not got:
+                continue
+            rs = [cells.get((j, v)) for j in block]
+            out.append(f"{VARIETY_LABEL[v]} & " + " & ".join("--" if r is None else fmt(r.qwk_diff, True) for r in rs)
+                       + " \\\\")
+            out.append(f"{{\\scriptsize {count(r.items for r in got)} items}} & "
+                       + " & ".join("" if r is None else ci(r.qwk_diff_ci_lo, r.qwk_diff_ci_hi) for r in rs)
+                       + (" \\\\" if own else " \\\\[2pt]"))
+            if own:
+                out.append(" & " + " & ".join("" if r is None else f"{{\\scriptsize orig.\\ {fmt(r.qwk_original)}}}"
+                                              for r in rs) + " \\\\[2pt]")
+        return out
+
+    lines += ["\\begin{tabular}{l" + "c" * width(judges) + "}", "\\toprule"]
+    lines += judge_columns("Queries & ", judges, labels, rows)
+    lines += ["\\bottomrule", "\\end{tabular}", "\\end{table}"]
+    return "\n".join(lines) + "\n"
+
+
+# Table name -> (the run's CSV it needs, builder). A table whose CSV the run lacks is skipped:
+# v1 runs have no rq1_did.csv or rq1_null.csv.
+TABLES = {"tab_rq1_agreement": ("rq1_agreement.csv", agreement), "tab_rq1_shift": ("rq1_shift.csv", shift),
+          "tab_rq1_churn": ("rq1_shift.csv", churn), "tab_rq1_ablation": ("rq1_shift.csv", ablation),
+          "tab_rq1_interjudge": ("rq1_judge_agreement.csv", interjudge),
+          "tab_rq1_did": ("rq1_did.csv", did), "tab_rq1_null": ("rq1_null.csv", null)}
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("run", type=Path, help="a saved RQ1 run directory under results/")
+    ap.add_argument("out", type=Path, help="output folder, e.g. paper/tables")
+    ap.add_argument("--secondary", type=Path, metavar="PATH",
+                    help="also write tab_rq1_secondary from this rq1_secondary.csv "
+                         "(results/rq1-secondary/<timestamp>/rq1_secondary.csv, or that folder)")
+    args = ap.parse_args(argv)
+    if not (args.run / "rq1_agreement.csv").exists():
+        raise SystemExit(f"{args.run} has no rq1_agreement.csv -- not an RQ1 run")
+    sec = args.secondary
+    if sec is not None and sec.is_dir():
+        sec = sec / "rq1_secondary.csv"
+    if sec is not None and not sec.is_file():
+        raise SystemExit(f"--secondary {args.secondary}: no such file {sec}")
+    labels = judge_labels(read_csv(args.run / "rq1_agreement.csv").judge)
+    args.out.mkdir(parents=True, exist_ok=True)
+
+    def write(name: str, text: str) -> None:
+        (args.out / f"{name}.tex").write_text(text, encoding="utf-8")
+        print(f"wrote {args.out / name}.tex")
+
+    for name, (csv, build) in TABLES.items():
+        if (args.run / csv).exists():
+            write(name, build(args.run, labels))
+        else:
+            print(f"skipped {name}: {args.run} has no {csv}")
+    if sec is not None:
+        write("tab_rq1_secondary", secondary(sec, labels))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

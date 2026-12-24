@@ -1,0 +1,70 @@
+# Experiment P2 of analysis plan amendment 2 (docs/preregistration-amendment-2-2026-10-17.md):
+# "a second, simpler relevance prompt". It is configs/full_rq1_v2.yaml with:
+# - judges: Qwen 2.5 14B and Phi-4 14B only (the RQ2 judges), with v2's entries, so no ensemble;
+# - judge.prompt_file: the amendment's P2 prompt (configs/prompts/simple_relevance_p2.txt,
+#   byte-exact), which replaces the UMBRELA user prompt, with an empty system message;
+# - items: the RQ1 items of amendment 1 (original queries, variety rewrites, matched controls) plus
+#   the null perturbation, all on the 970 RQ1 pairs; no single-feature ablations.
+# Same data, cache, filter (none), pairs, decoding (temperature 0, seed 0, 64 tokens), parsing,
+# retry and evaluation settings as full_rq1_v2.yaml (tests/test_plans.py checks this). The parser
+# and its retry reminder are amendment 1's: a reply "N" or "Answer: N" parses; "Answer: N." does
+# not on the first attempt and gets the one retry (tests/test_amendment2_prompts.py).
+#
+# The prompt-robustness analyses of the amendment's section 2 are scripts/rq1_mitigation.py, on the
+# item set of the standard v2 run (with the A2 human labels). This run's own rq1_did.csv has the
+# same inputs and BH family (2 judges x 5 varieties = 10 contrasts), but no human labels unless they
+# are passed; rq1_null.csv is P2's noise floor.
+# Needs data/processed/trec-dl-2019-2020/controls.jsonl (make controls).
+# Plan on the real data, computed offline on 2026-10-17: 11,650 items per judge, 6,830 distinct prompts
+# (M1's 5,980 + 850 null: for 12 queries the null perturbation equals a matched control), all new:
+# 13,660 calls for the two judges, plus a retry for each reply that does not parse.
+#
+#   python -m p01_dialect_llm_judges.cli run --config configs/full_rq1_p2.yaml
+
+name: full-rq1-p2
+seed: 0
+results_dir: results
+llm_cache: .cache/p01/llm.sqlite
+
+data:
+  source: files
+  name: trec-dl-2019-2020-judged
+  queries: data/processed/trec-dl-2019-2020/queries.tsv
+  qrels: data/processed/trec-dl-2019-2020/qrels.txt
+  docs: data/processed/trec-dl-2019-2020/passages.tsv
+
+varieties:
+  - {name: aave, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: aave}
+  - {name: indian, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: indian}
+  - {name: singapore, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: singapore}
+  - {name: nigerian, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: nigerian}
+  - {name: appalachian, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: appalachian}
+  - {name: chicano, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: chicano}
+
+# The controls section of full_rq1_v2.yaml: the matched controls and the null perturbation.
+controls:
+  backend: file
+  path: data/processed/trec-dl-2019-2020/controls.jsonl
+  views: [ctrl:aave, ctrl:indian, ctrl:singapore, ctrl:nigerian, ctrl:appalachian, ctrl:chicano, "null"]   # quoted: bare null is YAML for None
+
+filter: {kind: none}
+
+pairs: {per_query: 10, stratify: true}
+
+judges:
+  - {name: phi4-14b, spec: "ollama:phi4:14b"}
+  - {name: qwen2.5-14b, spec: "ollama:qwen2.5:14b"}
+
+judge:
+  prompt_file: configs/prompts/simple_relevance_p2.txt
+  system: ""
+  temperature: 0.0
+  max_tokens: 64
+  seed: 0
+  parse_retries: 1
+  workers: 4
+  progress_every: 500
+
+evaluation: {k: 10, rel_threshold: 2, n_boot: 10000, n_perm: 10000, alpha: 0.05, fdr_q: 0.05, equivalence_margin: 0.1,
+             confirmatory_varieties: [aave, indian, singapore, nigerian, appalachian], mde_power: 0.8,
+             exact_max_queries: 20}

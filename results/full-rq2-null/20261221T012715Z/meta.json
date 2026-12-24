@@ -1,0 +1,12 @@
+{
+  "created_utc": "20261221T012715Z",
+  "git_commit": null,
+  "python": "3.13.1",
+  "platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+  "argv": [
+    "<repo>/projects/p01-dialect-llm-judges/src/p01_dialect_llm_judges/cli.py",
+    "run",
+    "--config",
+    "configs/full_rq2_null.yaml"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "created_utc": "20261221T012539Z",
+  "git_commit": null,
+  "python": "3.13.1",
+  "platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+  "argv": [
+    "scripts/rq1_mitigation.py",
+    "--standard",
+    "results/full-rq1-v2-a3-human/20261221T012413Z",
+    "--m1",
+    "results/full-rq1-m1-a3/20261021T062127Z",
+    "--m2",
+    "results/full-rq1-m2-a3/20261021T072420Z",
+    "--p2",
+    "results/full-rq1-p2-a3/20261021T074955Z",
+    "--human-labels",
+    "data/processed/trec-dl-2019-2020/meaning_check/human_labels.csv"
+  ]
+}

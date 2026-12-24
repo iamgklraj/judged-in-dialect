@@ -1,0 +1,12 @@
+{
+  "created_utc": "20261221T012823Z",
+  "git_commit": null,
+  "python": "3.13.1",
+  "platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+  "argv": [
+    "scripts/rq2_human_gaps.py",
+    "results/full-rq2/20261221T012654Z",
+    "--human-labels",
+    "data/processed/trec-dl-2019-2020/meaning_check/human_labels.csv"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "created_utc": "20261221T012533Z",
+  "git_commit": null,
+  "python": "3.13.1",
+  "platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+  "argv": [
+    "scripts/rq1_secondary.py",
+    "results/full-rq1-v2-a3-human/20261221T012413Z"
+  ]
+}

@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meaning Check Labeller</title>
+<style>
+  :root { --bg:#f7f7f5; --card:#ffffff; --ink:#1d1d1f; --muted:#6b6b70; --line:#dcdcd8;
+          --yes:#1f7a3d; --no:#b42318; --unsure:#8a6100; --accent:#2d5bd7; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#161617; --card:#222224; --ink:#f2f2f3; --muted:#a1a1a6; --line:#3a3a3d;
+            --yes:#4cc27a; --no:#ff7b6e; --unsure:#e3b341; --accent:#7aa2ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 20px; font-size: 14px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+  .label { color: var(--muted); font-size: 13px; text-transform: uppercase; letter-spacing: .04em; }
+  .q { font-size: 20px; margin: 4px 0 16px; overflow-wrap: anywhere; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+  button { font: inherit; border: 1px solid var(--line); background: var(--card); color: var(--ink);
+           border-radius: 8px; padding: 10px 14px; cursor: pointer; }
+  button.yes { border-color: var(--yes); color: var(--yes); }
+  button.no { border-color: var(--no); color: var(--no); }
+  button.unsure { border-color: var(--unsure); color: var(--unsure); }
+  button.on { color: #fff; }
+  button.yes.on { background: var(--yes); }
+  button.no.on { background: var(--no); }
+  button.unsure.on { background: var(--unsure); }
+  button:disabled { opacity: .45; cursor: default; }
+  input[type=text] { width: 100%; font: inherit; padding: 8px 10px; border-radius: 8px;
+                     border: 1px solid var(--line); background: var(--bg); color: var(--ink); margin-top: 6px; }
+  .bar { height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; margin: 16px 0 6px; }
+  .bar > div { height: 100%; background: var(--accent); width: 0; }
+  .meta { display: flex; justify-content: space-between; color: var(--muted); font-size: 14px; flex-wrap: wrap; gap: 8px; }
+  .help { color: var(--muted); font-size: 14px; margin-top: 18px; }
+  kbd { border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; padding: 0 5px; font-size: 13px; }
+  .hidden { display: none; }
+  mark.add { background: rgba(45, 91, 215, .18); color: inherit; border-radius: 3px; padding: 0 2px; }
+  mark.del { background: rgba(180, 35, 24, .15); color: inherit; border-radius: 3px; padding: 0 2px;
+             text-decoration: line-through; }
+  .start p { margin: 0 0 12px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Meaning check</h1>
+  <p class="sub">Does the rewritten query ask for the same information as the original? Runs in this
+  browser only; nothing is uploaded. Progress is saved automatically.</p>
+
+  <section id="start" class="card start">
+    <p>1. Choose <b>meaning_check.csv</b> (or <b>volunteer_100.csv</b>) from this folder.</p>
+    <p><input id="file" type="file" accept=".csv,text/csv"></p>
+    <p id="resume" class="hidden"></p>
+    <p class="help">Rules (from README.md): <b>yes</b>: a passage that answers the original would answer
+    the rewrite equally well. Grammar, spelling, word order and dialect don't matter. <b>no</b>: it asks for
+    something else, or drops or changes a key term or constraint (a number, a negation, a different
+    entity, "what" turned into "who"). <b>unsure</b>: can't tell; use it sparingly and add a note.</p>
+  </section>
+
+  <section id="work" class="hidden">
+    <div class="card">
+      <div class="label">Original query</div>
+      <div class="q" id="orig"></div>
+      <div class="label">Rewritten query</div>
+      <div class="q" id="rew"></div>
+      <div class="label">Same information need?</div>
+      <div class="row">
+        <button class="yes" data-v="yes">Yes <kbd>Y</kbd></button>
+        <button class="no" data-v="no">No <kbd>N</kbd></button>
+        <button class="unsure" data-v="unsure">Unsure <kbd>U</kbd></button>
+      </div>
+      <input id="notes" type="text" placeholder="Notes (optional; say why if unsure)">
+      <div class="row">
+        <button id="prev">&larr; Back <kbd>&larr;</kbd></button>
+        <button id="next">Next &rarr; <kbd>&rarr;</kbd></button>
+        <button id="jump">Next unlabelled</button>
+      </div>
+    </div>
+    <div class="bar"><div id="fill"></div></div>
+    <div class="meta"><span id="pos"></span><span id="done"></span></div>
+    <div class="row" style="margin-top:16px">
+      <button id="export">Download labelled CSV</button>
+    </div>
+    <p class="help">Press <kbd>Y</kbd>, <kbd>N</kbd> or <kbd>U</kbd> to label; it moves on automatically.
+    When every row is labelled, download the CSV and save it over <b>meaning_check.csv</b> in this
+    folder (or send <b>volunteer_100.csv</b> back, for the volunteer). Don't open the *_key.json files.</p>
+  </section>
+</main>
+<script>
+"use strict";
+const COLS = ["item", "original_query", "rewritten_query", "same_need", "notes"];
+let rows = [], idx = 0, name = "", storeKey = "";
+
+function parseCSV(text) {
+  const out = []; let row = [], cell = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) {
+      if (c === '"') { if (text[i + 1] === '"') { cell += '"'; i++; } else q = false; }
+      else cell += c;
+    } else if (c === '"') q = true;
+    else if (c === ",") { row.push(cell); cell = ""; }
+    else if (c === "\n" || c === "\r") {
+      if (c === "\r" && text[i + 1] === "\n") i++;
+      row.push(cell); cell = ""; if (row.length > 1 || row[0] !== "") out.push(row); row = [];
+    } else cell += c;
+  }
+  if (cell !== "" || row.length) { row.push(cell); out.push(row); }
+  return out;
+}
+function csvCell(s) { s = String(s ?? ""); return /[",\n\r]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; }
+function save() { try { localStorage.setItem(storeKey, JSON.stringify({ idx, labels: rows.map(r => [r.same_need, r.notes]) })); } catch (e) {} }
+function load() { try { return JSON.parse(localStorage.getItem(storeKey) || "null"); } catch (e) { return null; } }
+function labelled() { return rows.filter(r => r.same_need).length; }
+
+// Word-level difference between the two queries (longest common subsequence), shown only as
+// highlighting: removed words are struck through in the original, added words are marked in the
+// rewrite. It suggests no label.
+function diffMarks(a, b) {
+  const x = a.split(/\s+/).filter(Boolean), y = b.split(/\s+/).filter(Boolean);
+  const n = x.length, m = y.length, L = Array.from({ length: n + 1 }, () => new Array(m + 1).fill(0));
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--)
+    L[i][j] = x[i].toLowerCase() === y[j].toLowerCase() ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+  const keepX = new Array(n).fill(false), keepY = new Array(m).fill(false);
+  for (let i = 0, j = 0; i < n && j < m;) {
+    if (x[i].toLowerCase() === y[j].toLowerCase()) { keepX[i] = keepY[j] = true; i++; j++; }
+    else if (L[i + 1][j] >= L[i][j + 1]) i++; else j++;
+  }
+  return [x.map((w, i) => [w, keepX[i]]), y.map((w, j) => [w, keepY[j]])];
+}
+function paint(el, words, cls) {
+  el.textContent = "";
+  words.forEach(([w, keep], i) => {
+    if (i) el.appendChild(document.createTextNode(" "));
+    if (keep) el.appendChild(document.createTextNode(w));
+    else { const mk = document.createElement("mark"); mk.className = cls; mk.textContent = w; el.appendChild(mk); }
+  });
+}
+
+function render() {
+  const r = rows[idx];
+  const [wo, wr] = diffMarks(r.original_query, r.rewritten_query);
+  paint(document.getElementById("orig"), wo, "del");
+  paint(document.getElementById("rew"), wr, "add");
+  document.getElementById("notes").value = r.notes || "";
+  document.querySelectorAll("button[data-v]").forEach(b => b.classList.toggle("on", b.dataset.v === r.same_need));
+  document.getElementById("prev").disabled = idx === 0;
+  document.getElementById("next").disabled = idx === rows.length - 1;
+  const n = labelled();
+  document.getElementById("pos").textContent = `Item ${r.item} (${idx + 1} of ${rows.length})`;
+  document.getElementById("done").textContent = `${n} labelled, ${rows.length - n} to go`;
+  document.getElementById("fill").style.width = (100 * n / rows.length) + "%";
+}
+function setLabel(v) {
+  rows[idx].same_need = v; rows[idx].notes = document.getElementById("notes").value;
+  save();
+  if (idx < rows.length - 1) idx++;
+  render();
+}
+function move(d) { rows[idx].notes = document.getElementById("notes").value; idx = Math.min(rows.length - 1, Math.max(0, idx + d)); save(); render(); }
+
+document.getElementById("file").addEventListener("change", async ev => {
+  const f = ev.target.files[0]; if (!f) return;
+  name = f.name; storeKey = "meaning-check:" + name;
+  const table = parseCSV(await f.text());
+  const head = table[0].map(h => h.trim());
+  if (COLS.some((c, i) => head[i] !== c)) { alert("Unexpected columns: " + head.join(", ")); return; }
+  rows = table.slice(1).map(t => Object.fromEntries(COLS.map((c, i) => [c, t[i] ?? ""])));
+  const saved = load();
+  if (saved && saved.labels && saved.labels.length === rows.length) {
+    saved.labels.forEach(([v, nt], i) => { if (!rows[i].same_need) rows[i].same_need = v || ""; if (!rows[i].notes) rows[i].notes = nt || ""; });
+    idx = Math.min(saved.idx || 0, rows.length - 1);
+  }
+  document.getElementById("start").classList.add("hidden");
+  document.getElementById("work").classList.remove("hidden");
+  render();
+});
+document.querySelectorAll("button[data-v]").forEach(b => b.addEventListener("click", () => setLabel(b.dataset.v)));
+document.getElementById("prev").addEventListener("click", () => move(-1));
+document.getElementById("next").addEventListener("click", () => move(1));
+document.getElementById("jump").addEventListener("click", () => {
+  const j = rows.findIndex(r => !r.same_need); if (j >= 0) { idx = j; save(); render(); }
+});
+document.getElementById("notes").addEventListener("input", () => { rows[idx].notes = document.getElementById("notes").value; save(); });
+document.getElementById("export").addEventListener("click", () => {
+  const left = rows.length - labelled();
+  if (left && !confirm(`${left} rows are still unlabelled. Download anyway?`)) return;
+  const text = [COLS.join(",")].concat(rows.map(r => COLS.map(c => csvCell(r[c])).join(","))).join("\n") + "\n";
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([text], { type: "text/csv" }));
+  a.download = name || "meaning_check.csv"; a.click();
+});
+document.addEventListener("keydown", ev => {
+  if (!rows.length || ev.target.id === "notes") return;
+  const k = ev.key.toLowerCase();
+  if (k === "y") setLabel("yes"); else if (k === "n") setLabel("no"); else if (k === "u") setLabel("unsure");
+  else if (ev.key === "ArrowRight") move(1); else if (ev.key === "ArrowLeft") move(-1);
+});
+</script>
+</body>
+</html>

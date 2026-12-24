@@ -1,0 +1,866 @@
+{"qid": "1037798", "text": "who's robert gray", "source": "rule:contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1037798", "text": "who is robert gray", "source": "rule:contraction+expand_contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1037798", "text": "who is robert gray", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "Who is Robert Gray"}
+{"qid": "1037798", "text": "biography of actor robert gray", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "biography of actor robert gray"}
+{"qid": "1037798", "text": "who is robert gray", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "Who is Robert Gray"}
+{"qid": "1037798", "text": "who is the person named robert gray", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "Who is the person named Robert Gray?"}
+{"qid": "1037798", "text": "who is the actor robert gray", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "who is the actor robert gray"}
+{"qid": "1037798", "text": "who is the actor named robert gray", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "Who is the actor named Robert Gray?"}
+{"qid": "1037798", "text": "who is the actor named robert gray", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "who is the actor named robert gray"}
+{"qid": "1037798", "text": "who is robert gray", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "Who is Robert Gray"}
+{"qid": "104861", "text": "the cost of interior concrete flooring", "source": "rule:add_the", "model": null, "seed": null, "raw": null}
+{"qid": "104861", "text": "how much does interior concrete flooring cost", "source": "rule:cost_of", "model": null, "seed": null, "raw": null}
+{"qid": "104861", "text": "cost of interior concrete flooring", "source": "rule:add_the+drop_the", "model": null, "seed": null, "raw": null}
+{"qid": "104861", "text": "expense of installing concrete flooring inside a home", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "expense of installing concrete flooring inside a home"}
+{"qid": "104861", "text": "how much does an interior concrete floor cost", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "How much does an interior concrete floor cost"}
+{"qid": "104861", "text": "expense of pouring concrete inside a house", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "Expense of pouring concrete inside a house"}
+{"qid": "104861", "text": "expense of installing interior concrete flooring", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "Expense of installing interior concrete flooring"}
+{"qid": "104861", "text": "expenses related to installing interior concrete flooring", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "Expenses related to installing interior concrete flooring"}
+{"qid": "104861", "text": "expense of installing indoor concrete flooring", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "Expense of installing indoor concrete flooring"}
+{"qid": "104861", "text": "cost of installing interior concrete flooring", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "Cost of installing interior concrete flooring"}
+{"qid": "104861", "text": "expense of pouring concrete inside a home", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "Expense of pouring concrete inside a home"}
+{"qid": "1063750", "text": "why did american volunteers enlist in world war i", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "Why did American volunteers enlist in World War I?"}
+{"qid": "1063750", "text": "when and why did the united states voluntarily participate in world war i", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "When and why did the United States voluntarily participate in World War I?"}
+{"qid": "1063750", "text": "why did american volunteers enlist in world war i", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "Why did American volunteers enlist in World War I?"}
+{"qid": "1063750", "text": "why did the united states volunteer to enter world war i", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "Why did the United States volunteer to enter World War I?"}
+{"qid": "1063750", "text": "why did the united states volunteer to join ww1", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "Why did the United States volunteer to join WW1?"}
+{"qid": "1063750", "text": "why did the us volunteer to enter wwi", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "Why did the US volunteer to enter WWI?"}
+{"qid": "1063750", "text": "why did the united states volunteer to enter world war one", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "why did the united states volunteer to enter world war one"}
+{"qid": "1063750", "text": "why did american volunteers enlist in world war i", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "Why did American volunteers enlist in World War I?"}
+{"qid": "1103812", "text": "when was the commonwealth of independent states established", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "When was the Commonwealth of Independent States established?"}
+{"qid": "1103812", "text": "what group established the commonwealth of independent states", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "what group established the Commonwealth of Independent States"}
+{"qid": "1103812", "text": "who founded the commonwealth of independent states", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "Who founded the Commonwealth of Independent States?"}
+{"qid": "1103812", "text": "who established the commonwealth of independent states", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "Who established the Commonwealth of Independent States?"}
+{"qid": "1103812", "text": "who established the commonwealth of independent states", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "who established the Commonwealth of Independent States"}
+{"qid": "1103812", "text": "who established the commonwealth of independent states", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "Who established the Commonwealth of Independent States?"}
+{"qid": "1103812", "text": "what countries established the commonwealth of independent states", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "What countries established the Commonwealth of Independent States?"}
+{"qid": "1103812", "text": "who established the commonwealth of independent states", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "Who established the Commonwealth of Independent States?"}
+{"qid": "1106007", "text": "definition of visceral?", "source": "rule:definition", "model": null, "seed": null, "raw": null}
+{"qid": "1106007", "text": "the definition of visceral?", "source": "rule:definition+add_the", "model": null, "seed": null, "raw": null}
+{"qid": "1106007", "text": "what is the definition of visceral?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "What is the definition of visceral?"}
+{"qid": "1106007", "text": "explain the definition of visceral?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "Explain the definition of visceral?"}
+{"qid": "1106007", "text": "what is the meaning of visceral?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "What is the meaning of visceral?"}
+{"qid": "1106007", "text": "what is the meaning of visceral?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "What is the meaning of visceral?"}
+{"qid": "1106007", "text": "define the meaning of visceral?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "Define the meaning of visceral?"}
+{"qid": "1106007", "text": "what is the definition of visceral?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "What is the definition of visceral?"}
+{"qid": "1106007", "text": "define the term visceral?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "Define the term visceral"}
+{"qid": "1106007", "text": "what does visceral mean?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "What does visceral mean?"}
+{"qid": "1110199", "text": "what's wifi vs bluetooth", "source": "rule:contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1110199", "text": "what is wifi versus bluetooth", "source": "rule:synonym", "model": null, "seed": null, "raw": null}
+{"qid": "1110199", "text": "what is wifi vs bluetooth", "source": "rule:contraction+expand_contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1110199", "text": "what's wifi versus bluetooth", "source": "rule:contraction+synonym", "model": null, "seed": null, "raw": null}
+{"qid": "1110199", "text": "what's wifi versus bluetooth", "source": "rule:synonym+contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1110199", "text": "what is the difference between wifi and bluetooth", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what is the difference between wifi and bluetooth"}
+{"qid": "1110199", "text": "comparison between wifi and bluetooth technologies", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "Comparison between wifi and bluetooth technologies"}
+{"qid": "1110199", "text": "what are the differences between wifi and bluetooth", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "what are the differences between wifi and bluetooth"}
+{"qid": "1110199", "text": "what is the difference between wifi and bluetooth", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "what is the difference between wifi and bluetooth"}
+{"qid": "1110199", "text": "difference between wifi and bluetooth", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "difference between wifi and bluetooth"}
+{"qid": "1110199", "text": "what is the difference between wifi and bluetooth connections", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "what is the difference between wifi and bluetooth connections"}
+{"qid": "1110199", "text": "what is the difference between wifi and bluetooth", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "What is the difference between wifi and bluetooth?"}
+{"qid": "1110199", "text": "what is the difference between wifi and bluetooth", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "what is the difference between wifi and bluetooth"}
+{"qid": "1112341", "text": "what's the daily life of thai people", "source": "rule:contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1112341", "text": "what is the daily life of thai people", "source": "rule:contraction+expand_contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1112341", "text": "what is daily life like for thai people", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what is daily life like for thai people"}
+{"qid": "1112341", "text": "daily routine of an average thai citizen", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "Daily routine of an average Thai citizen"}
+{"qid": "1112341", "text": "what is a typical day like for thai individuals", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "What is a typical day like for Thai individuals?"}
+{"qid": "1112341", "text": "what is the typical daily routine of thai individuals", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "What is the typical daily routine of Thai individuals?"}
+{"qid": "1112341", "text": "what is daily life like for thai people", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "what is daily life like for thai people"}
+{"qid": "1112341", "text": "what is the average day-to-day life experience of thai individuals", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "What is the average day-to-day life experience of Thai individuals?"}
+{"qid": "1112341", "text": "how do thai people live on a daily basis", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "how do thai people live on a daily basis"}
+{"qid": "1112341", "text": "what is daily life like for thai people", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "What is daily life like for Thai people?"}
+{"qid": "1113437", "text": "what's physical description of spruce", "source": "rule:contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1113437", "text": "what is the physical description of spruce", "source": "rule:add_the", "model": null, "seed": null, "raw": null}
+{"qid": "1113437", "text": "what is physical description of spruce", "source": "rule:contraction+expand_contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1113437", "text": "what's the physical description of spruce", "source": "rule:add_the+contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1113437", "text": "what is the physical appearance of a spruce tree", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "What is the physical appearance of a spruce tree?"}
+{"qid": "1113437", "text": "description of the physical characteristics of a spruce tree", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "Description of the physical characteristics of a spruce tree"}
+{"qid": "1113437", "text": "what are the physical characteristics of a spruce tree", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "What are the physical characteristics of a spruce tree?"}
+{"qid": "1113437", "text": "what is the physical description of a spruce tree", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "What is the physical description of a spruce tree?"}
+{"qid": "1113437", "text": "what is the physical description of a spruce tree", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "What is the physical description of a spruce tree?"}
+{"qid": "1113437", "text": "what is the physical description of a spruce tree", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "What is the physical description of a spruce tree?"}
+{"qid": "1113437", "text": "what is the physical appearance of a spruce tree", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "What is the physical appearance of a spruce tree?"}
+{"qid": "1113437", "text": "what is the physical description of a spruce tree", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "What is the physical description of a spruce tree?"}
+{"qid": "1114646", "text": "what's famvir prescribed for", "source": "rule:contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1114646", "text": "what is famvir prescribed for", "source": "rule:contraction+expand_contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1114646", "text": "what medications is famvir used for", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what medications is famvir used for"}
+{"qid": "1114646", "text": "treatments famvir used for", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "treatments famvir used for"}
+{"qid": "1114646", "text": "what uses are there for famvir", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "what uses are there for famvir"}
+{"qid": "1114646", "text": "what medications is famvir used for", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "what medications is famvir used for"}
+{"qid": "1114646", "text": "prescription for famvir uses and indications", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "prescription for famvir uses and indications"}
+{"qid": "1114646", "text": "what medications is famvir used for", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "what medications is famvir used for"}
+{"qid": "1114646", "text": "prescription uses for famvir", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "prescription uses for Famvir"}
+{"qid": "1114646", "text": "what conditions is famvir used to treat", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "what conditions is famvir used to treat"}
+{"qid": "1114819", "text": "what's durable medical equipment consist of", "source": "rule:contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1114819", "text": "what is durable medical equipment consist of", "source": "rule:contraction+expand_contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1114819", "text": "what does durable medical equipment include", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what does durable medical equipment include"}
+{"qid": "1114819", "text": "what constitutes durable medical equipment", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "What constitutes durable medical equipment?"}
+{"qid": "1114819", "text": "what constitutes durable medical equipment", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "what constitutes durable medical equipment"}
+{"qid": "1114819", "text": "what does durable medical equipment include", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "what does durable medical equipment include"}
+{"qid": "1114819", "text": "what does durable medical equipment include", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "what does durable medical equipment include"}
+{"qid": "1114819", "text": "what does durable medical equipment include", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "what does durable medical equipment include"}
+{"qid": "1114819", "text": "what does durable medical equipment include", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "what does durable medical equipment include"}
+{"qid": "1114819", "text": "what does durable medical equipment include", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "what does durable medical equipment include"}
+{"qid": "1115776", "text": "what's an aml surveillance analyst", "source": "rule:contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1115776", "text": "what is an aml surveillance analyst", "source": "rule:contraction+expand_contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1115776", "text": "what does an aml surveillance analyst do", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "What does an AML surveillance analyst do?"}
+{"qid": "1115776", "text": "define the role of an aml surveillance analyst", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "Define the role of an AML surveillance analyst"}
+{"qid": "1115776", "text": "who are aml surveillance analysts and what do they do", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "Who are AML surveillance analysts and what do they do?"}
+{"qid": "1115776", "text": "who are analysts responsible for monitoring and reporting on aml activities", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "Who are analysts responsible for monitoring and reporting on AML activities?"}
+{"qid": "1115776", "text": "what does an aml surveillance analyst do", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "what does an aml surveillance analyst do"}
+{"qid": "1115776", "text": "who are analysts specialized in monitoring and reporting on aml activities", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "Who are analysts specialized in monitoring and reporting on AML activities?"}
+{"qid": "1115776", "text": "what does an aml surveillance analyst do", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "what does an aml surveillance analyst do"}
+{"qid": "1115776", "text": "who is a professional responsible for monitoring and analyzing aml activities", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "Who is a professional responsible for monitoring and analyzing AML activities?"}
+{"qid": "1117099", "text": "what's a active margin", "source": "rule:contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1117099", "text": "what is a active margin", "source": "rule:contraction+expand_contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1117099", "text": "what defines an active margin", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what defines an active margin"}
+{"qid": "1117099", "text": "define an active margin", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "Define an active margin"}
+{"qid": "1117099", "text": "what defines an active margin", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "what defines an active margin"}
+{"qid": "1117099", "text": "what defines an active margin", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "what defines an active margin"}
+{"qid": "1117099", "text": "what is an active margin in finance", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "What is an active margin in finance?"}
+{"qid": "1117099", "text": "what defines an active margin", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "what defines an active margin"}
+{"qid": "1117099", "text": "what is the definition of an active margin", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "What is the definition of an active margin?"}
+{"qid": "1117099", "text": "what is active margin in finance", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "what is active margin in finance"}
+{"qid": "1121402", "text": "what effects does contour plowing have", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what effects does contour plowing have"}
+{"qid": "1121402", "text": "how can contour plowing decrease soil erosion", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "How can contour plowing decrease soil erosion?"}
+{"qid": "1121402", "text": "what effects does contour plowing have", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "what effects does contour plowing have"}
+{"qid": "1121402", "text": "what effects does contour plowing have", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "what effects does contour plowing have"}
+{"qid": "1121402", "text": "what benefits does contour plowing offer", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "What benefits does contour plowing offer?"}
+{"qid": "1121402", "text": "what effects does contour plowing have", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "what effects does contour plowing have"}
+{"qid": "1121402", "text": "contour plowing decrease", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "Contour plowing decrease"}
+{"qid": "1121402", "text": "what benefits does contour plowing provide", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "what benefits does contour plowing provide"}
+{"qid": "1121709", "text": "who are the three percenters?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "Who are the three percenters?"}
+{"qid": "1121709", "text": "three percenters' identity and purpose?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "Three percenters' identity and purpose"}
+{"qid": "1121709", "text": "who or what are the three percenters?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "Who or what are the three percenters?"}
+{"qid": "1121709", "text": "who are the three percenters?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "Who are the three percenters?"}
+{"qid": "1121709", "text": "who are the three percenters?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "Who are the three percenters?"}
+{"qid": "1121709", "text": "who are the 3%ers?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "Who are the 3%ers?"}
+{"qid": "1121709", "text": "what are the three percenters movement?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "What are the three percenters movement?"}
+{"qid": "1121709", "text": "who are the three percenters?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "Who are the three percenters?"}
+{"qid": "1124210", "text": "what are tracheids and what group do they belong to.", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "What are tracheids and what group do they belong to?"}
+{"qid": "1124210", "text": "are tracheids a component of trees.", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "Are tracheids a component of trees?"}
+{"qid": "1124210", "text": "what is the classification of tracheids in plant structures.", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "What is the classification of tracheids in plant structures?"}
+{"qid": "1124210", "text": "what are tracheids and what group do they belong to.", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "What are tracheids and what group do they belong to?"}
+{"qid": "1124210", "text": "what group includes tracheids in its structure.", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "What group includes tracheids in its structure?"}
+{"qid": "1124210", "text": "what are tracheids and what group are they a part of.", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "What are tracheids and what group are they a part of?"}
+{"qid": "1124210", "text": "tracheids are structural components of plants.", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "Tracheids are structural components of plants."}
+{"qid": "1124210", "text": "what group of structures includes tracheids.", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "What group of structures includes tracheids?"}
+{"qid": "1129237", "text": "at what temperature does hydrogen become a liquid", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "At what temperature does hydrogen become a liquid?"}
+{"qid": "1129237", "text": "below what temperature is hydrogen a liquid", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "Below what temperature is hydrogen a liquid?"}
+{"qid": "1129237", "text": "at what temperature does hydrogen become liquid", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "At what temperature does hydrogen become liquid?"}
+{"qid": "1129237", "text": "at what temperature does hydrogen become a liquid", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "At what temperature does hydrogen become a liquid?"}
+{"qid": "1129237", "text": "at what temperature does hydrogen become a liquid", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "At what temperature does hydrogen become a liquid?"}
+{"qid": "1129237", "text": "at what temperature does hydrogen become a liquid", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "At what temperature does hydrogen become a liquid"}
+{"qid": "1129237", "text": "what's the temperature below which hydrogen becomes a liquid", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "What's the temperature below which hydrogen becomes a liquid?"}
+{"qid": "1129237", "text": "at what temperature does hydrogen become a liquid", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "At what temperature does hydrogen become a liquid?"}
+{"qid": "1133167", "text": "how's the weather in jamaica", "source": "rule:contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1133167", "text": "how is the weather in jamaica", "source": "rule:contraction+expand_contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1133167", "text": "what is the current weather condition in jamaica", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "What is the current weather condition in Jamaica?"}
+{"qid": "1133167", "text": "what is the temperature in jamaica", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "what is the temperature in jamaica"}
+{"qid": "1133167", "text": "what is the current weather condition in jamaica", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "What is the current weather condition in Jamaica?"}
+{"qid": "1133167", "text": "what is the current weather condition in jamaica", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "What is the current weather condition in Jamaica?"}
+{"qid": "1133167", "text": "what is the current weather condition in jamaica", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "what is the current weather condition in jamaica"}
+{"qid": "1133167", "text": "what is the weather condition in jamaica currently", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "What is the weather condition in Jamaica currently"}
+{"qid": "1133167", "text": "what is the current climate in jamaica", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "what is the current climate in jamaica"}
+{"qid": "1133167", "text": "what is the current weather condition in jamaica", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "What is the current weather condition in Jamaica?"}
+{"qid": "130510", "text": "definition of declaratory judgment", "source": "rule:definition", "model": null, "seed": null, "raw": null}
+{"qid": "130510", "text": "the definition of declaratory judgment", "source": "rule:definition+add_the", "model": null, "seed": null, "raw": null}
+{"qid": "130510", "text": "what is a declaratory judgment", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what is a declaratory judgment?"}
+{"qid": "130510", "text": "explain what is declaratory judgment", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "explain what is declaratory judgment"}
+{"qid": "130510", "text": "what is the meaning of declaratory judgment", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "what is the meaning of declaratory judgment"}
+{"qid": "130510", "text": "what is a declaratory judgment", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "what is a declaratory judgment?"}
+{"qid": "130510", "text": "meaning of a declaratory judgment", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "meaning of a declaratory judgment"}
+{"qid": "130510", "text": "what is a declaratory judgment", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "what is a declaratory judgment?"}
+{"qid": "130510", "text": "what is the meaning of a declaratory judgment", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "What is the meaning of a declaratory judgment?"}
+{"qid": "130510", "text": "what is the meaning of declaratory judgment", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "what is the meaning of declaratory judgment"}
+{"qid": "131843", "text": "sigmet definition", "source": "rule:definition", "model": null, "seed": null, "raw": null}
+{"qid": "131843", "text": "the definition of a sigmet", "source": "rule:add_the", "model": null, "seed": null, "raw": null}
+{"qid": "131843", "text": "definition of a sigmet", "source": "rule:add_the+drop_the", "model": null, "seed": null, "raw": null}
+{"qid": "131843", "text": "what is the meaning of a sigmet", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "What is the meaning of a SIGMET?"}
+{"qid": "131843", "text": "warning meaning", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "warning meaning"}
+{"qid": "131843", "text": "what is a sigmet", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "What is a SIGMET?"}
+{"qid": "131843", "text": "what is the meaning of a sigmet", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "What is the meaning of a SIGMET?"}
+{"qid": "131843", "text": "meaning of a warning signal", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "Meaning of a warning signal"}
+{"qid": "131843", "text": "what is the meaning of a sigmet warning", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "What is the meaning of a SIGMET warning?"}
+{"qid": "131843", "text": "definition of a sigmet", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "Definition of a sigmet"}
+{"qid": "131843", "text": "what does a sigmet mean", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "What does a SIGMET mean?"}
+{"qid": "146187", "text": "the difference between a mcdouble and a double cheeseburger", "source": "rule:add_the", "model": null, "seed": null, "raw": null}
+{"qid": "146187", "text": "difference between a double cheeseburger and a mcdouble", "source": "rule:swap_between", "model": null, "seed": null, "raw": null}
+{"qid": "146187", "text": "difference between a mcdouble and a double cheeseburger", "source": "rule:add_the+drop_the", "model": null, "seed": null, "raw": null}
+{"qid": "146187", "text": "the difference between a double cheeseburger and a mcdouble", "source": "rule:add_the+swap_between", "model": null, "seed": null, "raw": null}
+{"qid": "146187", "text": "the difference between a double cheeseburger and a mcdouble", "source": "rule:swap_between+add_the", "model": null, "seed": null, "raw": null}
+{"qid": "146187", "text": "comparison between mcdouble and double cheeseburger", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "comparison between mcdouble and double cheeseburger"}
+{"qid": "146187", "text": "variance between mcdonald's mcdouble and double cheeseburger", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "variance between mcdonald's mcdouble and double cheeseburger"}
+{"qid": "146187", "text": "what is the distinction between a mcdouble and a double cheeseburger", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "what is the distinction between a mcdouble and a double cheeseburger"}
+{"qid": "146187", "text": "what is the distinction between a mcdouble and a double cheeseburger", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "what is the distinction between a mcdouble and a double cheeseburger"}
+{"qid": "146187", "text": "difference between a mcdouble and a double cheeseburger", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "difference between a mcdouble and a double cheeseburger"}
+{"qid": "146187", "text": "what is the contrast between a mcdouble and a double cheeseburger", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "what is the contrast between a mcdouble and a double cheeseburger"}
+{"qid": "146187", "text": "compare mcdouble to double cheeseburger", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "compare mcdouble to double cheeseburger"}
+{"qid": "146187", "text": "what are the distinctions between a mcdouble and a double cheeseburger", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "what are the distinctions between a mcdouble and a double cheeseburger"}
+{"qid": "148538", "text": "the difference between rn and bsn", "source": "rule:add_the", "model": null, "seed": null, "raw": null}
+{"qid": "148538", "text": "difference between bsn and rn", "source": "rule:swap_between", "model": null, "seed": null, "raw": null}
+{"qid": "148538", "text": "difference between rn and bsn", "source": "rule:add_the+drop_the", "model": null, "seed": null, "raw": null}
+{"qid": "148538", "text": "the difference between bsn and rn", "source": "rule:add_the+swap_between", "model": null, "seed": null, "raw": null}
+{"qid": "148538", "text": "the difference between bsn and rn", "source": "rule:swap_between+add_the", "model": null, "seed": null, "raw": null}
+{"qid": "148538", "text": "what are the distinctions between a registered nurse and a bachelor of science in nursing", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what are the distinctions between a registered nurse and a bachelor of science in nursing"}
+{"qid": "148538", "text": "comparison between registered nursing and bachelor of science in nursing", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "Comparison between registered nursing and bachelor of science in nursing"}
+{"qid": "148538", "text": "what are the distinctions between a registered nurse and a bachelor of science in nursing", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "what are the distinctions between a registered nurse and a bachelor of science in nursing"}
+{"qid": "148538", "text": "what are the distinctions between a registered nurse and a bachelor of science in nursing degree", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "what are the distinctions between a registered nurse and a bachelor of science in nursing degree"}
+{"qid": "148538", "text": "differences between a registered nurse and a baccalaureate of science in nursing", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "differences between a registered nurse and a baccalaureate of science in nursing"}
+{"qid": "148538", "text": "what are the distinctions between a registered nurse degree and a bachelor of science in nursing degree", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "what are the distinctions between a registered nurse degree and a bachelor of science in nursing degree?"}
+{"qid": "148538", "text": "compare bachelor of science in nursing to registered nurse", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "compare bachelor of science in nursing to registered nurse"}
+{"qid": "148538", "text": "what is the distinction between a registered nurse and a bachelor of science in nursing", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "what is the distinction between a registered nurse and a bachelor of science in nursing"}
+{"qid": "156493", "text": "how large do goldfish get", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "how large do goldfish get"}
+{"qid": "156493", "text": "can goldfish develop in size", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "can goldfish develop in size"}
+{"qid": "156493", "text": "how much can goldfish grow", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "how much can goldfish grow"}
+{"qid": "156493", "text": "how large can goldfish become", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "how large can goldfish become"}
+{"qid": "156493", "text": "how big can goldfish get", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "how big can goldfish get"}
+{"qid": "156493", "text": "how large can goldfish become", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "how large can goldfish become"}
+{"qid": "156493", "text": "how big do goldfish get", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "how big do goldfish get"}
+{"qid": "156493", "text": "how big can goldfish get", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "how big can goldfish get"}
+{"qid": "168216", "text": "does legionella pneumophila lead to pneumonia", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "Does legionella pneumophila lead to pneumonia?"}
+{"qid": "168216", "text": "do symptoms of pneumonia stem from legionella pneumophila infection", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "Do symptoms of pneumonia stem from legionella pneumophila infection?"}
+{"qid": "168216", "text": "is legionella pneumophila responsible for causing pneumonia", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "Is Legionella pneumophila responsible for causing pneumonia?"}
+{"qid": "168216", "text": "is legionella pneumophila responsible for causing pneumonia", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "Is Legionella pneumophila responsible for causing pneumonia?"}
+{"qid": "168216", "text": "can legionella pneumophila lead to pneumonia development", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "Can legionella pneumophila lead to pneumonia development?"}
+{"qid": "168216", "text": "is legionella pneumophila responsible for pneumonia cases", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "Is legionella pneumophila responsible for pneumonia cases?"}
+{"qid": "168216", "text": "is legionella pneumophila responsible for causing pneumonia", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "is legionella pneumophila responsible for causing pneumonia"}
+{"qid": "168216", "text": "is legionella pneumophila responsible for causing pneumonia", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "Is legionella pneumophila responsible for causing pneumonia?"}
+{"qid": "182539", "text": "example of a single-variable function that is always increasing", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "example of a single-variable function that is always increasing"}
+{"qid": "182539", "text": "provide example of an increasing function", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "provide example of an increasing function"}
+{"qid": "182539", "text": "examples of monotonically increasing functions", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "examples of monotonically increasing functions"}
+{"qid": "182539", "text": "examples of monotonic functions", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "examples of monotonic functions"}
+{"qid": "182539", "text": "definition of a monotonic function", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "definition of a monotonic function"}
+{"qid": "182539", "text": "examples of monotonic functions", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "examples of monotonic functions"}
+{"qid": "182539", "text": "what is an example of a monotonic function", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "what is an example of a monotonic function?"}
+{"qid": "182539", "text": "examples of single-variable functions that are strictly increasing or decreasing", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "examples of single-variable functions that are strictly increasing or decreasing"}
+{"qid": "183378", "text": "define exons in biology", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "define exons in biology"}
+{"qid": "183378", "text": "explain the role and function of exons in biology", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "explain the role and function of exons in biology"}
+{"qid": "183378", "text": "what are exons in biology", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "what are exons in biology"}
+{"qid": "183378", "text": "what are exons in biology", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "what are exons in biology"}
+{"qid": "183378", "text": "what are exons in the context of biological genetics", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "What are exons in the context of biological genetics?"}
+{"qid": "183378", "text": "what are exons in biology", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "what are exons in biology"}
+{"qid": "183378", "text": "definition of exons in biology", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "definition of exons in biology"}
+{"qid": "183378", "text": "what are exons in biology", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "what are exons in biology"}
+{"qid": "19335", "text": "anthropological explanation of environmental context", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "anthropological explanation of environmental context"}
+{"qid": "19335", "text": "how do anthropologists define the concept of environment", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "how do anthropologists define the concept of environment"}
+{"qid": "19335", "text": "what does the term 'anthropological environment' mean", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "What does the term 'anthropological environment' mean?"}
+{"qid": "19335", "text": "what does anthropology define as the environment", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "What does anthropology define as the environment?"}
+{"qid": "19335", "text": "what is the anthropological meaning of environment", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "what is the anthropological meaning of environment?"}
+{"qid": "19335", "text": "what does anthropology describe as the environment", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "What does anthropology describe as the environment?"}
+{"qid": "19335", "text": "what is the anthropological meaning of environment", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "what is the anthropological meaning of environment"}
+{"qid": "19335", "text": "what is the anthropological meaning of environment", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "What is the anthropological meaning of environment?"}
+{"qid": "207786", "text": "what mechanisms enable certain sharks to maintain warm body temperatures", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "What mechanisms enable certain sharks to maintain warm body temperatures?"}
+{"qid": "207786", "text": "are some sharks equipped with warm-blooded characteristics", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "Are some sharks equipped with warm-blooded characteristics?"}
+{"qid": "207786", "text": "how do sharks maintain warm body temperatures", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "How do sharks maintain warm body temperatures?"}
+{"qid": "207786", "text": "how do some sharks maintain warm body temperatures", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "How do some sharks maintain warm body temperatures?"}
+{"qid": "207786", "text": "what is the mechanism behind sharks being warm-blooded", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "What is the mechanism behind sharks being warm-blooded?"}
+{"qid": "207786", "text": "how do some sharks maintain warm body temperatures", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "How do some sharks maintain warm body temperatures"}
+{"qid": "207786", "text": "what makes some sharks capable of being warm-blooded", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "what makes some sharks capable of being warm-blooded"}
+{"qid": "207786", "text": "how do sharks maintain warm body temperatures", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "How do sharks maintain warm body temperatures?"}
+{"qid": "264014", "text": "how long does a flea live", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "how long does a flea live"}
+{"qid": "264014", "text": "life span of flea", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "life span of flea"}
+{"qid": "264014", "text": "how long do fleas live", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "how long do fleas live"}
+{"qid": "264014", "text": "how long does a flea live", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "how long does a flea live"}
+{"qid": "264014", "text": "what is the lifespan of a flea", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "what is the lifespan of a flea"}
+{"qid": "264014", "text": "how long does it take for a flea's life cycle to complete", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "how long does it take for a flea's life cycle to complete"}
+{"qid": "264014", "text": "what is the lifespan of a flea", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "what is the lifespan of a flea"}
+{"qid": "264014", "text": "how many years does a flea live", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "how many years does a flea live"}
+{"qid": "359349", "text": "how do you find the midsegment of a trapezoid", "source": "rule:how_to", "model": null, "seed": null, "raw": null}
+{"qid": "359349", "text": "how to locate the midline of a trapezoid", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "How to locate the midline of a trapezoid"}
+{"qid": "359349", "text": "instructions for locating the midsegment of a trapezoid", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "instructions for locating the midsegment of a trapezoid"}
+{"qid": "359349", "text": "how to locate the midline of a trapezium", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "How to locate the midline of a trapezium"}
+{"qid": "359349", "text": "how to determine the midsegment of a trapezoid", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "How to determine the midsegment of a trapezoid"}
+{"qid": "359349", "text": "how to determine the midsegment of a trapezoid", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "how to determine the midsegment of a trapezoid"}
+{"qid": "359349", "text": "how to determine the midsegment of a trapezoid", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "How to determine the midsegment of a trapezoid"}
+{"qid": "359349", "text": "how to locate the midpoint line of a trapezium", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "how to locate the midpoint line of a trapezium"}
+{"qid": "359349", "text": "how do i determine the location of the midsegment in a trapezoid", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "How do I determine the location of the midsegment in a trapezoid?"}
+{"qid": "405717", "text": "is cdg airport located in paris main", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "is cdg airport located in paris main"}
+{"qid": "405717", "text": "what airport is responsible for charles de gaulle in paris", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "what airport is responsible for charles de gaulle in paris"}
+{"qid": "405717", "text": "is the charles de gaulle airport located in the main area of paris", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "is the Charles de Gaulle airport located in the main area of paris"}
+{"qid": "405717", "text": "is cdg airport located in paris main", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "is cdg airport located in paris main"}
+{"qid": "405717", "text": "where is cdg airport located in relation to paris", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "where is cdg airport located in relation to paris"}
+{"qid": "405717", "text": "is cdg airport located in paris main terminal", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "is cdg airport located in paris main terminal"}
+{"qid": "405717", "text": "location of cdg airport in relation to main paris", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "location of cdg airport in relation to main paris"}
+{"qid": "405717", "text": "is charles de gaulle airport located in the main area of paris", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "is charles de gaulle airport located in the main area of paris"}
+{"qid": "443396", "text": "definition of lps laws", "source": "rule:definition", "model": null, "seed": null, "raw": null}
+{"qid": "443396", "text": "the definition of lps laws", "source": "rule:definition+add_the", "model": null, "seed": null, "raw": null}
+{"qid": "443396", "text": "laws and regulations on lp records", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "laws and regulations on lp records"}
+{"qid": "443396", "text": "duty-free guidelines explanation", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "duty-free guidelines explanation"}
+{"qid": "443396", "text": "laws regarding lp records", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "laws regarding lp records"}
+{"qid": "443396", "text": "laws and regulations related to lps", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "laws and regulations related to LPS"}
+{"qid": "443396", "text": "what are the lps laws and their definitions", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "What are the LPs laws and their definitions?"}
+{"qid": "443396", "text": "laws and regulations definitions", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "laws and regulations definitions"}
+{"qid": "443396", "text": "define the laws and regulations associated with lps", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "Define the laws and regulations associated with LPS."}
+{"qid": "443396", "text": "laws defining lp", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "laws defining lp"}
+{"qid": "451602", "text": "what is medicare's definition of mechanical ventilation", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what is medicare's definition of mechanical ventilation?"}
+{"qid": "451602", "text": "how does medicare categorize mechanical ventilation", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "How does Medicare categorize mechanical ventilation?"}
+{"qid": "451602", "text": "definition of mechanical ventilation according to medicare", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "definition of mechanical ventilation according to medicare"}
+{"qid": "451602", "text": "definition of mechanical ventilation according to medicare", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "definition of mechanical ventilation according to medicare"}
+{"qid": "451602", "text": "what does medicare classify as mechanical ventilation", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "What does Medicare classify as mechanical ventilation?"}
+{"qid": "451602", "text": "definition of mechanical ventilation according to medicare rules", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "definition of mechanical ventilation according to medicare rules"}
+{"qid": "451602", "text": "define mechanical ventilation according to medicare", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "define mechanical ventilation according to medicare"}
+{"qid": "451602", "text": "definition of mechanical ventilation according to medicare", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "definition of mechanical ventilation according to medicare"}
+{"qid": "47923", "text": "definition of axon terminals or synaptic knob", "source": "rule:definition", "model": null, "seed": null, "raw": null}
+{"qid": "47923", "text": "the definition of axon terminals or synaptic knob", "source": "rule:definition+add_the", "model": null, "seed": null, "raw": null}
+{"qid": "47923", "text": "what is the meaning of axon terminal or synaptic knob", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what is the meaning of axon terminal or synaptic knob?"}
+{"qid": "47923", "text": "how is an axon terminal or synaptic knob described", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "how is an axon terminal or synaptic knob described?"}
+{"qid": "47923", "text": "axon terminal or synaptic knob definition", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "axon terminal or synaptic knob definition"}
+{"qid": "47923", "text": "axon terminal or synaptic knob definition", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "axon terminal or synaptic knob definition"}
+{"qid": "47923", "text": "define the terminus of an axon or the synaptic bulb's structure", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "Define the terminus of an axon or the synaptic bulb's structure"}
+{"qid": "47923", "text": "axon terminal or synapse ending definition", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "axon terminal or synapse ending definition"}
+{"qid": "47923", "text": "definition of axon terminal or synaptic knob", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "Definition of axon terminal or synaptic knob"}
+{"qid": "47923", "text": "axon terminal or synaptic knob definition", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "axon terminal or synaptic knob definition"}
+{"qid": "489204", "text": "causes of right pelvic pain", "source": "rule:causes", "model": null, "seed": null, "raw": null}
+{"qid": "489204", "text": "the causes of right pelvic pain", "source": "rule:causes+add_the", "model": null, "seed": null, "raw": null}
+{"qid": "489204", "text": "pelvic pain in right side causes", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "pelvic pain in right side causes"}
+{"qid": "489204", "text": "reasons for painful right pelvic area", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "reasons for painful right pelvic area"}
+{"qid": "489204", "text": "pelvic pain on right side reasons", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "pelvic pain on right side reasons"}
+{"qid": "489204", "text": "pelvic pain on right side causes", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "pelvic pain on right side causes"}
+{"qid": "489204", "text": "what causes right pelvic pain", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "what causes right pelvic pain"}
+{"qid": "489204", "text": "pelvic pain right side causes", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "pelvic pain right side causes"}
+{"qid": "489204", "text": "sources of right pelvic pain", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "sources of right pelvic pain"}
+{"qid": "489204", "text": "pelvic pain on right side causes", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "pelvic pain on right side causes"}
+{"qid": "527433", "text": "the types of dysarthria from cerebral palsy", "source": "rule:add_the", "model": null, "seed": null, "raw": null}
+{"qid": "527433", "text": "kinds of dysarthria from cerebral palsy", "source": "rule:synonym", "model": null, "seed": null, "raw": null}
+{"qid": "527433", "text": "types of dysarthria from cerebral palsy", "source": "rule:add_the+drop_the", "model": null, "seed": null, "raw": null}
+{"qid": "527433", "text": "the kinds of dysarthria from cerebral palsy", "source": "rule:add_the+synonym", "model": null, "seed": null, "raw": null}
+{"qid": "527433", "text": "the kinds of dysarthria from cerebral palsy", "source": "rule:synonym+add_the", "model": null, "seed": null, "raw": null}
+{"qid": "527433", "text": "symptoms of dysarthria associated with cerebral palsy", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "symptoms of dysarthria associated with cerebral palsy"}
+{"qid": "527433", "text": "diagnosis categories for speech impairments in individuals with cerebral palsy", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "diagnosis categories for speech impairments in individuals with cerebral palsy"}
+{"qid": "527433", "text": "classification of speech impairments associated with cerebral palsy", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "classification of speech impairments associated with cerebral palsy"}
+{"qid": "527433", "text": "classification of dysarthria caused by cerebral palsy", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "classification of dysarthria caused by cerebral palsy"}
+{"qid": "527433", "text": "varieties of speech impairment caused by cerebral palsy", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "Varieties of speech impairment caused by cerebral palsy"}
+{"qid": "527433", "text": "classification of dysarthria caused by cerebral palsy", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "classification of dysarthria caused by cerebral palsy"}
+{"qid": "527433", "text": "cerebral palsy related dysarthria classifications", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "cerebral palsy related dysarthria classifications"}
+{"qid": "527433", "text": "dysarthria classifications associated with cerebral palsy", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "dysarthria classifications associated with cerebral palsy"}
+{"qid": "573724", "text": "what are social determinants of health", "source": "rule:drop_the", "model": null, "seed": null, "raw": null}
+{"qid": "573724", "text": "what are the social determinants of health", "source": "rule:drop_the+add_the", "model": null, "seed": null, "raw": null}
+{"qid": "573724", "text": "what influences health outcomes socially", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what influences health outcomes socially"}
+{"qid": "573724", "text": "factors influencing health and social status", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "Factors influencing health and social status"}
+{"qid": "573724", "text": "what are the factors influencing health in a social context", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "what are the factors influencing health in a social context"}
+{"qid": "573724", "text": "what influences social factors on health outcomes", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "what influences social factors on health outcomes"}
+{"qid": "573724", "text": "what factors influence health in a social context", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "what factors influence health in a social context"}
+{"qid": "573724", "text": "what influences social aspects on health outcomes", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "what influences social aspects on health outcomes"}
+{"qid": "573724", "text": "what factors influence health through social means", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "what factors influence health through social means"}
+{"qid": "573724", "text": "what factors influence health outcomes socially", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "what factors influence health outcomes socially"}
+{"qid": "833860", "text": "what's the most popular food in switzerland", "source": "rule:contraction", "model": null, "seed": null, "raw": null}
+{"qid": "833860", "text": "what is the most popular food in switzerland", "source": "rule:contraction+expand_contraction", "model": null, "seed": null, "raw": null}
+{"qid": "833860", "text": "what is the main cuisine of switzerland", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what is the main cuisine of switzerland"}
+{"qid": "833860", "text": "what is the preferred cuisine in switzerland", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "What is the preferred cuisine in Switzerland?"}
+{"qid": "833860", "text": "what is switzerland's most favored cuisine", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "what is switzerland's most favored cuisine"}
+{"qid": "833860", "text": "what is the most favored cuisine in switzerland", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "what is the most favored cuisine in switzerland"}
+{"qid": "833860", "text": "what is the most popular cuisine in switzerland", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "What is the most popular cuisine in Switzerland?"}
+{"qid": "833860", "text": "what is the leading cuisine in switzerland", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "what is the leading cuisine in switzerland"}
+{"qid": "833860", "text": "what is the most preferred cuisine in switzerland", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "What is the most preferred cuisine in Switzerland?"}
+{"qid": "833860", "text": "what is switzerland's most popular cuisine", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "what is switzerland's most popular cuisine"}
+{"qid": "855410", "text": "what's theraderm used for", "source": "rule:contraction", "model": null, "seed": null, "raw": null}
+{"qid": "855410", "text": "what is theraderm used for", "source": "rule:contraction+expand_contraction", "model": null, "seed": null, "raw": null}
+{"qid": "855410", "text": "what functions does theraderm serve", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what functions does theraderm serve"}
+{"qid": "855410", "text": "treatment purposes for theraderm", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "treatment purposes for theraderm"}
+{"qid": "855410", "text": "what purposes is theraderm utilized for", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "what purposes is theraderm utilized for"}
+{"qid": "855410", "text": "what functions does theraderm serve", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "what functions does theraderm serve"}
+{"qid": "855410", "text": "what is the purpose of theraderm", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "what is the purpose of theraderm"}
+{"qid": "855410", "text": "what functions does theraderm serve", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "what functions does theraderm serve"}
+{"qid": "855410", "text": "what is the purpose of theraderm", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "What is the purpose of theraderm"}
+{"qid": "855410", "text": "what is the purpose of theraderm", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "what is the purpose of theraderm"}
+{"qid": "87181", "text": "the causes of left ventricular hypertrophy", "source": "rule:add_the", "model": null, "seed": null, "raw": null}
+{"qid": "87181", "text": "what causes left ventricular hypertrophy", "source": "rule:causes", "model": null, "seed": null, "raw": null}
+{"qid": "87181", "text": "causes of left ventricular hypertrophy", "source": "rule:add_the+drop_the", "model": null, "seed": null, "raw": null}
+{"qid": "87181", "text": "reasons for left ventricular enlargement", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "reasons for left ventricular enlargement"}
+{"qid": "87181", "text": "implications of enlargement of the left ventricle", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "Implications of enlargement of the left ventricle"}
+{"qid": "87181", "text": "origins of left ventricular hypertrophy", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "origins of left ventricular hypertrophy"}
+{"qid": "87181", "text": "origins of left ventricular enlargement", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "origins of left ventricular enlargement"}
+{"qid": "87181", "text": "what leads to left ventricular hypertrophy", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "what leads to left ventricular hypertrophy"}
+{"qid": "87181", "text": "origins of enlarged left heart chamber", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "origins of enlarged left heart chamber"}
+{"qid": "87181", "text": "conditions leading to left ventricular enlargement", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "conditions leading to left ventricular enlargement"}
+{"qid": "87181", "text": "origins of left ventricular enlargement", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "origins of left ventricular enlargement"}
+{"qid": "87452", "text": "the causes of military suicide", "source": "rule:add_the", "model": null, "seed": null, "raw": null}
+{"qid": "87452", "text": "what causes military suicide", "source": "rule:causes", "model": null, "seed": null, "raw": null}
+{"qid": "87452", "text": "causes of military suicide", "source": "rule:add_the+drop_the", "model": null, "seed": null, "raw": null}
+{"qid": "87452", "text": "reasons for military suicides", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "reasons for military suicides"}
+{"qid": "87452", "text": "origins of why military personnel take their own lives", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "origins of why military personnel take their own lives"}
+{"qid": "87452", "text": "reasons for military suicides", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "reasons for military suicides"}
+{"qid": "87452", "text": "reasons behind military suicides", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "reasons behind military suicides"}
+{"qid": "87452", "text": "reasons for military suicides", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "reasons for military suicides"}
+{"qid": "87452", "text": "reasons behind military suicides", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "reasons behind military suicides"}
+{"qid": "87452", "text": "reasons behind military self-inflicted deaths", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "reasons behind military self-inflicted deaths"}
+{"qid": "87452", "text": "reasons for military suicides", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "reasons for military suicides"}
+{"qid": "915593", "text": "what kinds of food can you cook sous vide", "source": "rule:synonym", "model": null, "seed": null, "raw": null}
+{"qid": "915593", "text": "what foods can you prepare using sous vide cooking", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what foods can you prepare using sous vide cooking"}
+{"qid": "915593", "text": "what foods can you prepare using sous vide methods", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "what foods can you prepare using sous vide methods"}
+{"qid": "915593", "text": "what food types can be prepared sous vide", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "What food types can be prepared sous vide?"}
+{"qid": "915593", "text": "what foods can be prepared using the sous vide method", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "What foods can be prepared using the sous vide method?"}
+{"qid": "915593", "text": "what foods can be prepared using sous vide methods", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "what foods can be prepared using sous vide methods"}
+{"qid": "915593", "text": "what foods can you prepare using the sous vide method", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "What foods can you prepare using the sous vide method?"}
+{"qid": "915593", "text": "what foods can be cooked using the sous vide method", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "what foods can be cooked using the sous vide method"}
+{"qid": "915593", "text": "what foods are suitable for cooking sous vide", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "What foods are suitable for cooking sous vide?"}
+{"qid": "962179", "text": "when was the salvation army established", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "When was the Salvation Army established?"}
+{"qid": "962179", "text": "founded in 1878, what year did the salvation army begin", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "Founded in 1878, what year did the Salvation Army begin?"}
+{"qid": "962179", "text": "when was the salvation army established", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "When was the Salvation Army established"}
+{"qid": "962179", "text": "when was the salvation army established", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "When was the Salvation Army established?"}
+{"qid": "962179", "text": "when was the salvation army established", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "when was the salvation army established"}
+{"qid": "962179", "text": "when was the salvation army established", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "When was the Salvation Army established?"}
+{"qid": "962179", "text": "when was the salvation army established", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "when was the salvation army established"}
+{"qid": "962179", "text": "when was the salvation army established", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "When was the Salvation Army established?"}
+{"qid": "1030303", "text": "who's aziz hashim", "source": "rule:contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1030303", "text": "who is aziz hashim", "source": "rule:contraction+expand_contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1030303", "text": "who is aziz hashim", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "Who is Aziz Hashim"}
+{"qid": "1030303", "text": "who is aziz hashim", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "who is Aziz Hashim"}
+{"qid": "1030303", "text": "who is the person named aziz hashim", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "Who is the person named Aziz Hashim?"}
+{"qid": "1030303", "text": "who is aziz hashim", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "Who is Aziz Hashim"}
+{"qid": "1030303", "text": "who is the person named aziz hashim", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "who is the person named Aziz Hashim"}
+{"qid": "1030303", "text": "who is aziz hashim", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "Who is Aziz Hashim"}
+{"qid": "1030303", "text": "who is aziz hashim", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "who is Aziz Hashim"}
+{"qid": "1030303", "text": "who is the person named aziz hashim", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "Who is the person named Aziz Hashim?"}
+{"qid": "1037496", "text": "who's rep scalise?", "source": "rule:contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1037496", "text": "who is rep scalise?", "source": "rule:contraction+expand_contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1037496", "text": "who is the representative for louisiana's 2nd congressional district?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "Who is the representative for Louisiana's 2nd congressional district?"}
+{"qid": "1037496", "text": "representative steve scalise?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "Representative Steve Scalise"}
+{"qid": "1037496", "text": "who is representative scalise?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "Who is Representative Scalise?"}
+{"qid": "1037496", "text": "who is the representative for louisiana's 2nd congressional district?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "Who is the representative for Louisiana's 2nd congressional district?"}
+{"qid": "1037496", "text": "who is the representative for louisiana's 3rd congressional district?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "Who is the representative for Louisiana's 3rd congressional district?"}
+{"qid": "1037496", "text": "who is the congressman representing louisiana's 1st congressional district?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "Who is the congressman representing Louisiana's 1st congressional district?"}
+{"qid": "1037496", "text": "who is the representative known as scalise?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "Who is the representative known as Scalise?"}
+{"qid": "1037496", "text": "who is representative scalise?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "Who is Representative Scalise?"}
+{"qid": "1043135", "text": "who was responsible for the assassination of nicholas ii", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "who was responsible for the assassination of nicholas ii"}
+{"qid": "1043135", "text": "what entity or entities assassinated tsar nicholas ii of russia", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "what entity or entities assassinated tsar nicholas ii of russia"}
+{"qid": "1043135", "text": "who was responsible for the assassination of nicholas ii", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "who was responsible for the assassination of nicholas ii"}
+{"qid": "1043135", "text": "who assassinated tsar nicholas ii of russia", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "who assassinated tsar nicholas ii of russia"}
+{"qid": "1043135", "text": "who murdered czar nicholas ii", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "who murdered czar nicholas ii"}
+{"qid": "1043135", "text": "who assassinated czar nicholas ii", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "who assassinated czar nicholas ii"}
+{"qid": "1043135", "text": "who murdered tsar nicholas ii of russia", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "who murdered tsar nicholas ii of russia"}
+{"qid": "1043135", "text": "who murdered russian czar nicholas ii", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "who murdered russian czar nicholas ii"}
+{"qid": "1051399", "text": "who performs the theme song for the tv show \"monk\"", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "Who performs the theme song for the TV show \"Monk\"?"}
+{"qid": "1051399", "text": "what is the musical artist behind the theme for the tv show monk", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "what is the musical artist behind the theme for the tv show monk"}
+{"qid": "1051399", "text": "who performs the theme song for the tv show \"monk\"", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "Who performs the theme song for the TV show \"Monk\"?"}
+{"qid": "1051399", "text": "who performs the theme song for the tv show \"monk\"", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "Who performs the theme song for the TV show \"Monk\"?"}
+{"qid": "1051399", "text": "who performs the theme song from the tv show monk", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "who performs the theme song from the tv show monk"}
+{"qid": "1051399", "text": "who performs the theme song for the tv series monk", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "Who performs the theme song for the TV series Monk?"}
+{"qid": "1051399", "text": "what artist performs the theme song for the tv show \"monk\"", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "What artist performs the theme song for the TV show \"Monk\"?"}
+{"qid": "1051399", "text": "who performs the theme song for the tv show \"monk\"", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "Who performs the theme song for the TV show \"Monk\"?"}
+{"qid": "1064670", "text": "why do hunters choose the configuration of their shotgun barrels?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "Why do hunters choose the configuration of their shotgun barrels?"}
+{"qid": "1064670", "text": "how do hunters customize their shotguns?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "How do hunters customize their shotguns?"}
+{"qid": "1064670", "text": "why are hunters careful in choosing the configuration of their shotgun barrels?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "Why are hunters careful in choosing the configuration of their shotgun barrels?"}
+{"qid": "1064670", "text": "why do hunters customize their shotguns?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "Why do hunters customize their shotguns?"}
+{"qid": "1064670", "text": "why do hunters customize their shotguns?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "Why do hunters customize their shotguns?"}
+{"qid": "1064670", "text": "why do hunters custom design their shotguns?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "Why do hunters custom design their shotguns?"}
+{"qid": "1064670", "text": "why do hunters customize the configuration of their shotguns?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "Why do hunters customize the configuration of their shotguns?"}
+{"qid": "1064670", "text": "why do hunters customize their shotguns?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "Why do hunters customize their shotguns?"}
+{"qid": "1071750", "text": "why is pete rose excluded from the baseball hall of fame", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "why is pete rose excluded from the baseball hall of fame"}
+{"qid": "1071750", "text": "when and why did pete rose get barred from induction into the baseball hall of fame", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "when and why did pete rose get barred from induction into the baseball hall of fame"}
+{"qid": "1071750", "text": "why is pete rose excluded from the baseball hall of fame", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "why is pete rose excluded from the baseball hall of fame"}
+{"qid": "1071750", "text": "why is pete rose excluded from the baseball hall of fame", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "why is pete rose excluded from the baseball hall of fame"}
+{"qid": "1071750", "text": "why is pete rose excluded from the hall of fame", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "why is pete rose excluded from the hall of fame"}
+{"qid": "1071750", "text": "why is pete rose excluded from the hall of fame", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "why is pete rose excluded from the hall of fame"}
+{"qid": "1071750", "text": "why is pete rose excluded from the baseball hall of fame", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "why is pete rose excluded from the baseball hall of fame"}
+{"qid": "1071750", "text": "why is pete rose excluded from the baseball hall of fame", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "why is pete rose excluded from the baseball hall of fame"}
+{"qid": "1105792", "text": "definition of geon", "source": "rule:definition", "model": null, "seed": null, "raw": null}
+{"qid": "1105792", "text": "the definition of geon", "source": "rule:definition+add_the", "model": null, "seed": null, "raw": null}
+{"qid": "1105792", "text": "define 'geon", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "Define 'geon'"}
+{"qid": "1105792", "text": "tell me what geon means", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "Rephrase: Tell me what geon means"}
+{"qid": "1105792", "text": "define 'geon", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "Define 'geon'"}
+{"qid": "1105792", "text": "define 'geon", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "Define 'geon'"}
+{"qid": "1105792", "text": "what does 'geon' mean", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "What does 'geon' mean?"}
+{"qid": "1105792", "text": "define 'geon", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "Define 'geon'"}
+{"qid": "1105792", "text": "what does the term geon mean", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "What does the term geon mean?"}
+{"qid": "1105792", "text": "define the term 'geon", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "Define the term 'geon'"}
+{"qid": "1106979", "text": "definition of pareto chart in statistics", "source": "rule:definition", "model": null, "seed": null, "raw": null}
+{"qid": "1106979", "text": "the definition of pareto chart in statistics", "source": "rule:definition+add_the", "model": null, "seed": null, "raw": null}
+{"qid": "1106979", "text": "what is a pareto chart and how is it used in statistics", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what is a pareto chart and how is it used in statistics?"}
+{"qid": "1106979", "text": "explaine the definition and purpose of a pareto chart in statistical analysis", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "explaine the definition and purpose of a pareto chart in statistical analysis"}
+{"qid": "1106979", "text": "explain the pareto chart in statistics", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "explain the pareto chart in statistics"}
+{"qid": "1106979", "text": "explain the concept of a pareto chart in statistics", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "explain the concept of a pareto chart in statistics"}
+{"qid": "1106979", "text": "describe pareto chart in statistics", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "describe pareto chart in statistics"}
+{"qid": "1106979", "text": "explain the concept and purpose of a pareto chart in statistical analysis", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "explain the concept and purpose of a pareto chart in statistical analysis"}
+{"qid": "1106979", "text": "describe pareto chart explanation in statistics", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "describe pareto chart explanation in statistics"}
+{"qid": "1106979", "text": "explain what is a pareto chart in statistics", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "explain what is a pareto chart in statistics"}
+{"qid": "1108651", "text": "how to most effectively bleach clothes white", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "How to most effectively bleach clothes white"}
+{"qid": "1108651", "text": "how to effectively make clothes white", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "how to effectively make clothes white"}
+{"qid": "1108651", "text": "how to most effectively bleach clothes white", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "How to most effectively bleach clothes white"}
+{"qid": "1108651", "text": "how to effectively bleach clothes white", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "How to effectively bleach clothes white"}
+{"qid": "1108651", "text": "how can i effectively bleach clothes white", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "How can i effectively bleach clothes white"}
+{"qid": "1108651", "text": "how to effectively whiten clothes", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "How to effectively whiten clothes"}
+{"qid": "1108651", "text": "what's the most effective method to bleach clothes white", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "What's the most effective method to bleach clothes white"}
+{"qid": "1108651", "text": "how can i effectively bleach clothes white", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "How can i effectively bleach clothes white"}
+{"qid": "1109707", "text": "through what medium do radio waves travel", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "Through what medium do radio waves travel?"}
+{"qid": "1109707", "text": "what medium does radio waves travel through", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "What medium does radio waves travel through"}
+{"qid": "1109707", "text": "through which medium do radio waves travel", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "through which medium do radio waves travel"}
+{"qid": "1109707", "text": "through which medium do radio waves travel", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "through which medium do radio waves travel"}
+{"qid": "1109707", "text": "through what medium do radio waves travel", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "Through what medium do radio waves travel?"}
+{"qid": "1109707", "text": "through which medium do radio waves travel", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "through which medium do radio waves travel"}
+{"qid": "1109707", "text": "how do radio waves transmit through a medium", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "how do radio waves transmit through a medium"}
+{"qid": "1109707", "text": "through what medium do radio waves travel", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "through what medium do radio waves travel"}
+{"qid": "1110678", "text": "what's the un fao", "source": "rule:contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1110678", "text": "what is the un fao", "source": "rule:contraction+expand_contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1110678", "text": "what is the role of the un fao", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what is the role of the UN FAO"}
+{"qid": "1110678", "text": "how is the fao defined by the un", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "How is the FAO defined by the UN?"}
+{"qid": "1110678", "text": "what is the united nations food and agriculture organization", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "What is the United Nations Food and Agriculture Organization?"}
+{"qid": "1110678", "text": "what is the role of the un fao", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "What is the role of the UN FAO?"}
+{"qid": "1110678", "text": "what is the united nations food and agriculture organization", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "what is the united nations food and agriculture organization"}
+{"qid": "1110678", "text": "what is the meaning and role of the fao in the united nations", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "What is the meaning and role of the FAO in the United Nations?"}
+{"qid": "1110678", "text": "what is the united nations food and agriculture organization", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "what is the united nations food and agriculture organization"}
+{"qid": "1110678", "text": "what is the united nations food and agriculture organization", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "What is the United Nations Food and Agriculture Organization?"}
+{"qid": "1113256", "text": "what's reba mcentire's net worth", "source": "rule:contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1113256", "text": "what is reba mcentire's net worth", "source": "rule:contraction+expand_contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1113256", "text": "what is reba mcentire's total wealth", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what is reba mcentire's total wealth"}
+{"qid": "1113256", "text": "how much money is reba mcentire worth", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "how much money is reba mcentire worth"}
+{"qid": "1113256", "text": "what is reba mcentire's estimated wealth", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "what is reba mcentire's estimated wealth"}
+{"qid": "1113256", "text": "what is the estimated net worth of reba mcentire", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "what is the estimated net worth of reba mcentire"}
+{"qid": "1113256", "text": "what is reba mcentire's current wealth", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "what is reba mcentire's current wealth"}
+{"qid": "1113256", "text": "what is the net worth of reba mcentire", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "what is the net worth of reba mcentire"}
+{"qid": "1113256", "text": "how much money does reba mcentire have", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "how much money does reba mcentire have"}
+{"qid": "1113256", "text": "what is reba mcentire's total wealth", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "what is reba mcentire's total wealth"}
+{"qid": "1115210", "text": "what's chaff and flare", "source": "rule:contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1115210", "text": "what is chaff and flare", "source": "rule:contraction+expand_contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1115210", "text": "what is chaff and what are flare systems", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what is chaff and what are flare systems"}
+{"qid": "1115210", "text": "how are chaff and flares used in military applications", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "how are chaff and flares used in military applications?"}
+{"qid": "1115210", "text": "what is chaff and what is a flare", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "what is chaff and what is a flare"}
+{"qid": "1115210", "text": "what is chaff and what are flare systems", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "what is chaff and what are flare systems"}
+{"qid": "1115210", "text": "what are chaff and flare systems", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "What are chaff and flare systems?"}
+{"qid": "1115210", "text": "what is chaff and what are flare", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "what is chaff and what are flare"}
+{"qid": "1115210", "text": "what are chaff and flare systems", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "What are chaff and flare systems?"}
+{"qid": "1115210", "text": "what are chaff and flare systems", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "what are chaff and flare systems"}
+{"qid": "1116380", "text": "what's a nonconformity? earth science", "source": "rule:contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1116380", "text": "what is a nonconformity? earth science", "source": "rule:contraction+expand_contraction", "model": null, "seed": null, "raw": null}
+{"qid": "1116380", "text": "what is a deviation from expected norms in earth science", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "What is a deviation from expected norms in earth science?"}
+{"qid": "1116380", "text": "what constitutes a nonconformity in earth science", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "what constitutes a nonconformity in earth science?"}
+{"qid": "1116380", "text": "what defines a nonconformity in earth science", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "What defines a nonconformity in earth science?"}
+{"qid": "1116380", "text": "what is the definition of a nonconformity in earth science", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "What is the definition of a nonconformity in earth science?"}
+{"qid": "1116380", "text": "what is a nonconformity in earth science", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "What is a nonconformity in earth science?"}
+{"qid": "1116380", "text": "what is the meaning of nonconformity in earth science", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "What is the meaning of nonconformity in earth science?"}
+{"qid": "1116380", "text": "what is the definition of a nonconformity in earth science", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "What is the definition of a nonconformity in earth science?"}
+{"qid": "1116380", "text": "what is an anomaly in earth science", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "What is an anomaly in earth science?"}
+{"qid": "1121353", "text": "how can you address discrimination in the workplace in oklahoma city", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "How can you address discrimination in the workplace in Oklahoma City?"}
+{"qid": "1121353", "text": "what are the avenues for addressing workplace discrimination in oklahoma city", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "what are the avenues for addressing workplace discrimination in Oklahoma City"}
+{"qid": "1121353", "text": "how to combat discrimination in the workplace in oklahoma city", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "How to combat discrimination in the workplace in Oklahoma City"}
+{"qid": "1121353", "text": "how can you address discrimination in the workplace in oklahoma city", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "How can you address discrimination in the workplace in Oklahoma City?"}
+{"qid": "1121353", "text": "what steps can i take to address discrimination at work in oklahoma city", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "What steps can I take to address discrimination at work in Oklahoma City?"}
+{"qid": "1121353", "text": "how can you combat discrimination in the workplace in oklahoma city", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "How can you combat discrimination in the workplace in Oklahoma City?"}
+{"qid": "1121353", "text": "how to address discrimination at work in oklahoma city", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "how to address discrimination at work in Oklahoma City"}
+{"qid": "1121353", "text": "how can one address discrimination in the workplace in oklahoma city", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "How can one address discrimination in the workplace in Oklahoma City?"}
+{"qid": "1122767", "text": "what amino acid contributes to carnitine production", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what amino acid contributes to carnitine production"}
+{"qid": "1122767", "text": "what amino acid enables the synthesis of carnitine", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "What amino acid enables the synthesis of carnitine?"}
+{"qid": "1122767", "text": "what amino acid is needed to produce carnitine", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "what amino acid is needed to produce carnitine"}
+{"qid": "1122767", "text": "what amino acid synthesizes carnitine", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "what amino acid synthesizes carnitine"}
+{"qid": "1122767", "text": "what amino acid synthesizes carnitine", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "what amino acid synthesizes carnitine"}
+{"qid": "1122767", "text": "what amino acid converts to carnitine", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "what amino acid converts to carnitine"}
+{"qid": "1122767", "text": "which amino acid synthesizes carnitine", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "which amino acid synthesizes carnitine"}
+{"qid": "1122767", "text": "what amino acids are needed to make carnitine", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "what amino acids are needed to make carnitine"}
+{"qid": "1127540", "text": "shebang meaning", "source": "rule:definition", "model": null, "seed": null, "raw": null}
+{"qid": "1127540", "text": "the meaning of shebang", "source": "rule:add_the", "model": null, "seed": null, "raw": null}
+{"qid": "1127540", "text": "meaning of shebang", "source": "rule:add_the+drop_the", "model": null, "seed": null, "raw": null}
+{"qid": "1127540", "text": "definition of shebang", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "definition of shebang"}
+{"qid": "1127540", "text": "significance of #! at the start of scripts", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "significance of #! at the start of scripts"}
+{"qid": "1127540", "text": "definition of hashbang", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "definition of hashbang"}
+{"qid": "1127540", "text": "definition of shebang", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "definition of shebang"}
+{"qid": "1127540", "text": "interpretation of hashbang symbol", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "interpretation of hashbang symbol"}
+{"qid": "1127540", "text": "definition of shebang", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "definition of shebang"}
+{"qid": "1127540", "text": "define shebang in website context", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "define shebang in website context"}
+{"qid": "1127540", "text": "definition of hashbang", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "definition of hashbang"}
+{"qid": "1131069", "text": "how many children does robert kraft have", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "how many children does robert kraft have"}
+{"qid": "1131069", "text": "number of children mr. kraft has who are male", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "number of children mr. kraft has who are male"}
+{"qid": "1131069", "text": "how many male offspring does robert kraft have", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "how many male offspring does robert kraft have"}
+{"qid": "1131069", "text": "how many children does robert kraft have", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "how many children does robert kraft have"}
+{"qid": "1131069", "text": "how many children does robert kraft have", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "how many children does robert kraft have"}
+{"qid": "1131069", "text": "how many children does robert kraft have, considering only sons", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "how many children does robert kraft have, considering only sons"}
+{"qid": "1131069", "text": "how many children does robert kraft have", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "how many children does robert kraft have"}
+{"qid": "1131069", "text": "how many sons does robert kraft have", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "how many sons does robert kraft have"}
+{"qid": "1132532", "text": "the average annual income data analyst", "source": "rule:add_the", "model": null, "seed": null, "raw": null}
+{"qid": "1132532", "text": "average yearly income data analyst", "source": "rule:synonym", "model": null, "seed": null, "raw": null}
+{"qid": "1132532", "text": "average annual income data analyst", "source": "rule:add_the+drop_the", "model": null, "seed": null, "raw": null}
+{"qid": "1132532", "text": "the average yearly income data analyst", "source": "rule:add_the+synonym", "model": null, "seed": null, "raw": null}
+{"qid": "1132532", "text": "the average yearly income data analyst", "source": "rule:synonym+add_the", "model": null, "seed": null, "raw": null}
+{"qid": "1132532", "text": "income of data analysts per year", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "income of data analysts per year"}
+{"qid": "1132532", "text": "data on typical salary for a data analyst position", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "Data on typical salary for a data analyst position."}
+{"qid": "1132532", "text": "average yearly earnings for a data analyst", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "average yearly earnings for a data analyst"}
+{"qid": "1132532", "text": "average yearly salary for a data analyst", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "average yearly salary for a data analyst"}
+{"qid": "1132532", "text": "what is the typical yearly salary for a data analyst", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "What is the typical yearly salary for a data analyst?"}
+{"qid": "1132532", "text": "average yearly salary of a data analyst", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "average yearly salary of a data analyst"}
+{"qid": "1132532", "text": "what is the typical annual salary for a data analyst", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "what is the typical annual salary for a data analyst?"}
+{"qid": "1132532", "text": "average salary data for a data analyst", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "average salary data for a data analyst"}
+{"qid": "1133579", "text": "how does granulation tissue begin", "source": "rule:synonym", "model": null, "seed": null, "raw": null}
+{"qid": "1133579", "text": "how does granulation tissue formation begin", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "How does granulation tissue formation begin?"}
+{"qid": "1133579", "text": "when does granulation tissue formation begin", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "when does granulation tissue formation begin"}
+{"qid": "1133579", "text": "how does granulation tissue formation begin", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "How does granulation tissue formation begin?"}
+{"qid": "1133579", "text": "how does the formation of granulation tissue begin", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "How does the formation of granulation tissue begin?"}
+{"qid": "1133579", "text": "how does the formation of granulation tissue begin", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "how does the formation of granulation tissue begin"}
+{"qid": "1133579", "text": "how does the initiation of granulation tissue occur", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "How does the initiation of granulation tissue occur?"}
+{"qid": "1133579", "text": "how does granulation tissue formation begin", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "how does granulation tissue formation begin"}
+{"qid": "1133579", "text": "how does granulation tissue formation begin", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "How does granulation tissue formation begin?"}
+{"qid": "1136043", "text": "the difference between a hotel and motel", "source": "rule:add_the", "model": null, "seed": null, "raw": null}
+{"qid": "1136043", "text": "difference between a hotel and motel", "source": "rule:add_the+drop_the", "model": null, "seed": null, "raw": null}
+{"qid": "1136043", "text": "what's the distinction between a hotel and a motel", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what's the distinction between a hotel and a motel"}
+{"qid": "1136043", "text": "disparity between inn and motel", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "disparity between inn and motel"}
+{"qid": "1136043", "text": "what's the distinction between a hotel and a motel", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "what's the distinction between a hotel and a motel"}
+{"qid": "1136043", "text": "what's the distinction between a hotel and a motel", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "what's the distinction between a hotel and a motel"}
+{"qid": "1136043", "text": "differences between hotels and motels", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "differences between hotels and motels"}
+{"qid": "1136043", "text": "what distinguishes a hotel from a motel", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "what distinguishes a hotel from a motel"}
+{"qid": "1136043", "text": "distinction between a hotel and motel", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "distinction between a hotel and motel"}
+{"qid": "1136043", "text": "what are the distinctions between a hotel and a motel", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "what are the distinctions between a hotel and a motel"}
+{"qid": "1136047", "text": "the difference between a company's strategy and business model is", "source": "rule:add_the", "model": null, "seed": null, "raw": null}
+{"qid": "1136047", "text": "difference between a company's strategy and business model is", "source": "rule:add_the+drop_the", "model": null, "seed": null, "raw": null}
+{"qid": "1136047", "text": "what are the distinctions between a company's strategy and business model", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what are the distinctions between a company's strategy and business model?"}
+{"qid": "1136047", "text": "the distinctions between a company's strategy and business model", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "The distinctions between a company's strategy and business model"}
+{"qid": "1136047", "text": "what's the distinction between a company's strategy and business model", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "what's the distinction between a company's strategy and business model?"}
+{"qid": "1136047", "text": "what are the distinctions between a company's strategy and business model", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "what are the distinctions between a company's strategy and business model?"}
+{"qid": "1136047", "text": "what is the distinction between a company's strategic approach and its business framework", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "What is the distinction between a company's strategic approach and its business framework?"}
+{"qid": "1136047", "text": "what are the distinctions between a company's strategic approach and business framework", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "what are the distinctions between a company's strategic approach and business framework?"}
+{"qid": "1136047", "text": "what is the distinction between a company's strategy and business model", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "What is the distinction between a company's strategy and business model?"}
+{"qid": "1136047", "text": "what distinguishes a company's strategy from its business model", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "what distinguishes a company's strategy from its business model"}
+{"qid": "1136962", "text": "why did ancient egyptians refer to their territory as kemet, also known as the black land?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "Why did ancient Egyptians refer to their territory as Kemet, also known as the Black Land?"}
+{"qid": "1136962", "text": "when and why did the ancient egyptians refer to their territory as kemet, the black land?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "When and why did the ancient Egyptians refer to their territory as Kemet, the Black Land?"}
+{"qid": "1136962", "text": "why did ancient egyptians refer to their territory as kemet, or black land?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "Why did ancient Egyptians refer to their territory as Kemet, or Black Land?"}
+{"qid": "1136962", "text": "why did the ancient egyptians refer to their territory as kemet, also known as the 'black land'?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "Why did the ancient Egyptians refer to their territory as Kemet, also known as the 'Black Land'?"}
+{"qid": "1136962", "text": "what prompted the ancient egyptians to refer to their territory as kemet, or black land?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "What prompted the ancient Egyptians to refer to their territory as Kemet, or Black Land?"}
+{"qid": "1136962", "text": "why did the ancient egyptians refer to their region as kemet, or the black land?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "Why did the ancient Egyptians refer to their region as Kemet, or the Black Land?"}
+{"qid": "1136962", "text": "what prompted the ancient egyptians to refer to their territory as kemet, or 'black land'?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "What prompted the ancient Egyptians to refer to their territory as Kemet, or 'Black Land'?"}
+{"qid": "1136962", "text": "why was egypt referred to as kemet by the ancient egyptians, and what does 'black land' signify?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "Why was Egypt referred to as Kemet by the ancient Egyptians, and what does 'black land' signify?"}
+{"qid": "118440", "text": "definition of bmt medical", "source": "rule:definition", "model": null, "seed": null, "raw": null}
+{"qid": "118440", "text": "the definition of bmt medical", "source": "rule:definition+add_the", "model": null, "seed": null, "raw": null}
+{"qid": "118440", "text": "what is bmt medical definition", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "What is BMT medical definition?"}
+{"qid": "118440", "text": "convert the acronym \"bmt\" in the medical context", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "Convert the acronym \"BMT\" in the medical context"}
+{"qid": "118440", "text": "define bmh medical", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "Define BMH medical"}
+{"qid": "118440", "text": "define what is meant by bmt medical", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "Define what is meant by BMT medical"}
+{"qid": "118440", "text": "define medical term bmt", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "define medical term bmt"}
+{"qid": "118440", "text": "define what is meant by bmt medical", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "Define what is meant by BMT medical "}
+{"qid": "118440", "text": "medical definition of bmt", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "Medical definition of BMT"}
+{"qid": "118440", "text": "define bmt medical procedure", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "Define BMT medical procedure"}
+{"qid": "121171", "text": "definition of etruscans", "source": "rule:definition", "model": null, "seed": null, "raw": null}
+{"qid": "121171", "text": "the definition of etruscans", "source": "rule:definition+add_the", "model": null, "seed": null, "raw": null}
+{"qid": "121171", "text": "origins and characteristics of the etruscan civilization", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "Origins and characteristics of the Etruscan civilization"}
+{"qid": "121171", "text": "describe the etruscans", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "describe the etruscans"}
+{"qid": "121171", "text": "define etruscan civilization", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "Define Etruscan civilization"}
+{"qid": "121171", "text": "define etruscan civilization", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "Define Etruscan civilization"}
+{"qid": "121171", "text": "origin and characteristics of the etruscans", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "Origin and characteristics of the Etruscans"}
+{"qid": "121171", "text": "define etruscan civilization", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "Define Etruscan civilization"}
+{"qid": "121171", "text": "define the etruscans", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "define the Etruscans"}
+{"qid": "121171", "text": "define the etruscan civilization", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "Define the Etruscan civilization"}
+{"qid": "135802", "text": "laudable definition", "source": "rule:definition", "model": null, "seed": null, "raw": null}
+{"qid": "135802", "text": "the definition of laudable", "source": "rule:add_the", "model": null, "seed": null, "raw": null}
+{"qid": "135802", "text": "definition of laudable", "source": "rule:add_the+drop_the", "model": null, "seed": null, "raw": null}
+{"qid": "135802", "text": "what is laudable", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what is laudable"}
+{"qid": "135802", "text": "describe what is worthy of praise", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "describe what is worthy of praise"}
+{"qid": "135802", "text": "what is laudable defined as", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "What is laudable defined as?"}
+{"qid": "135802", "text": "what is the meaning of commendable", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "What is the meaning of commendable?"}
+{"qid": "135802", "text": "what does laudable mean", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "what does laudable mean"}
+{"qid": "135802", "text": "what is the meaning of commendable", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "What is the meaning of commendable?"}
+{"qid": "135802", "text": "what does laudable mean", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "what does laudable mean"}
+{"qid": "135802", "text": "what does 'laudable' mean", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "What does 'laudable' mean?"}
+{"qid": "141630", "text": "how do muscles and bones collaborate to facilitate movement", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "How do muscles and bones collaborate to facilitate movement?"}
+{"qid": "141630", "text": "explain how the muscles and bones collaborate to create bodily movement", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "explain how the muscles and bones collaborate to create bodily movement"}
+{"qid": "141630", "text": "how do muscles and bones collaborate to facilitate movement", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "How do muscles and bones collaborate to facilitate movement?"}
+{"qid": "141630", "text": "how do muscles and bones collaborate to facilitate movement", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "How do muscles and bones collaborate to facilitate movement?"}
+{"qid": "141630", "text": "explain how muscle contraction and bone structure collaborate to facilitate movement", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "Explain how muscle contraction and bone structure collaborate to facilitate movement"}
+{"qid": "141630", "text": "how do muscles and bones collaborate to enable physical movement", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "How do muscles and bones collaborate to enable physical movement?"}
+{"qid": "141630", "text": "describe the process of how skeletal muscles and bones collaborate to facilitate bodily movement", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "Describe the process of how skeletal muscles and bones collaborate to facilitate bodily movement"}
+{"qid": "141630", "text": "how do muscles and bones collaborate to facilitate movement", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "How do muscles and bones collaborate to facilitate movement?"}
+{"qid": "169208", "text": "do residents of mississippi pay income tax", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "do residents of mississippi pay income tax"}
+{"qid": "169208", "text": "is there a income tax in mississippi", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "is there a income tax in mississippi"}
+{"qid": "169208", "text": "do residents of mississippi pay state income tax", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "do residents of mississippi pay state income tax"}
+{"qid": "169208", "text": "do residents of mississippi pay income tax", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "do residents of mississippi pay income tax"}
+{"qid": "169208", "text": "does mississippi impose an income tax", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "does mississippi impose an income tax"}
+{"qid": "169208", "text": "do residents of mississippi pay income tax", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "do residents of mississippi pay income tax?"}
+{"qid": "169208", "text": "does mississippi impose income tax", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "does mississippi impose income tax"}
+{"qid": "169208", "text": "do residents of mississippi pay income tax", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "do residents of mississippi pay income tax"}
+{"qid": "174463", "text": "meaning of dog day afternoon", "source": "rule:definition", "model": null, "seed": null, "raw": null}
+{"qid": "174463", "text": "the meaning of dog day afternoon", "source": "rule:definition+add_the", "model": null, "seed": null, "raw": null}
+{"qid": "174463", "text": "definition of the term 'dog day afternoon", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "definition of the term 'dog day afternoon'"}
+{"qid": "174463", "text": "explanation of \"dog day afternoon\" phrase", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "explanation of \"dog day afternoon\" phrase"}
+{"qid": "174463", "text": "definition of 'dog days of summer", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "definition of 'dog days of summer'"}
+{"qid": "174463", "text": "definition of dog days afternoon", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "definition of dog days afternoon"}
+{"qid": "174463", "text": "meaning of the term 'dog days of summer", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "meaning of the term 'dog days of summer'"}
+{"qid": "174463", "text": "definition of dog day afternoon", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "definition of dog day afternoon"}
+{"qid": "174463", "text": "definition of dog days of afternoon", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "Definition of dog days of afternoon"}
+{"qid": "174463", "text": "definition of 'dog days of summer", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "definition of 'dog days of summer'"}
+{"qid": "23849", "text": "can i access naturalization records as public information", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "can i access naturalization records as public information"}
+{"qid": "23849", "text": "where can i access naturalization records for public viewing", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "where can i access naturalization records for public viewing"}
+{"qid": "23849", "text": "can the general public access naturalization records", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "can the general public access naturalization records"}
+{"qid": "23849", "text": "can i access naturalization records as public information", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "can i access naturalization records as public information"}
+{"qid": "23849", "text": "what are the laws regarding the accessibility of naturalization records", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "what are the laws regarding the accessibility of naturalization records"}
+{"qid": "23849", "text": "can i access public naturalization records", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "can i access public naturalization records"}
+{"qid": "23849", "text": "what are the public disclosure requirements for naturalization records", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "what are the public disclosure requirements for naturalization records"}
+{"qid": "23849", "text": "can i access naturalization records as public information", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "can i access naturalization records as public information"}
+{"qid": "258062", "text": "how much time is required for the extraction of a wisdom tooth", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "how much time is required for the extraction of a wisdom tooth"}
+{"qid": "258062", "text": "duration needed to extricate a wisdom tooth", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "duration needed to extricate a wisdom tooth"}
+{"qid": "258062", "text": "how much time is required for the extraction of a wisdom tooth", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "how much time is required for the extraction of a wisdom tooth"}
+{"qid": "258062", "text": "how much time is required for the extraction of a wisdom tooth", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "how much time is required for the extraction of a wisdom tooth"}
+{"qid": "258062", "text": "time required to extract wisdom tooth", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "time required to extract wisdom tooth"}
+{"qid": "258062", "text": "how much time does it take to extract a wisdom tooth", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "how much time does it take to extract a wisdom tooth"}
+{"qid": "258062", "text": "time required for extraction of wisdom tooth", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "time required for extraction of wisdom tooth"}
+{"qid": "258062", "text": "how many days does it take to extract a wisdom tooth", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "how many days does it take to extract a wisdom tooth"}
+{"qid": "324585", "text": "how much salary do motivational speakers earn", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "how much salary do motivational speakers earn"}
+{"qid": "324585", "text": "income of motivational speakers", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "income of motivational speakers"}
+{"qid": "324585", "text": "how much earnings do motivational speakers typically receive", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "how much earnings do motivational speakers typically receive"}
+{"qid": "324585", "text": "how much income do motivational speakers earn", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "how much income do motivational speakers earn"}
+{"qid": "324585", "text": "how much do motivational speakers earn annually", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "How much do motivational speakers earn annually?"}
+{"qid": "324585", "text": "how much income do motivational speakers earn", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "how much income do motivational speakers earn"}
+{"qid": "324585", "text": "how much income do motivational speakers typically earn", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "How much income do motivational speakers typically earn?"}
+{"qid": "324585", "text": "how much money do motivational speakers earn", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "how much money do motivational speakers earn"}
+{"qid": "330975", "text": "how much would the installation of a personal wind turbine cost", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "how much would the installation of a personal wind turbine cost"}
+{"qid": "330975", "text": "the cost of erecting a personal wind turbine installation", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "the cost of erecting a personal wind turbine installation"}
+{"qid": "330975", "text": "how much would it cost to install a personal wind turbine myself", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "How much would it cost to install a personal wind turbine myself?"}
+{"qid": "330975", "text": "how much would it cost to purchase and install my own wind turbine", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "How much would it cost to purchase and install my own wind turbine?"}
+{"qid": "330975", "text": "cost of installing a personal wind turbine", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "Cost of installing a personal wind turbine"}
+{"qid": "330975", "text": "how much would the installation of a personal wind turbine cost", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "How much would the installation of a personal wind turbine cost"}
+{"qid": "330975", "text": "cost of installing a home wind turbine", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "cost of installing a home wind turbine"}
+{"qid": "330975", "text": "how much will it cost to install a personal wind turbine", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "How much will it cost to install a personal wind turbine?"}
+{"qid": "332593", "text": "how frequently do button quail produce eggs", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "how frequently do button quail produce eggs"}
+{"qid": "332593", "text": "frequency of egg-laying in button quail", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "frequency of egg-laying in button quail"}
+{"qid": "332593", "text": "how frequently do button quail produce eggs", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "how frequently do button quail produce eggs"}
+{"qid": "332593", "text": "how frequently do button quail produce eggs", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "how frequently do button quail produce eggs"}
+{"qid": "332593", "text": "how frequently do button quail produce eggs", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "How frequently do button quail produce eggs?"}
+{"qid": "332593", "text": "how frequently do button quail produce eggs", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "how frequently do button quail produce eggs?"}
+{"qid": "332593", "text": "how frequently do button quail produce eggs", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "How frequently do button quail produce eggs?"}
+{"qid": "332593", "text": "how frequently do button quail produce eggs", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "how frequently do button quail produce eggs"}
+{"qid": "336901", "text": "how many years has vanessa redgrave been alive", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "how many years has vanessa redgrave been alive"}
+{"qid": "336901", "text": "vanessa redgrave's age", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "vanessa redgrave's age"}
+{"qid": "336901", "text": "how many years has vanessa redgrave been alive", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "how many years has vanessa redgrave been alive"}
+{"qid": "336901", "text": "how many years has vanessa redgrave been alive", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "how many years has vanessa redgrave been alive"}
+{"qid": "336901", "text": "how old is actress vanessa redgrave", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "how old is actress vanessa redgrave"}
+{"qid": "336901", "text": "how many years old is vanessa redgrave", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "how many years old is vanessa redgrave"}
+{"qid": "336901", "text": "what is the age of vanessa redgrave", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "what is the age of vanessa redgrave"}
+{"qid": "336901", "text": "how old is actress vanessa redgrave", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "how old is actress vanessa redgrave"}
+{"qid": "390360", "text": "meaning of ia suffix", "source": "rule:definition", "model": null, "seed": null, "raw": null}
+{"qid": "390360", "text": "the meaning of ia suffix", "source": "rule:definition+add_the", "model": null, "seed": null, "raw": null}
+{"qid": "390360", "text": "what does the ia abbreviation stand for", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what does the ia abbreviation stand for?"}
+{"qid": "390360", "text": "what is the definition of the ia suffix", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "What is the definition of the IA suffix?"}
+{"qid": "390360", "text": "what is the meaning of ia as a suffix", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "what is the meaning of ia as a suffix?"}
+{"qid": "390360", "text": "what does ia mean at the end of a word", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "what does ia mean at the end of a word"}
+{"qid": "390360", "text": "what does the ia abbreviation stand for", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "what does the ia abbreviation stand for?"}
+{"qid": "390360", "text": "what does ia suffix signify", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "what does ia suffix signify"}
+{"qid": "390360", "text": "what does ia mean as a suffix", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "what does ia mean as a suffix?"}
+{"qid": "390360", "text": "what does \"ia\" mean at the end of a word", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "what does \"ia\" mean at the end of a word?"}
+{"qid": "405163", "text": "is caffeine considered a narcotic", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "is caffeine considered a narcotic"}
+{"qid": "405163", "text": "are caffeine substances a narcotic", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "are caffeine substances a narcotic"}
+{"qid": "405163", "text": "is caffeine considered a narcotic", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "is caffeine considered a narcotic"}
+{"qid": "405163", "text": "is caffeine classified as a narcotic", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "is caffeine classified as a narcotic"}
+{"qid": "405163", "text": "is caffeine considered a narcotic", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "is caffeine considered a narcotic"}
+{"qid": "405163", "text": "is caffeine classified as a narcotic", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "is caffeine classified as a narcotic"}
+{"qid": "405163", "text": "are stimulants classified as narcotics", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "are stimulants classified as narcotics"}
+{"qid": "405163", "text": "is caffeine a narcotic drug", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "is caffeine a narcotic drug"}
+{"qid": "42255", "text": "the average salary for dental hygienist in nebraska", "source": "rule:add_the", "model": null, "seed": null, "raw": null}
+{"qid": "42255", "text": "average salary for dental hygienist in nebraska", "source": "rule:add_the+drop_the", "model": null, "seed": null, "raw": null}
+{"qid": "42255", "text": "what is the typical pay for a dental hygienist in nebraska", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what is the typical pay for a dental hygienist in nebraska"}
+{"qid": "42255", "text": "mean salary for a dental hygienist in nebraska", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "Mean salary for a dental hygienist in Nebraska"}
+{"qid": "42255", "text": "what's the typical income for a dental hygienist in nebraska", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "What's the typical income for a dental hygienist in Nebraska?"}
+{"qid": "42255", "text": "what is the typical annual income for a dental hygienist working in nebraska", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "What is the typical annual income for a dental hygienist working in Nebraska?"}
+{"qid": "42255", "text": "typical earnings for dental hygienists in nebraska", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "typical earnings for dental hygienists in nebraska"}
+{"qid": "42255", "text": "what is the typical income for a dental hygienist working in nebraska", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "What is the typical income for a dental hygienist working in Nebraska?"}
+{"qid": "42255", "text": "typical income for a dental hygienist in nebraska", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "typical income for a dental hygienist in nebraska"}
+{"qid": "42255", "text": "what is the typical income for a dental hygienist in nebraska", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "What is the typical income for a dental hygienist in Nebraska?"}
+{"qid": "555530", "text": "what are the best foods to lower cholesterol", "source": "rule:add_the", "model": null, "seed": null, "raw": null}
+{"qid": "555530", "text": "what foods lower cholesterol levels effectively", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what foods lower cholesterol levels effectively"}
+{"qid": "555530", "text": "best foods for decreasing cholesterol levels", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "best foods for decreasing cholesterol levels"}
+{"qid": "555530", "text": "what foods can help reduce cholesterol levels", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "what foods can help reduce cholesterol levels"}
+{"qid": "555530", "text": "what foods help reduce cholesterol levels", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "what foods help reduce cholesterol levels"}
+{"qid": "555530", "text": "what are the top foods to reduce cholesterol levels", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "what are the top foods to reduce cholesterol levels"}
+{"qid": "555530", "text": "what foods help to lower cholesterol levels", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "what foods help to lower cholesterol levels"}
+{"qid": "555530", "text": "what are top foods that lower cholesterol levels", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "what are top foods that lower cholesterol levels"}
+{"qid": "555530", "text": "what are the top foods to reduce cholesterol levels", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "what are the top foods to reduce cholesterol levels"}
+{"qid": "583468", "text": "what is carvedilol used for", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what is carvedilol used for"}
+{"qid": "583468", "text": "carvedilol uses and purposes", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "Carvedilol uses and purposes"}
+{"qid": "583468", "text": "what is carvedilol used for", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "what is carvedilol used for"}
+{"qid": "583468", "text": "what is carvedilol used for", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "what is carvedilol used for"}
+{"qid": "583468", "text": "what is carvedilol used for medically", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "What is carvedilol used for medically"}
+{"qid": "583468", "text": "what is carvedilol used for", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "what is carvedilol used for"}
+{"qid": "583468", "text": "what is carvedilol used for medically", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "What is carvedilol used for medically?"}
+{"qid": "583468", "text": "what is carvedilol used for", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "what is carvedilol used for"}
+{"qid": "640502", "text": "what are the implications of having a low thyroid-stimulating hormone level", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what are the implications of having a low thyroid-stimulating hormone level"}
+{"qid": "640502", "text": "low thyroid stimulating hormone level meaning", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "Low thyroid stimulating hormone level meaning"}
+{"qid": "640502", "text": "what is the significance of a low thyroid stimulating hormone level", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "what is the significance of a low thyroid stimulating hormone level"}
+{"qid": "640502", "text": "what are the implications of having a low thyroid stimulating hormone level", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "what are the implications of having a low thyroid stimulating hormone level"}
+{"qid": "640502", "text": "what does it signify if your tsh level is low", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "what does it signify if your TSH level is low"}
+{"qid": "640502", "text": "what are the implications of having a low tsh level", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "what are the implications of having a low tsh level"}
+{"qid": "640502", "text": "what does a low thyroid-stimulating hormone level indicate", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "What does a low thyroid-stimulating hormone level indicate?"}
+{"qid": "640502", "text": "what does low thyroid stimulating hormone levels indicate", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "what does low thyroid stimulating hormone levels indicate"}
+{"qid": "67316", "text": "can fever in early pregnancy lead to miscarriage", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "can fever in early pregnancy lead to miscarriage"}
+{"qid": "67316", "text": "could a fever during early pregnancy lead to a miscarriage", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "could a fever during early pregnancy lead to a miscarriage?"}
+{"qid": "67316", "text": "can high body temperature lead to miscarriage in early pregnancy", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "can high body temperature lead to miscarriage in early pregnancy"}
+{"qid": "67316", "text": "can fever lead to miscarriage in early pregnancy", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "can fever lead to miscarriage in early pregnancy"}
+{"qid": "67316", "text": "can a fever lead to miscarriage in early pregnancy", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "can a fever lead to miscarriage in early pregnancy"}
+{"qid": "67316", "text": "can fever lead to miscarriage in early pregnancy", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "can fever lead to miscarriage in early pregnancy"}
+{"qid": "67316", "text": "can a fever lead to miscarriage in early pregnancy", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "can a fever lead to miscarriage in early pregnancy"}
+{"qid": "67316", "text": "can a fever lead to miscarriage in early pregnancy", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "can a fever lead to miscarriage in early pregnancy"}
+{"qid": "673670", "text": "what's a alm", "source": "rule:contraction", "model": null, "seed": null, "raw": null}
+{"qid": "673670", "text": "what is a alm", "source": "rule:contraction+expand_contraction", "model": null, "seed": null, "raw": null}
+{"qid": "673670", "text": "what is an alm", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "What is an Alm?"}
+{"qid": "673670", "text": "search for the meaning of the term 'alm", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "Search for the meaning of the term 'ALM'"}
+{"qid": "673670", "text": "what is an 'alm'", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "What is an 'alm'?"}
+{"qid": "673670", "text": "what is the definition of an 'alm'", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "What is the definition of an 'alm'?"}
+{"qid": "673670", "text": "what is an 'alm'", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "What is an 'alm'?"}
+{"qid": "673670", "text": "what is the meaning of the term 'alm'", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "What is the meaning of the term 'alm'?"}
+{"qid": "673670", "text": "what is an 'alma", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "what is an 'alma'"}
+{"qid": "673670", "text": "what is an 'alm'", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "What is an 'alm'?"}
+{"qid": "701453", "text": "what's a statutory deed", "source": "rule:contraction", "model": null, "seed": null, "raw": null}
+{"qid": "701453", "text": "what is a statutory deed", "source": "rule:contraction+expand_contraction", "model": null, "seed": null, "raw": null}
+{"qid": "701453", "text": "what is a formal legal document", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what is a formal legal document"}
+{"qid": "701453", "text": "how does a statutory deed function", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "how does a statutory deed function?"}
+{"qid": "701453", "text": "what constitutes a statutory deed", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "what constitutes a statutory deed"}
+{"qid": "701453", "text": "what is a legal document called a deed", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "what is a legal document called a deed"}
+{"qid": "701453", "text": "what is the definition of a statutory deed", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "What is the definition of a statutory deed?"}
+{"qid": "701453", "text": "what is a document legally recognized as a deed", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "what is a document legally recognized as a deed"}
+{"qid": "701453", "text": "define statutory deed", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "define statutory deed"}
+{"qid": "701453", "text": "what is the definition of a statutory deed", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "what is the definition of a statutory deed"}
+{"qid": "768208", "text": "what's mamey", "source": "rule:contraction", "model": null, "seed": null, "raw": null}
+{"qid": "768208", "text": "what is mamey", "source": "rule:contraction+expand_contraction", "model": null, "seed": null, "raw": null}
+{"qid": "768208", "text": "what is the mamey fruit", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what is the mamey fruit"}
+{"qid": "768208", "text": "how do i explain mamey", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "How do I explain mamey?"}
+{"qid": "768208", "text": "what is a mamey fruit", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "what is a mamey fruit"}
+{"qid": "768208", "text": "what is mamey fruit", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "what is mamey fruit"}
+{"qid": "768208", "text": "what is mamey fruit", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "What is mamey fruit?"}
+{"qid": "768208", "text": "what is mamey fruit", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "what is mamey fruit"}
+{"qid": "768208", "text": "what is the mamey fruit", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "What is the mamey fruit?"}
+{"qid": "768208", "text": "what is a mamey fruit", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "what is a mamey fruit"}
+{"qid": "877809", "text": "what materials are commonly used in hip replacement surgeries", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what materials are commonly used in hip replacement surgeries"}
+{"qid": "877809", "text": "hip implants composed of which metal", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "hip implants composed of which metal"}
+{"qid": "877809", "text": "what material is used for hip replacement implants", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "what material is used for hip replacement implants"}
+{"qid": "877809", "text": "what materials are used in hip replacement surgeries", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "what materials are used in hip replacement surgeries"}
+{"qid": "877809", "text": "what materials are typically used in hip replacement surgery", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "What materials are typically used in hip replacement surgery?"}
+{"qid": "877809", "text": "what materials are commonly used in hip replacement", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "what materials are commonly used in hip replacement"}
+{"qid": "877809", "text": "what materials are typically used in hip replacement surgeries", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "What materials are typically used in hip replacement surgeries?"}
+{"qid": "877809", "text": "what materials are used in hip replacement surgeries", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "what materials are used in hip replacement surgeries"}
+{"qid": "911232", "text": "what kind of conflict does della face in o, henry the gift of the magi", "source": "rule:synonym", "model": null, "seed": null, "raw": null}
+{"qid": "911232", "text": "what form of conflict does della confront in o, henry's the gift of the magi", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "what form of conflict does della confront in o, henry's the gift of the magi"}
+{"qid": "911232", "text": "in \"the gift of the magi\" by o. henry, what form of conflict does della confront", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "In \"The Gift of the Magi\" by O. Henry, what form of conflict does Della confront?"}
+{"qid": "911232", "text": "what sort of conflict does della face in o. henry's \"the gift of the magi\"", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "What sort of conflict does Della face in O. Henry's \"The Gift of the Magi\"?"}
+{"qid": "911232", "text": "what form of conflict does della confront in o. henry's \"the gift of the magi\"", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "What form of conflict does Della confront in O. Henry's \"The Gift of the Magi\"?"}
+{"qid": "911232", "text": "what kind of conflict does della confront in o, henry's the gift of the magi", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "what kind of conflict does della confront in o, henry's the gift of the magi"}
+{"qid": "911232", "text": "what form of dispute does della confront in o. henry's \"the gift of the magi\"", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "What form of dispute does Della confront in O. Henry's \"The Gift of the Magi\"?"}
+{"qid": "911232", "text": "what kind of conflict does della confront in o henry 's the gift of the magi", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "what kind of conflict does della confront in o henry 's the gift of the magi"}
+{"qid": "911232", "text": "what kind of conflict does della face in o. henry's \"the gift of the magi\"", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "What kind of conflict does Della face in O. Henry's \"The Gift of the Magi\"?"}
+{"qid": "914916", "text": "what kind of tissue are bronchioles", "source": "rule:synonym", "model": null, "seed": null, "raw": null}
+{"qid": "914916", "text": "what kind of tissue structures are bronchioles", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "What kind of tissue structures are bronchioles?"}
+{"qid": "914916", "text": "what kind of respiratory tissue are bronchioles", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "what kind of respiratory tissue are bronchioles"}
+{"qid": "914916", "text": "what category of tissue do bronchioles belong to", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "What category of tissue do bronchioles belong to?"}
+{"qid": "914916", "text": "what kind of tissue constitutes bronchioles", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "What kind of tissue constitutes bronchioles?"}
+{"qid": "914916", "text": "what kind of tissue are bronchioles comprised of", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "what kind of tissue are bronchioles comprised of"}
+{"qid": "914916", "text": "what kind of tissue composes bronchioles", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "What kind of tissue composes bronchioles?"}
+{"qid": "914916", "text": "what kind of tissue makeup do bronchioles have", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "what kind of tissue makeup do bronchioles have"}
+{"qid": "914916", "text": "what kind of tissue composes bronchioles", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "What kind of tissue composes bronchioles?"}
+{"qid": "938400", "text": "when was the family feud show first aired?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "When was the Family Feud show first aired?"}
+{"qid": "938400", "text": "since when has family feud been available?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "Since when has family feud been available?"}
+{"qid": "938400", "text": "when was the television show family feud first aired?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "When was the television show Family Feud first aired?"}
+{"qid": "938400", "text": "when was the television show family feud first aired?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "When was the television show Family Feud first aired?"}
+{"qid": "938400", "text": "when was the game show family feud initially released?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "When was the game show Family Feud initially released?"}
+{"qid": "938400", "text": "when was the original family feud show debut?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "When was the original Family Feud show debut?"}
+{"qid": "938400", "text": "when was the television series family feud first aired?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "When was the television series Family Feud first aired?"}
+{"qid": "938400", "text": "when was the television show family feud first aired?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "When was the television show Family Feud first aired?"}
+{"qid": "940547", "text": "when did rock n roll start?", "source": "rule:synonym", "model": null, "seed": null, "raw": null}
+{"qid": "940547", "text": "when did the birth of rock and roll occur?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "When did the birth of rock and roll occur?"}
+{"qid": "940547", "text": "during what period was rock n roll music's emergence?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "During what period was rock n roll music's emergence?"}
+{"qid": "940547", "text": "when did the rock and roll genre originate?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "When did the rock and roll genre originate?"}
+{"qid": "940547", "text": "when did rock and roll music first emerge?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "When did rock and roll music first emerge?"}
+{"qid": "940547", "text": "when was rock and roll's inception?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "When was rock and roll's inception?"}
+{"qid": "940547", "text": "when did rock n roll music first emerge?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "When did rock n roll music first emerge?"}
+{"qid": "940547", "text": "when was the emergence of rock and roll music?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "When was the emergence of rock and roll music?"}
+{"qid": "940547", "text": "when was rock and roll's inception?", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "When was rock and roll's inception?"}
+{"qid": "997622", "text": "where's the show shameless filmed", "source": "rule:contraction", "model": null, "seed": null, "raw": null}
+{"qid": "997622", "text": "where is the show shameless filmed", "source": "rule:contraction+expand_contraction", "model": null, "seed": null, "raw": null}
+{"qid": "997622", "text": "where is the television series shameless shot", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 0, "raw": "where is the television series shameless shot"}
+{"qid": "997622", "text": "where are the 'shameless' scenes filmed", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 1, "raw": "Where are the 'Shameless' scenes filmed?"}
+{"qid": "997622", "text": "where is shameless tv show filmed", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 2, "raw": "where is shameless tv show filmed"}
+{"qid": "997622", "text": "where is the tv show shameless filmed", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 3, "raw": "where is the tv show shameless filmed"}
+{"qid": "997622", "text": "where is the tv series \"shameless\" filmed", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 4, "raw": "Where is the TV series \"Shameless\" filmed?"}
+{"qid": "997622", "text": "where is the show shameless produced", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 5, "raw": "where is the show shameless produced"}
+{"qid": "997622", "text": "where is the television show \"shameless\" filmed", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 6, "raw": "Where is the television show \"Shameless\" filmed?"}
+{"qid": "997622", "text": "where is shameless tv show filmed", "source": "paraphrase", "model": "ollama:olmo2:7b", "seed": 7, "raw": "where is shameless tv show filmed"}

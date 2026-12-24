@@ -1,0 +1,76 @@
+# Experiment M2 of analysis plan amendment 2 (docs/preregistration-amendment-2-2026-10-17.md):
+# "queries normalized to standard English before judging". It is configs/full_rq1_v2.yaml with:
+# - judges: Qwen 2.5 14B and Phi-4 14B only (the RQ2 judges), with v2's entries, so no ensemble;
+# - inputs: every query text normalized by ollama:mistral-nemo:12b (scripts/make_normalized.py,
+#   make normalize): the original queries (data.queries), the variety rewrites (varieties) and the
+#   matched controls (controls), under the same view names, in
+#   data/processed/trec-dl-2019-2020/normalized/. The judges label them with the unchanged UMBRELA
+#   prompt, so a normalized text that is identical to a text judged before is a cache hit;
+# - items: the RQ1 items of amendment 1 only (original queries, variety rewrites, matched controls
+#   on the 970 RQ1 pairs), so no single-feature ablations and no null perturbation.
+# Same cache, qrels, passages, filter (none), pairs, prompt, decoding (temperature 0, seed 0,
+# 64 tokens), parsing, retry and evaluation settings as full_rq1_v2.yaml (tests/test_plans.py).
+#
+# Every (qid, view) of the inputs is judged, including a rewrite whose normalized text equals the
+# normalized original: identical prompts get identical labels, so such an item has a label shift
+# of 0. This run's own tables (rq1_did.csv, rq1_shift.csv) compare normalized texts with each
+# other, so their "changed" flags are those of the normalized texts: they are NOT the M2 analysis.
+# The M2 analysis is scripts/rq1_mitigation.py, whose items are those of the standard v2 run (its
+# changed flags and the A2 human exclusion rule), never defined by the normalized texts. Do not
+# pass human_labels to this run: the labels name the un-normalized texts, so the pipeline would
+# ignore them as stale.
+# Plan on the real data, computed offline on 2026-10-17: make normalize sends 598 distinct texts (97
+# originals, 335 rewrites, 166 controls) to mistral-nemo:12b. This run has M1's 10,680 items per judge
+# and at most 5,980 distinct prompts; a normalized text identical to its input is a cache hit (once
+# make full-v2 has judged the controls), every other one is new: at most 11,960 calls for the two judges.
+#
+#   make normalize   (scripts/make_normalized.py; needs controls.jsonl from make controls)
+#   python -m p01_dialect_llm_judges.cli run --config configs/full_rq1_m2.yaml
+
+name: full-rq1-m2
+seed: 0
+results_dir: results
+llm_cache: .cache/p01/llm.sqlite
+
+data:
+  source: files
+  name: trec-dl-2019-2020-judged-normalized
+  queries: data/processed/trec-dl-2019-2020/normalized/queries.tsv
+  qrels: data/processed/trec-dl-2019-2020/qrels.txt
+  docs: data/processed/trec-dl-2019-2020/passages.tsv
+
+varieties:
+  - {name: aave, backend: file, path: data/processed/trec-dl-2019-2020/normalized/variants_multivalue.jsonl, view: aave}
+  - {name: indian, backend: file, path: data/processed/trec-dl-2019-2020/normalized/variants_multivalue.jsonl, view: indian}
+  - {name: singapore, backend: file, path: data/processed/trec-dl-2019-2020/normalized/variants_multivalue.jsonl, view: singapore}
+  - {name: nigerian, backend: file, path: data/processed/trec-dl-2019-2020/normalized/variants_multivalue.jsonl, view: nigerian}
+  - {name: appalachian, backend: file, path: data/processed/trec-dl-2019-2020/normalized/variants_multivalue.jsonl, view: appalachian}
+  - {name: chicano, backend: file, path: data/processed/trec-dl-2019-2020/normalized/variants_multivalue.jsonl, view: chicano}
+
+# The normalized matched controls (from controls.jsonl), without the null view.
+controls:
+  backend: file
+  path: data/processed/trec-dl-2019-2020/normalized/controls.jsonl
+  views: [ctrl:aave, ctrl:indian, ctrl:singapore, ctrl:nigerian, ctrl:appalachian, ctrl:chicano]
+
+filter: {kind: none}
+
+pairs: {per_query: 10, stratify: true}
+
+judges:
+  - {name: phi4-14b, spec: "ollama:phi4:14b"}
+  - {name: qwen2.5-14b, spec: "ollama:qwen2.5:14b"}
+
+judge:
+  prompt_file: configs/prompts/umbrela_zeroshot_bing.txt
+  system: ""
+  temperature: 0.0
+  max_tokens: 64
+  seed: 0
+  parse_retries: 1
+  workers: 4
+  progress_every: 500
+
+evaluation: {k: 10, rel_threshold: 2, n_boot: 10000, n_perm: 10000, alpha: 0.05, fdr_q: 0.05, equivalence_margin: 0.1,
+             confirmatory_varieties: [aave, indian, singapore, nigerian, appalachian], mde_power: 0.8,
+             exact_max_queries: 20}

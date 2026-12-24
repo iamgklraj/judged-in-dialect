@@ -1,0 +1,18 @@
+{
+  "name": "views",
+  "run_dir": "results/views/20261014T145047Z",
+  "simulated": false,
+  "collection": {
+    "name": "trec-dl-2019-2020-judged",
+    "queries": 97,
+    "qrels": 20646
+  },
+  "elapsed_s": 0.58,
+  "outputs": [
+    "variant_counts.csv",
+    "variants.jsonl",
+    "summary.json",
+    "summary.md"
+  ],
+  "headline": {}
+}

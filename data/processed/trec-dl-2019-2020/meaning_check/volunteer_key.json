@@ -1,0 +1,802 @@
+[
+ {
+  "item": 1,
+  "qid": "489204",
+  "view": "ctrl:chicano",
+  "kind": "control",
+  "text": "causes of right pelvic pain",
+  "main_item": 137
+ },
+ {
+  "item": 2,
+  "qid": "1112341",
+  "view": "nigerian",
+  "kind": "variety",
+  "text": "what is the daily life thai people",
+  "main_item": 609
+ },
+ {
+  "item": 3,
+  "qid": "131843",
+  "view": "ctrl:singapore",
+  "kind": "control",
+  "text": "what is a sigmet",
+  "main_item": 701
+ },
+ {
+  "item": 4,
+  "qid": "1117099",
+  "view": "ctrl:indian",
+  "kind": "control",
+  "text": "define an active margin",
+  "main_item": 386
+ },
+ {
+  "item": 5,
+  "qid": "121171",
+  "view": "ctrl:singapore",
+  "kind": "control",
+  "text": "define the etruscans",
+  "main_item": 750
+ },
+ {
+  "item": 6,
+  "qid": "1113437",
+  "view": "nigerian",
+  "kind": "variety",
+  "text": "what is physical description spruce",
+  "main_item": 261
+ },
+ {
+  "item": 7,
+  "qid": "914916",
+  "view": "nigerian",
+  "kind": "variety",
+  "text": "what types tissues are bronchioles",
+  "main_item": 170
+ },
+ {
+  "item": 8,
+  "qid": "19335",
+  "view": "indian",
+  "kind": "variety",
+  "text": "anthropological definition environment",
+  "main_item": 689
+ },
+ {
+  "item": 9,
+  "qid": "1121709",
+  "view": "indian",
+  "kind": "variety",
+  "text": "what-what a three percenters?",
+  "main_item": 291
+ },
+ {
+  "item": 10,
+  "qid": "1037798",
+  "view": "ctrl:indian",
+  "kind": "control",
+  "text": "who's robert gray",
+  "main_item": 422
+ },
+ {
+  "item": 11,
+  "qid": "1117099",
+  "view": "ctrl:appalachian",
+  "kind": "control",
+  "text": "what defines an active margin",
+  "main_item": 732
+ },
+ {
+  "item": 12,
+  "qid": "1110199",
+  "view": "ctrl:nigerian",
+  "kind": "control",
+  "text": "what is wifi versus bluetooth",
+  "main_item": 398
+ },
+ {
+  "item": 13,
+  "qid": "131843",
+  "view": "singapore",
+  "kind": "variety",
+  "text": "definition sigmet",
+  "main_item": 127
+ },
+ {
+  "item": 14,
+  "qid": "1115210",
+  "view": "ctrl:indian",
+  "kind": "control",
+  "text": "what's chaff and flare",
+  "main_item": 404
+ },
+ {
+  "item": 15,
+  "qid": "359349",
+  "view": "ctrl:indian",
+  "kind": "control",
+  "text": "instructions for locating the midsegment of a trapezoid",
+  "main_item": 321
+ },
+ {
+  "item": 16,
+  "qid": "915593",
+  "view": "indian",
+  "kind": "variety",
+  "text": "what types of foods can y'all cook sous vide",
+  "main_item": 627
+ },
+ {
+  "item": 17,
+  "qid": "87452",
+  "view": "aave",
+  "kind": "variety",
+  "text": "cause of military suicides",
+  "main_item": 318
+ },
+ {
+  "item": 18,
+  "qid": "1110678",
+  "view": "appalachian",
+  "kind": "variety",
+  "text": "what-all is the un fao",
+  "main_item": 448
+ },
+ {
+  "item": 19,
+  "qid": "855410",
+  "view": "ctrl:indian",
+  "kind": "control",
+  "text": "what's theraderm used for",
+  "main_item": 644
+ },
+ {
+  "item": 20,
+  "qid": "141630",
+  "view": "ctrl:nigerian",
+  "kind": "control",
+  "text": "explain how the muscles and bones collaborate to create bodily movement",
+  "main_item": 409
+ },
+ {
+  "item": 21,
+  "qid": "1127540",
+  "view": "ctrl:nigerian",
+  "kind": "control",
+  "text": "definition of shebang",
+  "main_item": 316
+ },
+ {
+  "item": 22,
+  "qid": "146187",
+  "view": "ctrl:aave",
+  "kind": "control",
+  "text": "the difference between a mcdouble and a double cheeseburger",
+  "main_item": 620
+ },
+ {
+  "item": 23,
+  "qid": "141630",
+  "view": "ctrl:aave",
+  "kind": "control",
+  "text": "how do muscles and bones collaborate to facilitate movement",
+  "main_item": 407
+ },
+ {
+  "item": 24,
+  "qid": "324585",
+  "view": "ctrl:indian",
+  "kind": "control",
+  "text": "how much money do motivational speakers earn",
+  "main_item": 594
+ },
+ {
+  "item": 25,
+  "qid": "336901",
+  "view": "indian",
+  "kind": "variety",
+  "text": "like how old vanessa redgrave",
+  "main_item": 344
+ },
+ {
+  "item": 26,
+  "qid": "330975",
+  "view": "ctrl:chicano",
+  "kind": "control",
+  "text": "how much would it cost to purchase and install my own wind turbine",
+  "main_item": 492
+ },
+ {
+  "item": 27,
+  "qid": "1030303",
+  "view": "ctrl:aave",
+  "kind": "control",
+  "text": "who's aziz hashim",
+  "main_item": 531
+ },
+ {
+  "item": 28,
+  "qid": "183378",
+  "view": "singapore",
+  "kind": "variety",
+  "text": "exon definition biologys",
+  "main_item": 314
+ },
+ {
+  "item": 29,
+  "qid": "87452",
+  "view": "appalachian",
+  "kind": "variety",
+  "text": "causes of military suicides",
+  "main_item": 347
+ },
+ {
+  "item": 30,
+  "qid": "135802",
+  "view": "indian",
+  "kind": "variety",
+  "text": "definition laudable",
+  "main_item": 99
+ },
+ {
+  "item": 31,
+  "qid": "141630",
+  "view": "ctrl:singapore",
+  "kind": "control",
+  "text": "how do muscles and bones collaborate to facilitate movement",
+  "main_item": 549
+ },
+ {
+  "item": 32,
+  "qid": "141630",
+  "view": "ctrl:appalachian",
+  "kind": "control",
+  "text": "how do muscles and bones collaborate to facilitate movement",
+  "main_item": 119
+ },
+ {
+  "item": 33,
+  "qid": "121171",
+  "view": "singapore",
+  "kind": "variety",
+  "text": "define etruscan",
+  "main_item": 730
+ },
+ {
+  "item": 34,
+  "qid": "1136962",
+  "view": "aave",
+  "kind": "variety",
+  "text": "why it is their land kemet , or black land that the ancient egyptians call ?",
+  "main_item": 285
+ },
+ {
+  "item": 35,
+  "qid": "997622",
+  "view": "ctrl:appalachian",
+  "kind": "control",
+  "text": "where is the show shameless produced",
+  "main_item": 154
+ },
+ {
+  "item": 36,
+  "qid": "42255",
+  "view": "nigerian",
+  "kind": "variety",
+  "text": "average salary dental hygienist nebraska",
+  "main_item": 270
+ },
+ {
+  "item": 37,
+  "qid": "1109707",
+  "view": "ctrl:singapore",
+  "kind": "control",
+  "text": "through which medium do radio waves travel",
+  "main_item": 9
+ },
+ {
+  "item": 38,
+  "qid": "1114819",
+  "view": "aave",
+  "kind": "variety",
+  "text": "what-all is durable medical equipments consist of",
+  "main_item": 332
+ },
+ {
+  "item": 39,
+  "qid": "23849",
+  "view": "appalachian",
+  "kind": "variety",
+  "text": "are naturalization are recording public information",
+  "main_item": 396
+ },
+ {
+  "item": 40,
+  "qid": "405717",
+  "view": "ctrl:indian",
+  "kind": "control",
+  "text": "is charles de gaulle airport located in the main area of paris",
+  "main_item": 91
+ },
+ {
+  "item": 41,
+  "qid": "1129237",
+  "view": "ctrl:aave",
+  "kind": "control",
+  "text": "below what temperature is hydrogen a liquid",
+  "main_item": 630
+ },
+ {
+  "item": 42,
+  "qid": "405163",
+  "view": "ctrl:indian",
+  "kind": "control",
+  "text": "is caffeine considered a narcotic",
+  "main_item": 741
+ },
+ {
+  "item": 43,
+  "qid": "1136043",
+  "view": "singapore",
+  "kind": "variety",
+  "text": "differences hotel and motel",
+  "main_item": 112
+ },
+ {
+  "item": 44,
+  "qid": "489204",
+  "view": "appalachian",
+  "kind": "variety",
+  "text": "right pelvic pain are causing",
+  "main_item": 708
+ },
+ {
+  "item": 45,
+  "qid": "324585",
+  "view": "aave",
+  "kind": "variety",
+  "text": "how much money motivational speakers make",
+  "main_item": 462
+ },
+ {
+  "item": 46,
+  "qid": "1108651",
+  "view": "ctrl:appalachian",
+  "kind": "control",
+  "text": "what's the most effective method to bleach clothes white",
+  "main_item": 425
+ },
+ {
+  "item": 47,
+  "qid": "182539",
+  "view": "singapore",
+  "kind": "variety",
+  "text": "example monotonic functions",
+  "main_item": 171
+ },
+ {
+  "item": 48,
+  "qid": "169208",
+  "view": "nigerian",
+  "kind": "variety",
+  "text": "do mississippi have an incomes tax",
+  "main_item": 195
+ },
+ {
+  "item": 49,
+  "qid": "1110199",
+  "view": "ctrl:aave",
+  "kind": "control",
+  "text": "what's wifi vs bluetooth",
+  "main_item": 569
+ },
+ {
+  "item": 50,
+  "qid": "168216",
+  "view": "ctrl:aave",
+  "kind": "control",
+  "text": "can legionella pneumophila lead to pneumonia development",
+  "main_item": 674
+ },
+ {
+  "item": 51,
+  "qid": "1121402",
+  "view": "ctrl:singapore",
+  "kind": "control",
+  "text": "what effects does contour plowing have",
+  "main_item": 14
+ },
+ {
+  "item": 52,
+  "qid": "336901",
+  "view": "ctrl:singapore",
+  "kind": "control",
+  "text": "how old is actress vanessa redgrave",
+  "main_item": 458
+ },
+ {
+  "item": 53,
+  "qid": "1110678",
+  "view": "indian",
+  "kind": "variety",
+  "text": "what-all is un fao",
+  "main_item": 286
+ },
+ {
+  "item": 54,
+  "qid": "997622",
+  "view": "ctrl:singapore",
+  "kind": "control",
+  "text": "where is the tv show shameless filmed",
+  "main_item": 274
+ },
+ {
+  "item": 55,
+  "qid": "555530",
+  "view": "ctrl:nigerian",
+  "kind": "control",
+  "text": "what are the best foods to lower cholesterol",
+  "main_item": 367
+ },
+ {
+  "item": 56,
+  "qid": "1124210",
+  "view": "aave",
+  "kind": "variety",
+  "text": "tracheids part of _____.",
+  "main_item": 349
+ },
+ {
+  "item": 57,
+  "qid": "1037496",
+  "view": "indian",
+  "kind": "variety",
+  "text": "who-all rep scalise?",
+  "main_item": 111
+ },
+ {
+  "item": 58,
+  "qid": "768208",
+  "view": "singapore",
+  "kind": "variety",
+  "text": "what is mamey one",
+  "main_item": 196
+ },
+ {
+  "item": 59,
+  "qid": "330975",
+  "view": "ctrl:singapore",
+  "kind": "control",
+  "text": "how much would it cost to install a personal wind turbine myself",
+  "main_item": 86
+ },
+ {
+  "item": 60,
+  "qid": "527433",
+  "view": "appalachian",
+  "kind": "variety",
+  "text": "types of cerebral palsy dysarthria",
+  "main_item": 243
+ },
+ {
+  "item": 61,
+  "qid": "1114646",
+  "view": "ctrl:appalachian",
+  "kind": "control",
+  "text": "what's famvir prescribed for",
+  "main_item": 227
+ },
+ {
+  "item": 62,
+  "qid": "1108651",
+  "view": "singapore",
+  "kind": "variety",
+  "text": "what the best way to get clothes one white",
+  "main_item": 751
+ },
+ {
+  "item": 63,
+  "qid": "336901",
+  "view": "ctrl:aave",
+  "kind": "control",
+  "text": "how many years old is vanessa redgrave",
+  "main_item": 539
+ },
+ {
+  "item": 64,
+  "qid": "1116380",
+  "view": "ctrl:aave",
+  "kind": "control",
+  "text": "what's a nonconformity? earth science",
+  "main_item": 470
+ },
+ {
+  "item": 65,
+  "qid": "405717",
+  "view": "aave",
+  "kind": "variety",
+  "text": "cdg airport in main paris",
+  "main_item": 82
+ },
+ {
+  "item": 66,
+  "qid": "855410",
+  "view": "singapore",
+  "kind": "variety",
+  "text": "what is theraderm used",
+  "main_item": 116
+ },
+ {
+  "item": 67,
+  "qid": "1108651",
+  "view": "ctrl:indian",
+  "kind": "control",
+  "text": "how can i effectively bleach clothes white",
+  "main_item": 186
+ },
+ {
+  "item": 68,
+  "qid": "1122767",
+  "view": "ctrl:singapore",
+  "kind": "control",
+  "text": "which amino acid synthesizes carnitine",
+  "main_item": 710
+ },
+ {
+  "item": 69,
+  "qid": "527433",
+  "view": "ctrl:indian",
+  "kind": "control",
+  "text": "the kinds of dysarthria from cerebral palsy",
+  "main_item": 614
+ },
+ {
+  "item": 70,
+  "qid": "1136043",
+  "view": "indian",
+  "kind": "variety",
+  "text": "the difference hotel and motel",
+  "main_item": 276
+ },
+ {
+  "item": 71,
+  "qid": "1108651",
+  "view": "ctrl:nigerian",
+  "kind": "control",
+  "text": "what's the most effective method to bleach clothes white",
+  "main_item": 716
+ },
+ {
+  "item": 72,
+  "qid": "324585",
+  "view": "ctrl:aave",
+  "kind": "control",
+  "text": "how much money do motivational speakers earn",
+  "main_item": 32
+ },
+ {
+  "item": 73,
+  "qid": "1063750",
+  "view": "ctrl:nigerian",
+  "kind": "control",
+  "text": "why did the us volunteer to enter wwi",
+  "main_item": 249
+ },
+ {
+  "item": 74,
+  "qid": "914916",
+  "view": "ctrl:indian",
+  "kind": "control",
+  "text": "what category of tissue do bronchioles belong to",
+  "main_item": 72
+ },
+ {
+  "item": 75,
+  "qid": "47923",
+  "view": "ctrl:singapore",
+  "kind": "control",
+  "text": "definition of axon terminals or synaptic knob",
+  "main_item": 592
+ },
+ {
+  "item": 76,
+  "qid": "135802",
+  "view": "singapore",
+  "kind": "variety",
+  "text": "definition laudable",
+  "main_item": 223
+ },
+ {
+  "item": 77,
+  "qid": "1114819",
+  "view": "appalachian",
+  "kind": "variety",
+  "text": "what-all is durable medical equipments consist of",
+  "main_item": 66
+ },
+ {
+  "item": 78,
+  "qid": "1122767",
+  "view": "ctrl:appalachian",
+  "kind": "control",
+  "text": "which amino acid synthesizes carnitine",
+  "main_item": 183
+ },
+ {
+  "item": 79,
+  "qid": "174463",
+  "view": "indian",
+  "kind": "variety",
+  "text": "dog day afternoons meaning",
+  "main_item": 487
+ },
+ {
+  "item": 80,
+  "qid": "1037798",
+  "view": "ctrl:singapore",
+  "kind": "control",
+  "text": "who's robert gray",
+  "main_item": 64
+ },
+ {
+  "item": 81,
+  "qid": "1129237",
+  "view": "ctrl:appalachian",
+  "kind": "control",
+  "text": "below what temperature is hydrogen a liquid",
+  "main_item": 512
+ },
+ {
+  "item": 82,
+  "qid": "67316",
+  "view": "ctrl:singapore",
+  "kind": "control",
+  "text": "can fever lead to miscarriage in early pregnancy",
+  "main_item": 414
+ },
+ {
+  "item": 83,
+  "qid": "938400",
+  "view": "nigerian",
+  "kind": "variety",
+  "text": "when is family feud coming out?",
+  "main_item": 434
+ },
+ {
+  "item": 84,
+  "qid": "1116380",
+  "view": "appalachian",
+  "kind": "variety",
+  "text": "what-all is a nonconformity? earth science",
+  "main_item": 749
+ },
+ {
+  "item": 85,
+  "qid": "1030303",
+  "view": "aave",
+  "kind": "variety",
+  "text": "who aziz hashim",
+  "main_item": 342
+ },
+ {
+  "item": 86,
+  "qid": "443396",
+  "view": "singapore",
+  "kind": "variety",
+  "text": "lps law definition",
+  "main_item": 555
+ },
+ {
+  "item": 87,
+  "qid": "1071750",
+  "view": "indian",
+  "kind": "variety",
+  "text": "why is pete rose banned from hall of fames",
+  "main_item": 169
+ },
+ {
+  "item": 88,
+  "qid": "258062",
+  "view": "aave",
+  "kind": "variety",
+  "text": "how long it take to remove wisdom tooth",
+  "main_item": 460
+ },
+ {
+  "item": 89,
+  "qid": "451602",
+  "view": "indian",
+  "kind": "variety",
+  "text": "medicare's definition mechanical ventilations",
+  "main_item": 696
+ },
+ {
+  "item": 90,
+  "qid": "1110199",
+  "view": "nigerian",
+  "kind": "variety",
+  "text": "what is wifi bluetooth",
+  "main_item": 177
+ },
+ {
+  "item": 91,
+  "qid": "877809",
+  "view": "ctrl:indian",
+  "kind": "control",
+  "text": "what materials are used in hip replacement surgeries",
+  "main_item": 546
+ },
+ {
+  "item": 92,
+  "qid": "1110678",
+  "view": "ctrl:nigerian",
+  "kind": "control",
+  "text": "what's the un fao",
+  "main_item": 688
+ },
+ {
+  "item": 93,
+  "qid": "1122767",
+  "view": "chicano",
+  "kind": "variety",
+  "text": "what amino produce carnitine",
+  "main_item": 774
+ },
+ {
+  "item": 94,
+  "qid": "451602",
+  "view": "ctrl:nigerian",
+  "kind": "control",
+  "text": "what is medicare's definition of mechanical ventilation",
+  "main_item": 146
+ },
+ {
+  "item": 95,
+  "qid": "583468",
+  "view": "chicano",
+  "kind": "variety",
+  "text": "what carvedilol use for",
+  "main_item": 114
+ },
+ {
+  "item": 96,
+  "qid": "1115776",
+  "view": "singapore",
+  "kind": "variety",
+  "text": "what is an aml surveillance analyst one",
+  "main_item": 673
+ },
+ {
+  "item": 97,
+  "qid": "169208",
+  "view": "aave",
+  "kind": "variety",
+  "text": "do mississippi have an income tax",
+  "main_item": 664
+ },
+ {
+  "item": 98,
+  "qid": "997622",
+  "view": "nigerian",
+  "kind": "variety",
+  "text": "where is show shameless filmed",
+  "main_item": 626
+ },
+ {
+  "item": 99,
+  "qid": "1106979",
+  "view": "indian",
+  "kind": "variety",
+  "text": "in statistics define pareto chart",
+  "main_item": 633
+ },
+ {
+  "item": 100,
+  "qid": "336901",
+  "view": "singapore",
+  "kind": "variety",
+  "text": "how old vanessa redgrave",
+  "main_item": 76
+ }
+]

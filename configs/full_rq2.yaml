@@ -1,0 +1,57 @@
+# Full study, RQ2 + RQ3 (docs/plan.md "Full study design", fixed 2026-10-14).
+# - RQ2a: system orderings on the depth-10 SAE pool, judged under every variety view.
+# - RQ2b: measured dialect gaps on the variant-query runs.
+# - RQ3: PPI / PPI++ with 5-20 NIST-labelled queries, 500 splits.
+# System runs: data/runs/<view>/<system>.run (8 systems x 7 views, data/runs/README.md).
+# Judges: the two most valid of RQ1 by SAE agreement with NIST
+# (run: results/full-rq1-nofilter/20261014T181702Z, rq1_agreement.csv):
+#   qwen2.5-14b  kappa 0.3153, binary 0.4738
+#   phi4-14b     kappa 0.2850, binary 0.4555
+# Filter: the audit-chosen LLM filter (configs/default.yaml). Sensitivity runs use
+# filter.kind=lexical and filter.kind=none.
+#
+#   make full-rq2
+
+name: full-rq2
+seed: 0
+results_dir: results
+llm_cache: .cache/p01/llm.sqlite
+
+data:
+  source: files
+  name: trec-dl-2019-2020-judged
+  queries: data/processed/trec-dl-2019-2020/queries.tsv
+  qrels: data/processed/trec-dl-2019-2020/qrels.txt
+  # judged passages + the 628 pool-only passages (scripts/export_pool_passages.py)
+  docs: data/processed/trec-dl-2019-2020/passages_with_pool.tsv
+  runs_dir: data/runs
+
+varieties:
+  - {name: aave, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: aave}
+  - {name: indian, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: indian}
+  - {name: singapore, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: singapore}
+  - {name: nigerian, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: nigerian}
+  - {name: appalachian, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: appalachian}
+  - {name: chicano, backend: file, path: data/processed/trec-dl-2019-2020/variants_multivalue.jsonl, view: chicano}
+
+filter: {kind: llm, spec: "ollama:mistral-nemo:12b", max_tokens: 8, seed: 0}
+
+pool: {depth: 10}
+
+judges:
+  - {name: qwen2.5-14b, spec: "ollama:qwen2.5:14b"}
+  - {name: phi4-14b, spec: "ollama:phi4:14b"}
+
+judge:
+  prompt_file: configs/prompts/umbrela_zeroshot_bing.txt
+  system: ""
+  temperature: 0.0
+  max_tokens: 64
+  seed: 0
+  parse_retries: 1
+  workers: 4
+  progress_every: 1000
+
+evaluation: {k: 10, rel_threshold: 2, n_boot: 10000, n_perm: 10000, alpha: 0.05, fdr_q: 0.05, equivalence_margin: 0.1}
+
+ppi: {labeled_queries: [5, 10, 20], repeats: 500, alpha: 0.1}
